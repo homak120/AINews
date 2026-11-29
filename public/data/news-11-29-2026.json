@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-29T12:00:00Z",
+  "generatedAt": "2026-11-29T17:30:00Z",
   "weekOf": "2026-11-23",
-  "coverageStart": "2026-11-28",
-  "coverageEnd": "2026-11-28",
+  "coverageStart": "2026-11-27",
+  "coverageEnd": "2026-11-29",
   "items": [
     {
       "id": "article-nvidia-se-asia-chip-halt-nov28",
@@ -173,6 +173,136 @@
           ],
           "correctIndex": 2,
           "explanation": "Kenya's framework is notable because it creates explicit governance for the agentic AI category and could serve as a model for other African and emerging-market regulators grappling with similar issues."
+        }
+      ]
+    },
+    {
+      "id": "youtube-sPGzM3ktJVE",
+      "type": "video",
+      "title": "Fireship: The Wild World of Tech in 2027",
+      "youtubeId": "sPGzM3ktJVE",
+      "sourceUrl": "https://www.youtube.com/watch?v=sPGzM3ktJVE",
+      "verified": false,
+      "publishedAt": "2026-11-27",
+      "topics": ["ai-career", "ai-industry"],
+      "summary": "Fireship's annual developer forecast covers 10 technology trends to watch in 2027, with a focus on AI's growing impact on the software engineering job market. The video argues that AI tools are flooding open-source repositories with low-quality generated code ('AI slop'), creating security and maintenance risks. Additional trends include humanoid robots entering factories, a looming RAM shortage driven by AI workloads, and supply-chain security risks from AI-generated dependencies.",
+      "keyConcepts": [
+        "Junior developer job market contraction from AI",
+        "AI-generated open-source code quality problems",
+        "RAM and hardware constraints from AI workloads",
+        "Supply-chain security risks in software ecosystems"
+      ],
+      "whyItMatters": "As AI tools proliferate, software engineering roles are shifting toward higher-level skills like system design and security review. Understanding which developer skills remain valuable—and which are being automated—is critical for career planning and hiring strategies in 2027.",
+      "tags": ["fireship", "developer-trends", "ai-careers", "open-source", "2027-forecast", "job-market"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "According to Fireship's 2027 forecast, what problem is 'AI slop' causing in the open-source ecosystem?",
+          "options": [
+            "It makes builds slower due to larger package sizes",
+            "It floods repositories with low-quality AI-generated contributions that create security and maintenance risks",
+            "It introduces proprietary licenses into open-source code",
+            "It increases cloud costs for open-source maintainers"
+          ],
+          "correctIndex": 1,
+          "explanation": "Fireship warns that AI coding tools are enabling a surge of low-quality, AI-generated contributions to open-source repositories—dubbed 'AI slop'—which creates security vulnerabilities and significant maintenance burden for project maintainers."
+        },
+        {
+          "question": "What hardware constraint does Fireship identify as a key challenge for 2027?",
+          "options": [
+            "GPU shortages for consumer gaming",
+            "CPU performance plateaus",
+            "A looming RAM shortage driven by AI workload demands",
+            "SSD storage limits from large AI model weights"
+          ],
+          "correctIndex": 2,
+          "explanation": "Fireship highlights a RAM shortage as a significant upcoming hardware constraint, as AI workloads—both in development and production—increasingly demand larger amounts of RAM, straining both consumer and enterprise hardware supply."
+        }
+      ]
+    },
+    {
+      "id": "article-rocket-vibetech-shutdown-nov29",
+      "type": "article",
+      "title": "Rocket, Indian Vibe-Coding Startup Rivaling Lovable and Replit, Shuts Down",
+      "sourceUrl": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "verified": false,
+      "publishedAt": "2026-11-29",
+      "topics": ["ai-industry"],
+      "summary": "Indian AI coding startup Rocket, which competed directly with vibe-coding platforms Lovable and Replit, is shutting down. The closure follows a co-founder's serious medical condition in late September 2026, which caused investors to cancel a planned funding round. The company stated it could not continue product development without its key co-founder, highlighting the fragility of well-funded AI startups in a capital-intensive market.",
+      "keyConcepts": [
+        "Vibe-coding and AI-assisted development platforms",
+        "Startup founder dependency and business continuity risk",
+        "Competitive pressure in AI coding tools market",
+        "AI startup funding landscape in India"
+      ],
+      "whyItMatters": "Rocket's closure illustrates how even promising AI startups face critical operational fragility when key founders become unavailable, especially in a market dominated by well-capitalized US platforms. It raises questions about founder dependency and succession planning in the AI tools industry.",
+      "tags": ["vibe-coding", "startup-shutdown", "india-ai", "ai-coding", "lovable", "replit"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What primarily caused Rocket's shutdown?",
+          "options": [
+            "A competing platform released a superior product",
+            "A co-founder's medical condition led to investors canceling the funding round",
+            "Government regulation of AI coding tools in India",
+            "A data breach that destroyed user trust"
+          ],
+          "correctIndex": 1,
+          "explanation": "Rocket's shutdown was triggered by a co-founder's serious medical condition in late September 2026, which caused investors to cancel a planned funding round. The company stated it could not continue product development without its key founder."
+        },
+        {
+          "question": "Which established platforms was Rocket competing against in the vibe-coding market?",
+          "options": [
+            "GitHub Copilot and Cursor",
+            "ChatGPT and Claude",
+            "Lovable and Replit",
+            "VS Code and JetBrains"
+          ],
+          "correctIndex": 2,
+          "explanation": "Rocket was described as an Indian rival to Lovable and Replit—two established platforms for AI-assisted 'vibe-coding' that allow users to build applications through natural language prompts rather than traditional code."
+        }
+      ]
+    },
+    {
+      "id": "article-trump-sec-superintelligence-label-nov29",
+      "type": "article",
+      "title": "Trump Says SEC to Mandate 'Super Intelligence' Terminology in AI Company Filings",
+      "sourceUrl": "https://business-standard.com/world-news/sec-plans-to-mandate-use-of-super-intelligence-term-for-ai-says-trump-126112900115_1.html",
+      "verified": false,
+      "publishedAt": "2026-11-29",
+      "topics": ["ai-industry"],
+      "summary": "President Trump announced that SEC Chairman Paul Atkins will mandate the use of the term 'super intelligence' in filings by companies developing advanced AI systems. The move would create a formal regulatory distinction in public disclosures between general AI products and systems classified as 'super intelligence.' Legal experts note that any binding requirement would need to go through a formal SEC rulemaking process, including a cost-benefit analysis and public comment period.",
+      "keyConcepts": [
+        "AI regulatory terminology and taxonomy",
+        "SEC disclosure requirements for AI companies",
+        "Super intelligence as a formal regulatory classification",
+        "AI governance and investor protection frameworks"
+      ],
+      "whyItMatters": "Mandating 'super intelligence' as formal SEC terminology would reshape how AI companies disclose capabilities to investors, potentially creating new liability frameworks and investment categories—and giving regulators a hook to impose requirements on frontier AI development.",
+      "tags": ["ai-regulation", "sec", "trump", "super-intelligence", "ai-policy", "disclosure"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "According to Trump's announcement, which regulatory body would mandate the 'super intelligence' label in AI company filings?",
+          "options": [
+            "FTC (Federal Trade Commission)",
+            "CISA (Cybersecurity and Infrastructure Security Agency)",
+            "SEC (Securities and Exchange Commission)",
+            "NIST (National Institute of Standards and Technology)"
+          ],
+          "correctIndex": 2,
+          "explanation": "Trump announced that SEC Chairman Paul Atkins would require use of the term 'super intelligence' in company filings, putting the Securities and Exchange Commission in charge of enforcing disclosure requirements for companies claiming to build super-intelligent AI systems."
+        },
+        {
+          "question": "What procedural step would be required before this mandate could take binding effect?",
+          "options": [
+            "An executive order signed by the President",
+            "Congressional approval through new legislation",
+            "A formal SEC rulemaking process with cost-benefit analysis and public comment",
+            "A United Nations AI governance vote"
+          ],
+          "correctIndex": 2,
+          "explanation": "Legal experts note that any binding SEC requirement would typically need to go through a formal rulemaking process—including a cost-benefit analysis and public comment period—before taking effect, rather than immediately following a presidential announcement."
         }
       ]
     }
