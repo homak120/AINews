@@ -1,0 +1,180 @@
+{
+  "generatedAt": "2026-11-29T12:00:00Z",
+  "weekOf": "2026-11-23",
+  "coverageStart": "2026-11-28",
+  "coverageEnd": "2026-11-28",
+  "items": [
+    {
+      "id": "article-nvidia-se-asia-chip-halt-nov28",
+      "type": "article",
+      "title": "Nvidia Halts AI Server Shipments to Four Southeast Asian Countries",
+      "sourceUrl": "https://www.thestandard.com.hk/innovation/article/348740/US-AI-chip-curbs-threaten-Southeast-Asia-data-center-boom-shares-slump",
+      "verified": false,
+      "publishedAt": "2026-11-28",
+      "topics": ["ai-industry"],
+      "summary": "Nvidia has stopped shipping AI servers to Malaysia, Singapore, Thailand, and Indonesia following US Commerce Department export rules requiring licenses for advanced chip shipments to those countries. The move follows a larger US effort to prevent China from accessing restricted AI hardware through third-country data centers, a crackdown triggered in part by an Nvidia-linked scandal in Singapore.",
+      "keyConcepts": [
+        "US AI chip export controls",
+        "Southeast Asia as AI chip transit hub",
+        "China smuggling via third-country data centers",
+        "Nvidia supply chain compliance"
+      ],
+      "whyItMatters": "Nvidia's compliance disrupts the rapid AI infrastructure buildout underway in Southeast Asia, where data center construction has boomed on the expectation of continued chip supply, and raises questions about how the region will fund its AI ambitions.",
+      "tags": ["nvidia", "export-controls", "southeast-asia", "ai-chips", "china", "supply-chain"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "Which US agency issued the rule requiring export licenses for advanced AI chips sent to Malaysia, Singapore, Thailand, and Indonesia?",
+          "options": [
+            "Department of Defense",
+            "Bureau of Industry and Security (BIS)",
+            "Federal Reserve",
+            "Federal Trade Commission"
+          ],
+          "correctIndex": 1,
+          "explanation": "The Commerce Department's Bureau of Industry and Security issued the rule requiring export licenses for advanced AI chips shipped to Malaysia, Singapore, Thailand, Indonesia, and Brazil, citing risk of diversion to China."
+        },
+        {
+          "question": "What was identified as a key factor that triggered US scrutiny of AI chip flows through Southeast Asia?",
+          "options": [
+            "A South Korean government audit of chip supply chains",
+            "An Nvidia-linked scandal in Singapore involving a data center firm suspected of routing chips to China",
+            "An OpenAI request to investigate chip diversion",
+            "A WTO complaint filed by the European Union"
+          ],
+          "correctIndex": 1,
+          "explanation": "US scrutiny intensified following a scandal involving Nvidia's CEO and a Singapore-based data center firm, Megaspeed, suspected of helping route restricted chips to China, adding urgency to new export licensing requirements."
+        }
+      ]
+    },
+    {
+      "id": "article-google-workspace-mcp-deadline-nov28",
+      "type": "article",
+      "title": "Google Gives AI Agent Developers Until February 2027 to Migrate to Workspace MCP Servers",
+      "sourceUrl": "https://workspaceupdates.googleblog.com/2026/05/agent-tools-and-security-updates-for-workspace-developers.html",
+      "verified": false,
+      "publishedAt": "2026-11-28",
+      "topics": ["ai-engineering"],
+      "summary": "Google announced that AI agents integrating with Workspace products—including Gmail, Drive, Calendar, and Chat—must transition to its officially supported MCP (Model Context Protocol) servers by February 1, 2027. The deadline marks the end of support for older API access patterns and standardizes how third-party agents authenticate and query Google Workspace data.",
+      "keyConcepts": [
+        "Model Context Protocol (MCP)",
+        "Google Workspace agent integration",
+        "OAuth 2.0 authentication for AI agents",
+        "API deprecation and developer migration"
+      ],
+      "whyItMatters": "The February 2027 cutover forces developers building AI agents on Google Workspace to adopt MCP as the standard interface, potentially breaking existing integrations and signaling Google's push to control the agent-to-service authentication layer across its ecosystem.",
+      "tags": ["google", "mcp", "workspace", "ai-agents", "api", "developer-tools"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What standard must AI agents use to access Google Workspace services after February 1, 2027?",
+          "options": [
+            "REST API with API keys",
+            "Google Workspace SOAP gateway",
+            "Model Context Protocol (MCP) servers with OAuth 2.0",
+            "GraphQL via Firebase Auth"
+          ],
+          "correctIndex": 2,
+          "explanation": "Google mandated that all AI agents interacting with Workspace products must use its official MCP servers, authenticated through OAuth 2.0, by February 1, 2027."
+        },
+        {
+          "question": "Which Google Workspace products have MCP servers available for AI agents?",
+          "options": [
+            "Only Gmail and Google Docs",
+            "Drive, Calendar, Chat, Gmail, and People",
+            "Google Meet and Google Classroom only",
+            "Workspace Admin Console exclusively"
+          ],
+          "correctIndex": 1,
+          "explanation": "Google built MCP servers for Drive, Calendar, Chat, Gmail, and People, enabling AI agents to perform contextual tasks like searching conversations, creating events, and looking up contacts."
+        }
+      ]
+    },
+    {
+      "id": "article-openai-apple-countersuit-nov28",
+      "type": "article",
+      "title": "OpenAI Files Countersuit Against Apple, Accusing Tech Giant of Competitive Retaliation",
+      "sourceUrl": "https://gizmodo.com/openai-turns-the-tables-on-apple-in-legal-fight-over-trade-secrets-2000826007",
+      "verified": false,
+      "publishedAt": "2026-11-28",
+      "topics": ["ai-industry"],
+      "summary": "OpenAI filed a formal countersuit against Apple, escalating a legal dispute that began in July 2026 when Apple sued OpenAI for trade secret theft related to former Apple employees. OpenAI's countersuit alleges that Apple's litigation is a competitive retaliation move aimed at hobbling its AI hardware ambitions, and includes evidence the company says contradicts Apple's core claims.",
+      "keyConcepts": [
+        "Trade secret litigation in AI",
+        "AI hardware competition between tech giants",
+        "Employee mobility and intellectual property",
+        "Competitive retaliation legal claims"
+      ],
+      "whyItMatters": "The escalating OpenAI-Apple legal battle reflects the intensifying competition over AI hardware talent and product strategy, with both companies building consumer AI devices that directly compete for the same market.",
+      "tags": ["openai", "apple", "legal", "trade-secrets", "competition", "ai-hardware"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What was the basis of Apple's original July 2026 lawsuit against OpenAI?",
+          "options": [
+            "Patent infringement over transformer architecture",
+            "Alleged trade secret theft by former Apple employees who joined OpenAI",
+            "Breach of an AI partnership agreement",
+            "Copyright violations in AI training data"
+          ],
+          "correctIndex": 1,
+          "explanation": "Apple's lawsuit alleged that former Apple employees passed sensitive trade secrets to OpenAI, filing claims under the federal Defend Trade Secrets Act and breach-of-contract."
+        },
+        {
+          "question": "What is the central argument in OpenAI's countersuit against Apple?",
+          "options": [
+            "Apple violated MFN clauses in its App Store AI terms",
+            "Apple's lawsuit is competitive retaliation to hamper OpenAI's AI hardware push",
+            "Apple's Siri illegally used OpenAI training data",
+            "Apple manipulated financial disclosures about its AI valuation"
+          ],
+          "correctIndex": 1,
+          "explanation": "OpenAI's countersuit argues that Apple's trade secret claims are pretextual and represent a competitive effort to impede OpenAI's development of consumer AI hardware that competes with Apple's own devices."
+        }
+      ]
+    },
+    {
+      "id": "article-kenya-ai-agent-payments-nov28",
+      "type": "article",
+      "title": "Kenya's Data Regulator Requires Human Approval Before AI Agents Execute Financial Transactions",
+      "sourceUrl": "https://samonai.substack.com/p/ai-brief-november-28-2026",
+      "verified": false,
+      "publishedAt": "2026-11-28",
+      "topics": ["ai-engineering", "ai-industry"],
+      "summary": "Kenya's Office of the Data Protection Commissioner issued guidance requiring that AI agents performing financial operations—including payments, transfers, account suspensions, and sharing of personal data—must obtain documented human approval before executing those actions. The ruling positions Kenya among the first African nations to establish a formal human-in-the-loop framework specifically for agentic AI systems.",
+      "keyConcepts": [
+        "Human-in-the-loop AI governance",
+        "AI agent financial oversight requirements",
+        "Data protection for agentic systems",
+        "African AI regulation precedents"
+      ],
+      "whyItMatters": "As AI agents become capable of autonomous financial transactions, Kenya's requirement for documented human approval sets a precedent that could influence how agentic systems are regulated across emerging markets and may serve as a model for broader international standards.",
+      "tags": ["ai-agents", "kenya", "regulation", "fintech", "human-oversight", "data-protection"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What specific requirement did Kenya's data protection office impose on AI agents handling financial tasks?",
+          "options": [
+            "AI agents must register with the central bank before performing transactions",
+            "Transactions above $1,000 require two AI agents to approve simultaneously",
+            "Documented human approval must be obtained before any financial action is executed",
+            "AI agents must file quarterly compliance reports with the DPC"
+          ],
+          "correctIndex": 2,
+          "explanation": "Kenya's DPC ruling requires that AI agents must not make payments, transfers, account suspensions, or share personal financial data without 'documented human approval,' establishing a mandatory human checkpoint in agentic financial workflows."
+        },
+        {
+          "question": "Why is Kenya's ruling considered significant beyond Africa?",
+          "options": [
+            "It is the most stringent AI regulation globally, banning all autonomous AI agents",
+            "It's the first regulation of any kind specifically targeting AI systems worldwide",
+            "It positions Kenya among the first to create explicit human-in-the-loop rules for AI agents, potentially influencing global standards",
+            "It directly prohibits international AI companies from operating in Africa"
+          ],
+          "correctIndex": 2,
+          "explanation": "Kenya's framework is notable because it creates explicit governance for the agentic AI category and could serve as a model for other African and emerging-market regulators grappling with similar issues."
+        }
+      ]
+    }
+  ]
+}
