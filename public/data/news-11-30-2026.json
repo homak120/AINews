@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-30T08:00:00Z",
+  "generatedAt": "2026-11-30T14:00:00Z",
   "weekOf": "2026-11-30",
   "coverageStart": "2026-11-29",
-  "coverageEnd": "2026-11-29",
+  "coverageEnd": "2026-11-30",
   "items": [
     {
       "id": "article-trump-super-intelligence-ai-terminology-20261129",
@@ -100,6 +100,105 @@
           "options": ["A security AI agent", "A committee of AI verifiers", "Human engineers", "An automated merge bot"],
           "correctIndex": 2,
           "explanation": "Human engineers retain final approval authority — the AI security gate can block a merge, but it cannot approve one. This keeps humans in the loop for the final shipping decision."
+        }
+      ]
+    },
+    {
+      "id": "article-apple-siri-ai-news-publishers-20261130",
+      "type": "article",
+      "title": "Apple Finalizes Deals with Major News Publishers to Power Siri AI Answers",
+      "sourceUrl": "https://9to5mac.com/2026/11/30/apple-announces-siri-ai-upgrade-to-integrate-news-from-many-publishers",
+      "verified": false,
+      "publishedAt": "2026-11-30",
+      "topics": ["ai-industry"],
+      "summary": "Apple announced it has signed commercial agreements with major news publishers — including AP, The Atlantic, CNN, and The Washington Post — to integrate current reporting into Siri AI's answers. Under the deals, publishers earn revenue each time their content is surfaced or cited by Siri. The announcement marks a significant departure from earlier AI industry norms where model training and inference relied on publisher content without payment.",
+      "keyConcepts": [
+        "AI content licensing",
+        "Siri AI real-time news integration",
+        "publisher revenue from AI queries",
+        "Apple AI strategy"
+      ],
+      "whyItMatters": "Apple's paid publisher deals set a new commercial precedent for how AI assistants access and monetize news content, putting pressure on Google, OpenAI, and others to establish clearer compensation frameworks with the media industry.",
+      "tags": ["apple", "siri-ai", "news-publishers", "ai-licensing", "content-deals", "media"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "Under Apple's publisher deals for Siri AI, when do publishers receive payment?",
+          "options": ["A flat annual fee regardless of usage", "Each time their content is used or displayed in Siri AI answers", "Only when users click through to the publisher's site", "Only when content is used in model training"],
+          "correctIndex": 1,
+          "explanation": "Apple's arrangement pays publishers each time their content is used or displayed in a Siri AI response — a usage-based model rather than a flat training license."
+        },
+        {
+          "question": "Which of the following publishers was NOT mentioned as part of Apple's Siri AI content deals?",
+          "options": ["The Washington Post", "CNN", "The New York Times", "The Associated Press"],
+          "correctIndex": 2,
+          "explanation": "AP, The Atlantic, CNN, and The Washington Post were named in coverage of Apple's publisher agreements. The New York Times was not mentioned among the announced partners."
+        }
+      ]
+    },
+    {
+      "id": "article-china-telecom-xing41-open-model-20261130",
+      "type": "article",
+      "title": "China Telecom Releases Xing4.1 Preview: 285B Open-Weight Model Trained on Huawei Chips",
+      "sourceUrl": "https://samonai.substack.com/p/ai-brief-november-30-2026",
+      "verified": false,
+      "publishedAt": "2026-11-30",
+      "topics": ["ai-research"],
+      "summary": "China Telecom's Xing AI unit released Xing4.1 Preview, an open-weight language model with 285 billion total parameters. The model was trained entirely on 8,192 Huawei Ascend 910C chips, making it one of the most capable Chinese open-weight models developed without access to Nvidia hardware. Its release comes as U.S. export controls on advanced AI chips remain in force, demonstrating China's growing domestic AI hardware ecosystem.",
+      "keyConcepts": [
+        "open-weight language models",
+        "Huawei Ascend 910C chips",
+        "China AI hardware independence",
+        "export control implications"
+      ],
+      "whyItMatters": "Xing4.1 Preview signals that Chinese AI development is maturing on domestic hardware, suggesting export controls alone may not be sufficient to slow China's AI progress and that Huawei's AI chip ecosystem is becoming a credible alternative to Nvidia.",
+      "tags": ["china-telecom", "xing", "open-weight-model", "huawei-ascend", "ai-chips", "export-controls"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "How many parameters does China Telecom's Xing4.1 Preview model have?",
+          "options": ["70 billion", "140 billion", "285 billion", "405 billion"],
+          "correctIndex": 2,
+          "explanation": "Xing4.1 Preview was released with 285 billion total parameters, making it one of the largest open-weight models released by a Chinese state-affiliated organization."
+        },
+        {
+          "question": "Which AI chip was used to train the Xing4.1 Preview model?",
+          "options": ["Nvidia H100", "Nvidia H800", "Huawei Ascend 910C", "Google TPU v5"],
+          "correctIndex": 2,
+          "explanation": "Xing4.1 Preview was trained on 8,192 Huawei Ascend 910C chips, demonstrating China's ability to develop frontier-class open models on domestically produced hardware."
+        }
+      ]
+    },
+    {
+      "id": "article-bank-of-england-ai-financing-warning-20261130",
+      "type": "article",
+      "title": "Bank of England Warns of Circular Financing Risks as AI Data Center Debt Surges",
+      "sourceUrl": "https://bestproductivityresources.com/articles/ai-and-tech-news-30-november-2026",
+      "verified": false,
+      "publishedAt": "2026-11-30",
+      "topics": ["ai-industry"],
+      "summary": "The Bank of England flagged systemic risks from complex, circular financing arrangements among large AI companies, warning that interconnected debt structures could amplify shocks across the financial system. Citing Morgan Stanley estimates, the report noted that $700 billion in data center spending is expected between 2026 and 2028, largely financed by private credit. The BoE expressed concern that these structures create hidden leverage and concentration risk not fully visible to traditional bank regulators.",
+      "keyConcepts": [
+        "AI data center financing",
+        "systemic financial risk",
+        "private credit markets",
+        "circular investment structures"
+      ],
+      "whyItMatters": "As AI infrastructure spending scales into the hundreds of billions, the financial system is absorbing risks that regulators are only beginning to map — the Bank of England's warning signals that the AI investment boom carries macroeconomic consequences beyond the tech sector.",
+      "tags": ["bank-of-england", "ai-finance", "data-center", "systemic-risk", "private-credit", "ai-infrastructure"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What total amount of data center spending did the Bank of England report cite for the 2026–2028 period?",
+          "options": ["$150 billion", "$350 billion", "$700 billion", "$1.2 trillion"],
+          "correctIndex": 2,
+          "explanation": "The Bank of England cited Morgan Stanley estimates of $700 billion in data center spending between 2026 and 2028, most of it financed through private credit markets."
+        },
+        {
+          "question": "What financial structure did the Bank of England specifically flag as a systemic concern?",
+          "options": ["Over-reliance on sovereign bond collateral", "Circular financing arrangements among large AI firms", "Excessive AI startup IPO valuations", "Central bank digital currency exposure"],
+          "correctIndex": 1,
+          "explanation": "The BoE warned about complex, circular financing structures in which large AI firms are interconnected through debt arrangements, creating hidden leverage and concentration risk."
         }
       ]
     }
