@@ -1,0 +1,107 @@
+{
+  "generatedAt": "2026-11-30T08:00:00Z",
+  "weekOf": "2026-11-30",
+  "coverageStart": "2026-11-29",
+  "coverageEnd": "2026-11-29",
+  "items": [
+    {
+      "id": "article-trump-super-intelligence-ai-terminology-20261129",
+      "type": "article",
+      "title": "Trump Pushes \"Super Intelligence\" Over \"AI\" in Official Parlance, SEC Filing Changes Loom",
+      "sourceUrl": "https://www.washingtonpost.com/politics/2026/11/29/fox-news-host-refers-ai-after-trump-criticized-her-not-saying-super-intelligence",
+      "verified": false,
+      "publishedAt": "2026-11-29",
+      "topics": ["ai-industry"],
+      "summary": "President Trump publicly criticized Fox News host Shannon Bream for using the term \"AI\" on air rather than his preferred term \"super intelligence.\" Trump said SEC Chairman Paul Atkins would soon make \"super intelligence\" a mandatory term in regulatory filings. The on-air clash highlights a growing effort by the Trump administration to reshape how artificial intelligence is officially discussed and regulated.",
+      "keyConcepts": [
+        "AI terminology standardization",
+        "SEC regulatory filings",
+        "political influence on AI discourse",
+        "super intelligence vs. artificial intelligence framing"
+      ],
+      "whyItMatters": "If the SEC adopts \"super intelligence\" as a mandated filing term, companies marketing AI products would need to rebrand their descriptions to investors, potentially reshaping how the public, regulators, and financial markets discuss AI risks and capabilities.",
+      "tags": ["trump", "super-intelligence", "ai-regulation", "sec", "terminology", "ai-policy"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What term did President Trump say should replace 'AI' in official usage?",
+          "options": ["Superintelligence", "Cognitive Computing", "Super Intelligence", "Advanced Machine Learning"],
+          "correctIndex": 2,
+          "explanation": "Trump used the term 'super intelligence' (two words) as his preferred replacement for 'artificial intelligence' or 'AI,' and indicated he would push for it to be required in SEC filings."
+        },
+        {
+          "question": "Which government agency was identified as a potential enforcer of the new AI terminology requirement?",
+          "options": ["FTC", "CISA", "SEC", "NIST"],
+          "correctIndex": 2,
+          "explanation": "Trump said SEC Chairman Paul Atkins would make 'super intelligence' a mandatory term for companies to use in regulatory filings with the Securities and Exchange Commission."
+        }
+      ]
+    },
+    {
+      "id": "article-google-deepmind-recursive-self-improvement-20261129",
+      "type": "article",
+      "title": "Google DeepMind: Recursive AI Self-Improvement Is Accelerating Model Development",
+      "sourceUrl": "https://pymnts.com/news/artificial-intelligence/2026/google-says-self-improvement-driving-ai-advances",
+      "verified": false,
+      "publishedAt": "2026-11-29",
+      "topics": ["ai-research"],
+      "summary": "Google DeepMind's new leader Koray Kavukcuoglu said that recursive self-improvement — where AI systems contribute to developing their own next-generation models — is a key driver behind faster model release cadences. Kavukcuoglu, who took over daily operational oversight of DeepMind in August 2026, said the company remains focused on achieving artificial general intelligence. His comments signal a new era where AI development is partly automated, with current models participating in the creation of future ones.",
+      "keyConcepts": [
+        "recursive self-improvement",
+        "artificial general intelligence (AGI)",
+        "automated AI research",
+        "Google DeepMind leadership transition"
+      ],
+      "whyItMatters": "Google DeepMind's public acknowledgment of recursive self-improvement as a driving mechanism marks a potential inflection point: if AI systems can meaningfully accelerate their own development, timelines to more capable AI could compress faster than expected, raising new questions about oversight, safety, and control.",
+      "tags": ["google-deepmind", "recursive-self-improvement", "agi", "koray-kavukcuoglu", "ai-safety", "model-development"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What term describes AI systems that contribute to developing or improving their own successors?",
+          "options": ["Transfer learning", "Recursive self-improvement", "Constitutional AI", "Federated training"],
+          "correctIndex": 1,
+          "explanation": "Recursive self-improvement refers to AI systems participating in developing or improving their successors, creating a feedback loop that can accelerate capability development over time."
+        },
+        {
+          "question": "Who took over as the operational head of Google DeepMind in August 2026?",
+          "options": ["Demis Hassabis", "Sergey Brin", "Koray Kavukcuoglu", "Logan Kilpatrick"],
+          "correctIndex": 2,
+          "explanation": "Koray Kavukcuoglu took over daily operational oversight of DeepMind in August 2026, while Demis Hassabis moved to a chair-level role at Alphabet."
+        }
+      ]
+    },
+    {
+      "id": "article-anthropic-claude-code-review-security-gate-20261129",
+      "type": "article",
+      "title": "Anthropic's Claude Code Review Agents Now Gate Merges on Security Findings",
+      "sourceUrl": "https://infoq.com/news/2026/11/claude-code-review",
+      "verified": false,
+      "publishedAt": "2026-11-29",
+      "topics": ["ai-engineering"],
+      "summary": "Anthropic's Claude Code Review system now includes a dedicated security review agent that can block pull request merges when unresolved security issues remain. When a PR is opened, multiple AI agents independently investigate findings, and a second group verifies them before a security gate decision is made. The system has increased the rate of substantial review comments at Anthropic from 16% of PRs to 54%, while keeping human engineers as the final approval authority.",
+      "keyConcepts": [
+        "AI code review agents",
+        "automated security scanning",
+        "merge gates and PR blocking",
+        "multi-agent verification workflow"
+      ],
+      "whyItMatters": "Giving AI agents gate-keeping authority over code merges represents a significant shift in how software development workflows are structured — autonomous agents now have a formal blocking role in shipping decisions, not just advisory capacity.",
+      "tags": ["anthropic", "claude-code", "code-review", "ai-engineering", "devsecops", "agentic-ai"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What percentage of pull requests at Anthropic received substantial review comments AFTER Claude Code Review was implemented?",
+          "options": ["16%", "32%", "54%", "78%"],
+          "correctIndex": 2,
+          "explanation": "Before AI code review, only 16% of PRs at Anthropic received substantial review comments. With Claude Code Review, that rate jumped to 54%, demonstrating a major improvement in review coverage."
+        },
+        {
+          "question": "In Anthropic's Claude Code Review workflow, which party makes the final PR approval decision?",
+          "options": ["A security AI agent", "A committee of AI verifiers", "Human engineers", "An automated merge bot"],
+          "correctIndex": 2,
+          "explanation": "Human engineers retain final approval authority — the AI security gate can block a merge, but it cannot approve one. This keeps humans in the loop for the final shipping decision."
+        }
+      ]
+    }
+  ]
+}
