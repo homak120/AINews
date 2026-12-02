@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-02T03:15:34.000Z",
+  "generatedAt": "2026-12-02T07:42:00.000Z",
   "weekOf": "2026-11-30",
   "coverageStart": "2026-12-01",
-  "coverageEnd": "2026-12-01",
+  "coverageEnd": "2026-12-02",
   "items": [
     {
       "id": "article-amazon-ergo-open-weight-20261202",
@@ -130,6 +130,92 @@
           ],
           "correctIndex": 1,
           "explanation": "Bedrock Gateway (gated preview at launch) allows admins to set model access controls and dollar spending limits by user, group, or role—a critical cost-control mechanism as AI agents begin autonomously consuming cloud resources."
+        }
+      ]
+    },
+    {
+      "id": "article-mit-enterprise-ai-security-20261201",
+      "type": "article",
+      "title": "Securing the Enterprise with AI Detection and Response",
+      "sourceUrl": "https://technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response",
+      "verified": false,
+      "publishedAt": "2026-12-01",
+      "topics": ["ai-engineering", "ai-industry"],
+      "summary": "A McKinsey survey cited in MIT Technology Review finds that 40% of large-enterprise respondents are now scaling AI agents in at least one business function—up from 27% in 2025—as agentic AI moves beyond experimentation. But the same report raises a sharp security concern: unlike traditional software, AI agents can access sensitive data, invoke external tools, and act through identities that already hold elevated system privileges, creating an entirely new attack surface that conventional security tools weren't designed to detect. The piece argues enterprises need dedicated AI detection-and-response capabilities layered on top of existing security infrastructure.",
+      "keyConcepts": [
+        "AI agent security",
+        "runtime behavioral monitoring",
+        "privilege escalation via agents",
+        "AI detection and response"
+      ],
+      "whyItMatters": "As enterprises rush to deploy AI agents in production, security teams are inheriting a new class of risk—autonomous systems that can act at machine speed with real credentials—making AI-aware defense frameworks a critical investment alongside capability adoption.",
+      "tags": ["enterprise-security", "ai-agents", "risk-management", "agentic-ai", "ai-governance", "ai-engineering"],
+      "relatedIds": ["article-aws-reinvent-agent-governance-20261202", "article-globenewswire-agentic-deployment-20261202"],
+      "knowledgeChecks": [
+        {
+          "question": "According to the McKinsey survey cited in MIT Technology Review, how many large enterprises are scaling AI agents in at least one function as of late 2026?",
+          "options": [
+            "About 15% of respondents",
+            "About 27% of respondents",
+            "About 40% of respondents",
+            "About 65% of respondents"
+          ],
+          "correctIndex": 2,
+          "explanation": "The McKinsey survey found 40% of respondents at organizations with over $1 billion in annual revenue are scaling AI agents in at least one business function, up from 27% in 2025—a significant acceleration in enterprise deployment."
+        },
+        {
+          "question": "What makes AI agents a unique security risk compared to traditional software?",
+          "options": [
+            "They are written in dynamically typed languages that are harder to audit",
+            "They can autonomously access data, invoke external tools, and act through identities with elevated privileges",
+            "They require internet access that bypasses corporate firewalls",
+            "They produce non-deterministic outputs that cannot be logged reliably"
+          ],
+          "correctIndex": 1,
+          "explanation": "Unlike static software, AI agents operate dynamically—they can access sensitive data stores, call external APIs, and act under existing user or service identities that may have broad system privileges, creating risks that conventional security monitoring wasn't built to catch."
+        }
+      ]
+    },
+    {
+      "id": "article-globenewswire-agentic-deployment-20261202",
+      "type": "article",
+      "title": "AI Use Cases Shift Toward Scaled Deployment as Agentic and Multimodal AI Expand Across Industries",
+      "sourceUrl": "https://www.globenewswire.com/news-release/2026/12/02/3413986/0/en/ai-use-cases-shift-toward-scaled-deployment-as-agentic-and-multimodal-ai-expand-across-industries.html",
+      "verified": false,
+      "publishedAt": "2026-12-02",
+      "topics": ["ai-research", "ai-industry"],
+      "summary": "BCC Research's latest enterprise AI market analysis finds that organizations across healthcare, finance, logistics, retail, and telecom are moving decisively from AI pilot programs to scaled, enterprise-wide production deployments. The report highlights agentic AI and multimodal models as the two dominant technology vectors driving this shift, with the global enterprise AI market projected to reach $206.6 billion by 2031. Key enablers include the maturation of MCP (Model Context Protocol) servers, the emergence of regulated deployment frameworks under the EU AI Act, and new cost-optimization approaches using small language models (SLMs) for narrow, high-volume tasks alongside large models.",
+      "keyConcepts": [
+        "enterprise AI scaling",
+        "agentic AI production deployment",
+        "multimodal AI expansion",
+        "small language models (SLMs)"
+      ],
+      "whyItMatters": "The shift from AI experimentation to scaled deployment represents the inflection point the industry has been building toward—and signals that engineers, architects, and product teams who understand production-grade agentic systems will be in the highest demand over the next 3–5 years.",
+      "tags": ["enterprise-ai", "agentic-ai", "multimodal", "market-research", "ai-deployment", "small-language-models"],
+      "relatedIds": ["article-mit-enterprise-ai-security-20261201", "article-aws-reinvent-agent-governance-20261202"],
+      "knowledgeChecks": [
+        {
+          "question": "According to BCC Research's December 2026 report, what is the projected size of the global enterprise AI market by 2031?",
+          "options": [
+            "$48.3 billion",
+            "$99.5 billion",
+            "$206.6 billion",
+            "$412 billion"
+          ],
+          "correctIndex": 2,
+          "explanation": "BCC Research projects the global enterprise AI market will reach $206.6 billion by 2031, driven by agentic AI, multimodal models, and the broader adoption of AI across regulated industries like healthcare and finance."
+        },
+        {
+          "question": "What role do Small Language Models (SLMs) play in enterprise AI deployment strategies highlighted by the BCC Research report?",
+          "options": [
+            "SLMs replace large models entirely in production due to lower cost",
+            "SLMs are used only for pre-training data filtering",
+            "SLMs handle narrow, high-volume tasks while large models tackle complex reasoning",
+            "SLMs are exclusively used in mobile and edge device applications"
+          ],
+          "correctIndex": 2,
+          "explanation": "The report highlights a cost-optimization pattern where enterprises deploy SLMs for narrow, repetitive, high-volume tasks (like classification or extraction) while reserving large frontier models for complex reasoning—balancing capability with infrastructure economics."
         }
       ]
     }
