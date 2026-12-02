@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-01T00:00:00.000Z",
-  "weekOf": "2026-10-26",
+  "generatedAt": "2026-12-02T03:16:23.196Z",
+  "weekOf": "2026-10-30",
   "coverageStart": "2026-10-30",
   "coverageEnd": "2026-11-01",
   "items": [
@@ -11,7 +11,9 @@
       "sourceUrl": "https://siliconangle.com/2026/10/30/google-anthropic-and-others-to-support-new-ai-crawling-opt-out-standard",
       "verified": false,
       "publishedAt": "2026-10-30",
-      "topics": ["ai-industry"],
+      "topics": [
+        "ai-industry"
+      ],
       "summary": "Four major AI companies — Google, Anthropic, OpenAI, and Microsoft — announced support for a single robots.txt-style mechanism that allows website publishers to block AI training crawlers. Implementation timelines vary significantly: Anthropic says it has already started, OpenAI plans to act within months, while Google and Microsoft have committed to 2027 dates. The initiative is designed to replace the current patchwork of individual opt-out protocols each company maintains separately.",
       "keyConcepts": [
         "AI training data crawling",
@@ -20,8 +22,19 @@
         "multi-company industry standards"
       ],
       "whyItMatters": "A unified opt-out standard could shift the legal and ethical landscape for AI training data, but divergent rollout timelines mean publishers will remain in a gray zone for years. The move also signals that AI companies face increasing pressure from content creators to formalize consent.",
-      "tags": ["ai-policy", "web-crawling", "training-data", "content-rights", "industry-standards", "google", "anthropic", "openai"],
-      "relatedIds": ["article-ai-scraping-opt-out-risk-oct31"],
+      "tags": [
+        "ai-policy",
+        "web-crawling",
+        "training-data",
+        "content-rights",
+        "industry-standards",
+        "google",
+        "anthropic",
+        "openai"
+      ],
+      "relatedIds": [
+        "article-ai-scraping-opt-out-risk-oct31"
+      ],
       "knowledgeChecks": [
         {
           "question": "What mechanism are the major AI companies agreeing to support for content opt-out?",
@@ -54,7 +67,9 @@
       "sourceUrl": "https://www.kmob1003.com/2026/10/30/ai-layoffs-goldman-sachs-displaced-workers/",
       "verified": false,
       "publishedAt": "2026-10-30",
-      "topics": ["ai-career"],
+      "topics": [
+        "ai-career"
+      ],
       "summary": "A new Goldman Sachs research note finds that workers laid off from AI-exposed jobs face significantly worse re-employment outcomes than typical tech layoffs. Displaced workers in AI-impacted roles are roughly 10 percentage points more likely to still be unemployed a full year after losing their jobs. The note warns these lasting economic scars could intensify if a broader recession triggers a second wave of automation-driven layoffs.",
       "keyConcepts": [
         "AI-driven labor displacement",
@@ -63,7 +78,14 @@
         "re-employment difficulty"
       ],
       "whyItMatters": "This research puts hard numbers on what had been anecdotal: AI-related layoffs are not like typical tech downturns where workers quickly find equivalent roles. For anyone in knowledge-work roles, understanding which skills are AI-exposed is now a concrete career-planning concern.",
-      "tags": ["ai-jobs", "layoffs", "labor-market", "goldman-sachs", "workforce", "economic-impact"],
+      "tags": [
+        "ai-jobs",
+        "layoffs",
+        "labor-market",
+        "goldman-sachs",
+        "workforce",
+        "economic-impact"
+      ],
       "relatedIds": [],
       "knowledgeChecks": [
         {
@@ -97,7 +119,9 @@
       "sourceUrl": "https://www.progressiverobot.com/2026/10/31/ai-scraping-opt-out-publishers/",
       "verified": false,
       "publishedAt": "2026-10-31",
-      "topics": ["ai-industry"],
+      "topics": [
+        "ai-industry"
+      ],
       "summary": "While Google, Anthropic, OpenAI, and Microsoft's new unified AI crawling opt-out standard was widely praised, a new analysis argues publishers may be taking on unexpected risk. By formally opting out, publishers signal their content is not available for training — but companies can continue using already-scraped archives and licensed data under separate agreements. The piece argues that a formal opt-out may actually reduce publishers' legal leverage rather than increase it.",
       "keyConcepts": [
         "robots.txt opt-out",
@@ -106,8 +130,17 @@
         "training data licensing"
       ],
       "whyItMatters": "Publishers and content creators weighing whether to opt out of AI crawling need to understand that the legal and practical effects may not be as protective as assumed. The analysis highlights a gap between the intent and the actual legal outcome of the new standard.",
-      "tags": ["ai-policy", "content-rights", "publishing", "training-data", "legal-risk", "media"],
-      "relatedIds": ["article-ai-crawling-opt-out-standard-oct30"],
+      "tags": [
+        "ai-policy",
+        "content-rights",
+        "publishing",
+        "training-data",
+        "legal-risk",
+        "media"
+      ],
+      "relatedIds": [
+        "article-ai-crawling-opt-out-standard-oct30"
+      ],
       "knowledgeChecks": [
         {
           "question": "What is the main unintended risk the analysis identifies for publishers who formally opt out of AI crawling?",
@@ -141,7 +174,9 @@
       "verified": false,
       "publishedAt": "2026-10-31",
       "dateEstimated": true,
-      "topics": ["ai-industry"],
+      "topics": [
+        "ai-industry"
+      ],
       "summary": "OpenAI closed a funding round at $11.5 billion, well below its original $20-30 billion target, as a broader tech selloff driven by AI infrastructure spending concerns hit investor appetite. The company's valuation settled at $1.25 trillion, down from the $1.4 trillion the round initially sought. The fundraising comes amid intensifying questions about when AI investments will generate returns, with ChatGPT's market share reportedly declining through 2026.",
       "keyConcepts": [
         "AI company valuations",
@@ -150,7 +185,14 @@
         "ChatGPT market share"
       ],
       "whyItMatters": "OpenAI trimming its funding target signals a broader shift in how investors view AI company valuations at a time when infrastructure costs continue to grow and profitability timelines remain unclear. This comes as Anthropic prepares its own IPO, creating a high-stakes market test for AI business models.",
-      "tags": ["openai", "funding", "ai-valuation", "venture-capital", "market", "ai-bubble"],
+      "tags": [
+        "openai",
+        "funding",
+        "ai-valuation",
+        "venture-capital",
+        "market",
+        "ai-bubble"
+      ],
       "relatedIds": [],
       "knowledgeChecks": [
         {
@@ -185,7 +227,10 @@
       "verified": false,
       "publishedAt": "2026-11-01",
       "dateEstimated": true,
-      "topics": ["ai-engineering", "ai-industry"],
+      "topics": [
+        "ai-engineering",
+        "ai-industry"
+      ],
       "summary": "OpenAI announced that starting December 2026, subscribers on Plus, Pro, and Business plans will share a single token allowance across ChatGPT Work and Codex rather than maintaining separate quotas. The change also merges the ChatGPT Chat and Work surfaces into a unified experience. This follows the earlier desktop app consolidation in July and the organizational merger of the ChatGPT and Codex product teams in May 2026.",
       "keyConcepts": [
         "unified AI usage quotas",
@@ -194,7 +239,14 @@
         "subscription plan changes"
       ],
       "whyItMatters": "For developers and power users who rely on both ChatGPT Work and Codex for coding tasks, this change means their combined usage will now compete for a single shared pool. Understanding how the new quota is allocated matters for planning workflows that mix conversational AI and agentic coding tasks.",
-      "tags": ["openai", "chatgpt", "codex", "ai-coding", "product-update", "developer-tools"],
+      "tags": [
+        "openai",
+        "chatgpt",
+        "codex",
+        "ai-coding",
+        "product-update",
+        "developer-tools"
+      ],
       "relatedIds": [],
       "knowledgeChecks": [
         {

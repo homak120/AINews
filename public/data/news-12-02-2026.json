@@ -1,0 +1,137 @@
+{
+  "generatedAt": "2026-12-02T03:15:34.000Z",
+  "weekOf": "2026-11-30",
+  "coverageStart": "2026-12-01",
+  "coverageEnd": "2026-12-01",
+  "items": [
+    {
+      "id": "article-amazon-ergo-open-weight-20261202",
+      "type": "article",
+      "title": "Amazon Debuts Ergo, Its First Open-Weight AI Model, at AWS re:Invent 2026",
+      "sourceUrl": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+      "verified": false,
+      "publishedAt": "2026-12-01",
+      "topics": ["ai-engineering", "ai-industry"],
+      "summary": "Amazon unveiled Ergo at AWS re:Invent 2026 in Las Vegas—its first open-weight foundational AI model, available for free on Hugging Face. Built for coding agents and agentic work, Ergo delivers over 400 tokens per second on Trainium3 hardware and up to 2,200 tokens per second on the new Trainium3SR inference accelerator, which Amazon says is 5x faster than standard Trainium3. The model positions Amazon directly against Meta Llama and Google Gemma in the open-weight race.",
+      "keyConcepts": [
+        "open-weight models",
+        "coding agents",
+        "Trainium3SR hardware",
+        "inference throughput"
+      ],
+      "whyItMatters": "Amazon's entry into the open-weight model space—after years of closed Nova models—gives enterprises a free, deployable frontier AI model and sets up a direct competitive clash with Meta and Google in the increasingly critical open-source AI ecosystem.",
+      "tags": ["amazon", "ergo", "open-weight", "aws-reinvent", "trainium", "coding-agents"],
+      "relatedIds": ["article-aws-reinvent-agent-governance-20261202", "article-forbes-amazon-ai-primary-customer-20261202"],
+      "knowledgeChecks": [
+        {
+          "question": "What makes Amazon's Ergo model a strategic departure from its previous Nova models?",
+          "options": [
+            "Ergo only runs on AWS Bedrock and cannot be self-hosted",
+            "Ergo is an open-weight model freely downloadable from Hugging Face",
+            "Ergo requires Nvidia H100 GPUs to run inference",
+            "Ergo is a text-to-image model, unlike Nova's language focus"
+          ],
+          "correctIndex": 1,
+          "explanation": "Unlike Amazon's closed Nova models, Ergo is released with open weights on Hugging Face, meaning anyone can download and run it outside of AWS—a first for Amazon in the frontier model space."
+        },
+        {
+          "question": "Amazon's Trainium3SR chip achieves 2,200 tokens/sec by pairing Trainium3 with what?",
+          "options": [
+            "An additional GPU for parallel processing",
+            "A static RAM (SRAM) chip for high-speed memory access",
+            "An FPGA for custom instruction execution",
+            "A TPU co-processor from Google"
+          ],
+          "correctIndex": 1,
+          "explanation": "Trainium3SR combines Amazon's Trainium3 chip with a secondary static random-access memory (SRAM) chip, eliminating memory bandwidth bottlenecks and enabling roughly 5x faster throughput than standard Trainium3."
+        }
+      ]
+    },
+    {
+      "id": "article-aws-reinvent-agent-governance-20261202",
+      "type": "article",
+      "title": "AWS re:Invent 2026: Greenlight and IAM for Agents Bring Enterprise Trust to AI Deployments",
+      "sourceUrl": "https://itwire.com/business-it-news/data/aws-re-invent-2026-matt-garmans-keynote-takes-on-trust-cost-and-security-to-get-ai-agents-out-of-the-pilot-phase",
+      "verified": false,
+      "publishedAt": "2026-12-01",
+      "topics": ["ai-engineering", "ai-industry"],
+      "summary": "AWS CEO Matt Garman used his re:Invent 2026 keynote to address why enterprise AI agents are stuck in pilot phase: trust, cost, and security. Amazon announced three governance features to address these barriers: Greenlight, a preview service for rule-based AI agent behavior enforcement; IAM for Agents, which gives each AI agent its own cloud identity; and Bedrock Gateway, allowing admins to set model access controls and spending limits by user, group, or role. OpenAI CEO Sam Altman also joined the keynote, highlighting the deepening AWS–OpenAI partnership.",
+      "keyConcepts": [
+        "AI agent governance",
+        "IAM for Agents",
+        "Greenlight rule enforcement",
+        "Bedrock Gateway access controls"
+      ],
+      "whyItMatters": "By giving AI agents formal identities, spending limits, and enforceable business rules, AWS is building the enterprise trust infrastructure needed to move AI agents from demos into real production systems at the scale enterprises require.",
+      "tags": ["aws", "reinvent-2026", "ai-agents", "greenlight", "iam", "bedrock-gateway", "enterprise-ai"],
+      "relatedIds": ["article-amazon-ergo-open-weight-20261202", "article-forbes-amazon-ai-primary-customer-20261202"],
+      "knowledgeChecks": [
+        {
+          "question": "What AWS re:Invent 2026 feature assigns each AI agent its own distinct cloud identity?",
+          "options": [
+            "AWS Greenlight",
+            "Amazon Bedrock Gateway",
+            "IAM for Agents",
+            "AWS Continuum"
+          ],
+          "correctIndex": 2,
+          "explanation": "IAM for Agents extends AWS Identity and Access Management to AI agents, assigning each agent its own distinct cloud identity so their actions can be tracked, permissioned, and audited independently of the humans who deployed them."
+        },
+        {
+          "question": "According to Matt Garman's re:Invent 2026 keynote, what three barriers keep enterprise AI agents stuck in pilot phase?",
+          "options": [
+            "Speed, accuracy, and integration complexity",
+            "Trust, cost, and security",
+            "Data quality, compute access, and ML expertise",
+            "Latency, hallucinations, and regulatory compliance"
+          ],
+          "correctIndex": 1,
+          "explanation": "Garman framed AWS's entire agentic cloud strategy around enterprises' three largest concerns about deploying AI agents in production: they don't yet trust agents to act autonomously, worry about unpredictable cloud costs, and face security and audit requirements that existing tools don't meet."
+        }
+      ]
+    },
+    {
+      "id": "article-forbes-amazon-ai-primary-customer-20261202",
+      "type": "article",
+      "title": "Amazon Has a New Primary Customer — and It Isn't Human",
+      "sourceUrl": "https://www.forbes.com/sites/johnkoetsier/2026/12/01/amazon-has-a-new-primary-customer-and-it-isnt-human/",
+      "verified": false,
+      "publishedAt": "2026-12-01",
+      "topics": ["ai-industry", "ai-career"],
+      "summary": "Forbes analyst John Koetsier argues that Amazon's AWS re:Invent 2026 announcements reveal a fundamental repositioning: AI agents, not humans, are becoming Amazon's primary cloud customers. The Ergo model, IAM for Agents, Greenlight governance, and Bedrock Gateway collectively form an infrastructure designed for AI-to-AI transactions, where agents autonomously provision resources, make API calls, and consume cloud services. This shift has profound implications for how cloud pricing, service design, and developer career paths will evolve.",
+      "keyConcepts": [
+        "AI-to-AI economy",
+        "agentic cloud computing",
+        "autonomous resource provisioning",
+        "AI agent identity and billing"
+      ],
+      "whyItMatters": "If AWS is redesigning its platform for AI agents as primary users rather than humans, it signals a fundamental shift in the cloud industry—and in what skills, architectures, and career paths will matter for the next generation of software engineers and cloud practitioners.",
+      "tags": ["amazon", "aws", "ai-agents", "cloud-economics", "agentic-ai", "future-of-work", "ai-strategy"],
+      "relatedIds": ["article-amazon-ergo-open-weight-20261202", "article-aws-reinvent-agent-governance-20261202"],
+      "knowledgeChecks": [
+        {
+          "question": "In the emerging agentic cloud model discussed at AWS re:Invent 2026, who primarily consumes cloud services?",
+          "options": [
+            "Human developers provisioning infrastructure manually",
+            "Enterprise IT administrators managing systems",
+            "AI agents autonomously calling APIs and provisioning resources",
+            "Data scientists running batch training jobs"
+          ],
+          "correctIndex": 2,
+          "explanation": "The agentic cloud model envisions AI agents as autonomous consumers of cloud services—making API calls, spinning up resources, and paying for compute without direct human involvement in each transaction, requiring new identity, billing, and governance primitives."
+        },
+        {
+          "question": "Which AWS re:Invent 2026 feature helps control how much an AI agent can spend on cloud resources?",
+          "options": [
+            "AWS Cost Explorer budgets",
+            "Bedrock Gateway with dollar limits by user, group, or role",
+            "IAM for Agents spending caps",
+            "AWS Greenlight billing rules"
+          ],
+          "correctIndex": 1,
+          "explanation": "Bedrock Gateway (gated preview at launch) allows admins to set model access controls and dollar spending limits by user, group, or role—a critical cost-control mechanism as AI agents begin autonomously consuming cloud resources."
+        }
+      ]
+    }
+  ]
+}
