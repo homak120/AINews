@@ -1,0 +1,182 @@
+{
+  "generatedAt": "2026-12-03T12:00:00.000Z",
+  "weekOf": "2026-11-30",
+  "coverageStart": "2026-12-02",
+  "coverageEnd": "2026-12-03",
+  "items": [
+    {
+      "id": "article-characterai-bankruptcy-sale-20261203",
+      "type": "article",
+      "title": "Character.AI December Bankruptcy Sale Races Ahead Despite Kids' Data Privacy Concerns",
+      "sourceUrl": "https://techpolicy.press/characterai-december-bankruptcy-sale-is-too-soon-to-protect-kids-data",
+      "verified": false,
+      "publishedAt": "2026-12-02",
+      "dateEstimated": true,
+      "topics": ["ai-industry"],
+      "summary": "Character.AI's bankruptcy court is proceeding with a December auction of user chat data belonging to more than 20 million people—including an estimated 2 million minors—to a buyer identified as a day-old LLC called Smirks and Pangs for $10 million. A coalition of 42 state attorneys general has moved to block the sale, arguing that the company's privacy policy does not clearly authorize reselling intimate chat logs, and that an expedited timeline gives insufficient time to protect children's data. The Department of Justice's bankruptcy office has flagged that the privacy terms are ambiguous, while Disney separately secured a $20 million non-exclusive IP license that explicitly excludes user data.",
+      "keyConcepts": [
+        "AI companion data privacy",
+        "bankruptcy asset sale",
+        "children's data protection",
+        "consent and data licensing"
+      ],
+      "whyItMatters": "The Character.AI sale is a landmark test of whether user data generated through intimate AI interactions can be treated as a commercial asset in bankruptcy—setting a precedent for every AI consumer app that holds sensitive conversation data.",
+      "tags": ["character-ai", "bankruptcy", "data-privacy", "children-safety", "ai-consumer", "regulation"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What is the core legal controversy in the Character.AI bankruptcy data sale?",
+          "options": [
+            "Whether the sale price of $10M is below fair market value",
+            "Whether the existing privacy policy authorizes the company to sell user chat logs",
+            "Whether Disney's IP license takes priority over the data sale",
+            "Whether the bankruptcy court has jurisdiction over digital assets"
+          ],
+          "correctIndex": 1,
+          "explanation": "The DOJ and 42 state AGs argue that Character.AI's privacy policy is ambiguous about whether it permits selling user conversations as a commercial asset—which is the central legal question the court must resolve before the sale can proceed."
+        },
+        {
+          "question": "Which group has formally moved to block the Character.AI data sale?",
+          "options": [
+            "The Federal Trade Commission",
+            "A coalition of 42 state attorneys general",
+            "The Electronic Frontier Foundation",
+            "The Consumer Financial Protection Bureau"
+          ],
+          "correctIndex": 1,
+          "explanation": "A coalition of 42 state attorneys general filed a motion asking the court to deny the proposed sale terms, reject Smirks and Pangs as the lead bidder, and deny the $350,000 break-up fee."
+        }
+      ]
+    },
+    {
+      "id": "article-discovery-loop-funding-20261203",
+      "type": "article",
+      "title": "Jeff Dean's Discovery Loop Closes ~$1B Round to Automate AI Research",
+      "sourceUrl": "https://letsdatascience.com/news/jeff-dean-discusses-1-billion-discovery-loop-round-6740ad0c",
+      "verified": false,
+      "publishedAt": "2026-12-03",
+      "topics": ["ai-research", "ai-industry"],
+      "summary": "Discovery Loop, the AI-for-science startup founded by former Google Brain chief Jeff Dean alongside Sanjay Ghemawat, Quoc Le, and Oriol Vinyals, has completed a financing round in the vicinity of $1 billion, backed by Radical Ventures, Khosla Ventures, Lightspeed, Kleiner Perkins, and Alphabet. The startup's mission is to automate machine learning, engineering, and scientific discovery—positioning itself as infrastructure for the next generation of AI-driven research. The round comes after months of negotiations that at various points targeted valuations from $10 billion to $50 billion.",
+      "keyConcepts": [
+        "AI for scientific discovery",
+        "automated machine learning research",
+        "frontier AI lab founders",
+        "AI infrastructure investment"
+      ],
+      "whyItMatters": "Discovery Loop assembles some of the deepest ML talent ever at a single startup, and its goal of automating the AI research process itself—if successful—could dramatically accelerate the pace at which AI systems improve, raising both transformative opportunity and safety questions.",
+      "tags": ["discovery-loop", "jeff-dean", "ai-research", "funding", "scientific-automation", "frontier-ai"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What is Discovery Loop's stated mission?",
+          "options": [
+            "Build frontier large language models to compete with OpenAI",
+            "Automate machine learning, engineering, and scientific discovery",
+            "Provide cloud AI infrastructure for enterprise customers",
+            "Develop open-source robotics models for manufacturing"
+          ],
+          "correctIndex": 1,
+          "explanation": "Discovery Loop was incorporated as a public benefit corporation with the stated goal of automating the scientific method—specifically machine learning research and engineering—not to build consumer AI products."
+        },
+        {
+          "question": "Which of the following is a lead investor in Discovery Loop's round?",
+          "options": [
+            "Sequoia Capital",
+            "Andreessen Horowitz",
+            "Radical Ventures",
+            "Tiger Global"
+          ],
+          "correctIndex": 2,
+          "explanation": "Radical Ventures and Khosla Ventures co-led Discovery Loop's initial funding round, with participation from Lightspeed, Kleiner Perkins, Doerr Capital, and Alphabet."
+        }
+      ]
+    },
+    {
+      "id": "article-akamai-agentic-security-20261203",
+      "type": "article",
+      "title": "Akamai Launches Agentic Security Framework to Inventory and Govern AI Agents at the Edge",
+      "sourceUrl": "https://www.akamai.com/newsroom/press-release/akamai-unveils-agentic-security-framework-to-power-trusted-ai-driven-interactions-and-commerce",
+      "verified": false,
+      "publishedAt": "2026-12-03",
+      "topics": ["ai-engineering", "ai-industry"],
+      "summary": "Akamai Technologies announced an agentic security framework that lets enterprises continuously inventory every internally built and third-party AI agent operating across their infrastructure, then apply identity, behavioral governance, and edge security controls in a unified layer. The framework integrates with MuleSoft, Skyfire, and Experian's 'Know Your Agent' (KYA) initiative, letting organizations discover agents that bypass corporate security—a gap Akamai's own research says affects nearly half of all enterprise AI usage. The product builds on the company's existing API security and LayerX browser security acquisitions.",
+      "keyConcepts": [
+        "AI agent inventory and governance",
+        "shadow AI detection",
+        "Know Your Agent (KYA)",
+        "behavioral security controls"
+      ],
+      "whyItMatters": "As enterprises deploy hundreds of autonomous agents across their stacks, the ability to discover and govern every agent—including those procured without IT approval—is fast becoming a core security requirement, and Akamai's edge position gives it unusual visibility into agent-to-agent traffic.",
+      "tags": ["akamai", "ai-agents", "enterprise-security", "governance", "shadow-ai", "mcp"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "According to Akamai's research, what percentage of enterprise AI usage bypasses corporate security controls?",
+          "options": [
+            "About 10%",
+            "About 25%",
+            "Nearly half",
+            "About 75%"
+          ],
+          "correctIndex": 2,
+          "explanation": "Akamai's research found that nearly half of enterprise AI use bypasses corporate security, creating significant shadow AI visibility gaps that the new agentic security framework is designed to close."
+        },
+        {
+          "question": "What is the 'Know Your Agent' (KYA) framework that Akamai is participating in?",
+          "options": [
+            "A government regulation requiring AI agents to register with the FTC",
+            "An industry initiative for agents to declare their identity, origin, and intent",
+            "An open-source standard for AI agent API authentication",
+            "A Akamai-proprietary protocol for edge-based AI routing"
+          ],
+          "correctIndex": 1,
+          "explanation": "KYA is an industry framework developed with Skyfire and Experian that enables AI agents to cryptographically declare who they are, where they originated, and what they intend to do—giving enterprise security teams the context needed to make trust decisions."
+        }
+      ]
+    },
+    {
+      "id": "article-nsa-quantum-encryption-20261203",
+      "type": "article",
+      "title": "NSA Urges Enterprises to Accelerate Migration to Post-Quantum Cryptography",
+      "sourceUrl": "https://www.nsa.gov/Cybersecurity/Post-Quantum-Cybersecurity-Resources/",
+      "verified": false,
+      "publishedAt": "2026-12-03",
+      "dateEstimated": true,
+      "topics": ["ai-engineering"],
+      "summary": "The NSA, joined by CISA and international partners including Australia's ACSC, issued updated guidance urging enterprises and national security systems to accelerate migration to quantum-resistant cryptographic algorithms, citing accelerating warnings from AI laboratories about progress toward cryptographically relevant quantum computers. The joint advisory calls for prioritizing migration of public-key encryption systems first, as these are most vulnerable to harvest-now-decrypt-later attacks where adversaries collect encrypted traffic today to decrypt when quantum computers mature. Organizations are advised to inventory cryptographic dependencies and begin phased migration immediately.",
+      "keyConcepts": [
+        "post-quantum cryptography (PQC)",
+        "harvest-now-decrypt-later attacks",
+        "NIST PQC standards",
+        "quantum-resistant algorithms"
+      ],
+      "whyItMatters": "AI labs' accelerating progress on quantum simulation and optimization has shortened timelines for cryptographically relevant quantum computers; the NSA warning signals that the window to migrate existing encryption infrastructure before it becomes vulnerable is narrowing faster than previously anticipated.",
+      "tags": ["nsa", "post-quantum-cryptography", "cybersecurity", "quantum-computing", "encryption", "cisa"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What is a 'harvest-now-decrypt-later' attack in the context of quantum computing?",
+          "options": [
+            "An attack where hackers compromise quantum computers before they are deployed",
+            "Collecting encrypted data today to decrypt it in the future using quantum computers",
+            "Using AI to find weaknesses in post-quantum cryptographic algorithms",
+            "Stealing quantum encryption keys during key exchange"
+          ],
+          "correctIndex": 1,
+          "explanation": "In a harvest-now-decrypt-later attack, adversaries collect and store encrypted communications today—which are unreadable with current technology—with the intent to decrypt them once sufficiently powerful quantum computers become available."
+        },
+        {
+          "question": "Which category of encryption is most urgently prioritized for migration in the NSA guidance?",
+          "options": [
+            "Symmetric encryption like AES-256",
+            "Hash functions like SHA-3",
+            "Public-key encryption systems",
+            "Block cipher modes of operation"
+          ],
+          "correctIndex": 2,
+          "explanation": "Public-key encryption systems (RSA, ECC) are most vulnerable to quantum attacks via algorithms like Shor's, while properly sized symmetric encryption is expected to remain secure against known quantum attacks with minor key size adjustments."
+        }
+      ]
+    }
+  ]
+}
