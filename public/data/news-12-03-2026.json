@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-03T12:00:00.000Z",
+  "generatedAt": "2026-12-03T18:00:00.000Z",
   "weekOf": "2026-11-30",
-  "coverageStart": "2026-12-02",
+  "coverageStart": "2026-12-01",
   "coverageEnd": "2026-12-03",
   "items": [
     {
@@ -175,6 +175,182 @@
           ],
           "correctIndex": 2,
           "explanation": "Public-key encryption systems (RSA, ECC) are most vulnerable to quantum attacks via algorithms like Shor's, while properly sized symmetric encryption is expected to remain secure against known quantum attacks with minor key size adjustments."
+        }
+      ]
+    }
+  ,
+    {
+      "id": "youtube-_uakNjlJ718",
+      "type": "video",
+      "title": "Did AI Just Crack the 49-Year-Old Math That Secures the Internet?",
+      "youtubeId": "_uakNjlJ718",
+      "sourceUrl": "https://www.youtube.com/watch?v=_uakNjlJ718",
+      "verified": false,
+      "publishedAt": "2026-12-02",
+      "topics": ["ai-research", "ai-industry"],
+      "summary": "Fireship investigates the viral weekend rumor that Anthropic had secretly cracked RSA encryption, tracing the story to its actual source: an Anthropic paper targeting Module-LWE, the mathematical basis of ML-KEM post-quantum cryptography. The video debunks the RSA-cracking narrative while explaining why the actual result—a quantum attack on post-quantum rather than classical encryption—is still significant for cryptographic infrastructure planning.",
+      "keyConcepts": [
+        "RSA encryption and integer factorization",
+        "post-quantum cryptography (PQC)",
+        "Module-LWE and ML-KEM",
+        "cryptographic rumor propagation"
+      ],
+      "whyItMatters": "The viral story illustrates how AI lab cryptography research can be misread in ways that cause public alarm; understanding what was actually published (a PQC attack, not an RSA break) is essential for security engineers making infrastructure decisions.",
+      "tags": ["encryption", "rsa", "post-quantum", "anthropic", "fireship", "cryptography"],
+      "relatedIds": ["article-nsa-quantum-encryption-20261203", "article-anthropic-pqc-joint-statement-20261202"],
+      "knowledgeChecks": [
+        {
+          "question": "What was the actual target of the Anthropic cryptography paper that sparked the RSA-cracking rumor?",
+          "options": [
+            "RSA-2048 integer factorization",
+            "Module-LWE, the math underlying ML-KEM post-quantum cryptography",
+            "Elliptic curve discrete logarithm",
+            "AES symmetric encryption"
+          ],
+          "correctIndex": 1,
+          "explanation": "The paper targeted Module-LWE (Module Learning With Errors), which underlies ML-KEM, a NIST-standardized post-quantum cryptographic algorithm—not RSA. The rumor misidentified the actual cryptographic target."
+        },
+        {
+          "question": "RSA encryption relies on the computational difficulty of which mathematical problem?",
+          "options": [
+            "The traveling salesman problem",
+            "Factoring large integers into their prime components",
+            "Solving systems of linear equations over finite fields",
+            "Computing discrete logarithms in elliptic curve groups"
+          ],
+          "correctIndex": 1,
+          "explanation": "RSA security rests on the assumption that factoring the product of two large primes is computationally infeasible with classical computers; Shor's quantum algorithm can factor efficiently, which is why post-quantum alternatives are being developed."
+        }
+      ]
+    },
+    {
+      "id": "youtube-87tHKfFoLoA",
+      "type": "video",
+      "title": "Why Mustafa Suleyman Thinks Healthcare Is Next for AI",
+      "youtubeId": "87tHKfFoLoA",
+      "sourceUrl": "https://www.youtube.com/shorts/87tHKfFoLoA",
+      "verified": false,
+      "publishedAt": "2026-12-02",
+      "dateEstimated": true,
+      "topics": ["ai-industry", "ai-career"],
+      "summary": "Matthew Berman covers Microsoft AI CEO Mustafa Suleyman's argument that healthcare represents the next major AI frontier, with Suleyman pointing to AI-assisted diagnosis and health assistant applications as areas where AI could deliver transformative value. The clip highlights Suleyman's view that AI systems already outperform human diagnosticians on certain benchmarks, setting up healthcare as the sector most likely to see rapid AI-driven disruption over the next two years.",
+      "keyConcepts": [
+        "AI in healthcare diagnosis",
+        "AI health assistants",
+        "AI-human performance benchmarks in medicine",
+        "Microsoft AI strategy"
+      ],
+      "whyItMatters": "Suleyman's healthcare prediction carries weight as Microsoft is investing heavily in medical AI tools; his public forecasts have historically signaled Microsoft's internal roadmap priorities.",
+      "tags": ["healthcare-ai", "mustafa-suleyman", "microsoft", "diagnosis", "matthew-berman", "ai-applications"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "According to Mustafa Suleyman's thesis, which sector does he identify as the next major AI frontier?",
+          "options": [
+            "Legal services",
+            "Financial trading",
+            "Healthcare and medical diagnosis",
+            "Education and tutoring"
+          ],
+          "correctIndex": 2,
+          "explanation": "Suleyman argues that healthcare—specifically AI-assisted diagnosis and AI health assistant applications—represents the next major disruption opportunity, citing benchmarks where AI already outperforms human diagnosticians."
+        },
+        {
+          "question": "In Suleyman's near-term professional impact forecast, AI could take on many professional tasks within what timeframe?",
+          "options": [
+            "5-10 years",
+            "3-5 years",
+            "12-18 months",
+            "AI is already handling all professional tasks autonomously"
+          ],
+          "correctIndex": 2,
+          "explanation": "Suleyman has stated that AI could take on many professional tasks within 12-18 months, a forecast that contextualizes his confidence in near-term healthcare disruption."
+        }
+      ]
+    },
+    {
+      "id": "article-anthropic-pqc-joint-statement-20261202",
+      "type": "article",
+      "title": "Amazon, Anthropic, Apple, Google, Microsoft and OpenAI Issue Joint Statement Urging Post-Quantum Cryptography Migration",
+      "sourceUrl": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "verified": false,
+      "publishedAt": "2026-12-02",
+      "topics": ["ai-engineering", "ai-industry"],
+      "summary": "Eight of the world's largest technology companies—Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle—released a joint statement strongly backing U.S. government guidance to adopt NIST's post-quantum cryptography (PQC) standards and urging organizations to accelerate migration as soon as possible. The statement arrives days after a viral story misreported Anthropic's lattice cryptography research as an RSA break, and aligns directly with NIST's ML-KEM, ML-DSA, and SLH-DSA standards finalized in 2024. The companies say they are actively working to help organizations and governments execute the transition across internet infrastructure.",
+      "keyConcepts": [
+        "NIST post-quantum cryptography standards",
+        "industry-coordinated PQC migration call",
+        "ML-KEM, ML-DSA, SLH-DSA standards",
+        "quantum threat timeline"
+      ],
+      "whyItMatters": "A joint statement from eight companies representing the core of internet infrastructure signals that the quantum threat is now taken seriously enough for industry-level coordination—organizations that have not begun PQC migration should treat this as a formal industry-level warning alongside the NSA guidance.",
+      "tags": ["post-quantum-cryptography", "nist", "anthropic", "openai", "google", "encryption-migration", "industry-statement"],
+      "relatedIds": ["article-nsa-quantum-encryption-20261203", "youtube-_uakNjlJ718"],
+      "knowledgeChecks": [
+        {
+          "question": "Which standards body's post-quantum cryptography standards do the eight companies endorse in their joint statement?",
+          "options": [
+            "ISO/IEC",
+            "IETF",
+            "NIST",
+            "IEEE"
+          ],
+          "correctIndex": 2,
+          "explanation": "The joint statement backs U.S. government guidance to adopt NIST's post-quantum cryptography standards, which were finalized in 2024 (ML-KEM, ML-DSA, SLH-DSA)."
+        },
+        {
+          "question": "Which of the following companies did NOT sign the joint post-quantum cryptography statement?",
+          "options": [
+            "Cloudflare",
+            "Oracle",
+            "Meta",
+            "Amazon"
+          ],
+          "correctIndex": 2,
+          "explanation": "The eight signatories are Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle. Meta was not among the signatories of this joint statement."
+        }
+      ]
+    },
+    {
+      "id": "article-amazon-ergo-open-model-20261201",
+      "type": "article",
+      "title": "Amazon Launches Ergo: 1.1 Trillion-Parameter Open-Weight AI Model Built for Coding and Long-Horizon Agent Work",
+      "sourceUrl": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "verified": false,
+      "publishedAt": "2026-12-01",
+      "topics": ["ai-industry", "ai-engineering"],
+      "summary": "Amazon launched Ergo at AWS re:Invent on December 1, releasing a 1.1 trillion-parameter mixture-of-experts open-weight model with 55 billion active parameters per token and a 1-million-token context window. Jeff Bezos personally announced the model on X, emphasizing that weights are freely available for fine-tuning, modification, and commercial use under the Amazon Ergo Open-Weights License. Amazon claims Ergo ranks first or second among U.S. open-weight models on seven coding benchmarks, runs at up to 2,200 tokens per second on Amazon Trainium3 chips, and is available on Hugging Face and Amazon Bedrock at $1/M input and $3/M output tokens.",
+      "keyConcepts": [
+        "mixture-of-experts (MoE) architecture",
+        "open-weight model licensing",
+        "Amazon Trainium3 chip performance",
+        "1-million-token context window for agents"
+      ],
+      "whyItMatters": "Ergo is Amazon's first serious open-weight frontier model, directly challenging Meta's Llama series and Chinese open models; its release positions Amazon to monetize Trainium hardware through inference demand while giving enterprise developers an alternative to closed-weight models for agentic coding workflows.",
+      "tags": ["amazon", "ergo", "open-weights", "mixture-of-experts", "aws", "coding-ai", "aws-reinvent"],
+      "relatedIds": ["article-discovery-loop-funding-20261203"],
+      "knowledgeChecks": [
+        {
+          "question": "What architectural pattern does Amazon Ergo use that keeps inference cost low relative to its 1.1T total parameter count?",
+          "options": [
+            "Dense transformer with post-training quantization",
+            "Mixture-of-experts, with only ~55B parameters active per token",
+            "State-space model (SSM) with selective attention",
+            "Recurrent architecture with dynamic context pruning"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ergo is a mixture-of-experts model: it has 1.1 trillion total parameters but only ~55 billion are active during any given forward pass, keeping computational cost much lower than a dense model of equivalent size."
+        },
+        {
+          "question": "On which hardware does Amazon claim Ergo achieves up to 2,200 tokens per second?",
+          "options": [
+            "NVIDIA H200 GPUs",
+            "AWS Graviton4 CPUs",
+            "Amazon Trainium3 chips",
+            "AMD MI325X GPUs"
+          ],
+          "correctIndex": 2,
+          "explanation": "Amazon specifically highlighted Ergo's inference performance on its own Trainium3 AI training chips, achieving speeds of up to 2,200 tokens per second—a figure used to showcase Amazon's proprietary silicon alongside the model launch."
         }
       ]
     }
