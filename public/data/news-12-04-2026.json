@@ -1,0 +1,137 @@
+{
+  "generatedAt": "2026-12-04T18:00:00.000Z",
+  "weekOf": "2026-11-30",
+  "coverageStart": "2026-12-02",
+  "coverageEnd": "2026-12-03",
+  "items": [
+    {
+      "id": "article-openai-cursor-spacex-deal-20261202",
+      "type": "article",
+      "title": "OpenAI Reverses Cursor Cutoff After New Deal with SpaceX",
+      "sourceUrl": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "verified": false,
+      "publishedAt": "2026-12-02",
+      "topics": ["ai-industry", "ai-engineering"],
+      "summary": "OpenAI reversed its earlier decision to end its partnership with the AI coding IDE Cursor, after SpaceX acquired Cursor in August 2026 for approximately $60 billion. A new agreement reached December 2 keeps OpenAI models available in Grok Build (formerly Cursor) and will expand access to Astra models, pulling back from the November 12 cutoff deadline OpenAI had originally set. The deal resolves a months-long standoff that created uncertainty for the developer community dependent on Cursor for AI-assisted coding workflows.",
+      "keyConcepts": [
+        "AI coding IDE market",
+        "SpaceX-Cursor acquisition",
+        "OpenAI model access licensing",
+        "agentic coding tools competition"
+      ],
+      "whyItMatters": "The resolution reveals that commercial incentives can override competitive tensions even between rival AI ecosystems; for developers, the deal stabilizes Cursor/Grok Build as a viable long-term platform and signals OpenAI's willingness to distribute models through third-party coding tools.",
+      "tags": ["openai", "cursor", "spacex", "grok-build", "coding-tools", "ai-industry"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "Why did OpenAI originally announce it would end its Cursor partnership?",
+          "options": [
+            "Cursor's codebase violated OpenAI's terms of service",
+            "SpaceX acquired Cursor in August 2026, creating a conflict of interest",
+            "Cursor launched a competing large language model",
+            "OpenAI decided to build its own competing coding IDE"
+          ],
+          "correctIndex": 1,
+          "explanation": "OpenAI announced it would wind down its Cursor contract after SpaceX acquired Cursor in August 2026 for approximately $60 billion, citing the competitive relationship between SpaceX's owner Elon Musk and OpenAI."
+        },
+        {
+          "question": "What was the original date OpenAI had set to cut off Cursor's model access before the new deal was reached?",
+          "options": [
+            "September 1, 2026",
+            "October 15, 2026",
+            "November 12, 2026",
+            "December 1, 2026"
+          ],
+          "correctIndex": 2,
+          "explanation": "OpenAI had set November 12, 2026 as the cutoff date for Cursor's access to OpenAI models, but extended this pending negotiations, which ultimately resulted in the new December 2 agreement."
+        }
+      ]
+    },
+    {
+      "id": "article-novo-nordisk-ai-lab-20261202",
+      "type": "article",
+      "title": "Novo Nordisk Opens $250M Autonomous AI Lab and Biotech Incubator in Waltham, MA",
+      "sourceUrl": "https://www.hpcwire.com/aiwire/2026/12/02/novo-opens-state-of-the-art-ai-lab-and-launches-global-incubator-program/",
+      "verified": false,
+      "publishedAt": "2026-12-02",
+      "topics": ["ai-research", "ai-industry"],
+      "summary": "Novo Nordisk opened a 200,000 sq ft $250 million R&D facility in Waltham, Massachusetts, featuring a 'Lab of the Future' built in partnership with Ginkgo Bioworks that integrates robotics, automation, machine learning, and AI for 24/7 autonomous drug discovery experiments. The company simultaneously launched Novo Horizon, a global biotech incubator giving external teams lab space and access to Novo Nordisk expertise and funding, with the Waltham site as its first location. Applications for the incubator open in Q1 2027, with additional sites planned through 2027.",
+      "keyConcepts": [
+        "autonomous laboratory systems",
+        "AI-driven drug discovery",
+        "biotech robotics and automation",
+        "pharma AI infrastructure investment"
+      ],
+      "whyItMatters": "Novo Nordisk's $250M autonomous lab represents a major pharmaceutical bet that continuous AI-driven experimentation—running without human oversight—will shorten drug discovery timelines and reduce costs at scale; similar facilities from AstraZeneca and Genentech signal that autonomous labs are becoming a pharma competitive baseline.",
+      "tags": ["novo-nordisk", "drug-discovery", "autonomous-lab", "biotech", "ginkgo-bioworks", "ai-research"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "Which company did Novo Nordisk partner with to build the autonomous laboratory inside its Waltham facility?",
+          "options": [
+            "DeepMind",
+            "Recursion Pharmaceuticals",
+            "Ginkgo Bioworks",
+            "Insilico Medicine"
+          ],
+          "correctIndex": 2,
+          "explanation": "Novo Nordisk selected Ginkgo Bioworks—announced in September 2026—to build the autonomous 'Lab of the Future' inside its new Waltham R&D facility, leveraging Ginkgo's expertise in cell programming and automated biological experimentation."
+        },
+        {
+          "question": "What is Novo Horizon, launched alongside the Waltham facility?",
+          "options": [
+            "A proprietary AI foundation model for drug discovery",
+            "A global biotech incubator program offering lab space and Novo Nordisk expertise to external teams",
+            "A publicly traded investment fund focused on AI healthcare startups",
+            "A joint venture with Ginkgo Bioworks to market autonomous lab technology"
+          ],
+          "correctIndex": 1,
+          "explanation": "Novo Horizon is a global biotech incubator program where external startup teams receive lab space plus access to Novo Nordisk's scientific expertise and potential funding. The Waltham facility is its first site, with applications opening in Q1 2027."
+        }
+      ]
+    },
+    {
+      "id": "article-google-cellgemma-drug-response-20261203",
+      "type": "article",
+      "title": "Google DeepMind Open-Sources CellGemma: A Foundation Model for Predicting How Human Cells Respond to Drugs",
+      "sourceUrl": "https://www.technology.org/2026/12/03/google-deepmind-cellgemma-open-model-cell-drug-response-gemma-4/",
+      "verified": false,
+      "publishedAt": "2026-12-03",
+      "topics": ["ai-research"],
+      "summary": "Google DeepMind open-sourced CellGemma, a 4.5-billion-parameter foundation model built on Gemma 4 and trained on more than 564 million cell states that predicts how human cells respond to drugs, cytokines, and CRISPR edits. Available under Apache 2.0 on Hugging Face with Colab and AI Studio demos, the model is designed to run on a single GPU for research hypothesis generation. In preliminary validation, it helped identify drugs that made resistant thyroid cancer cells susceptible to CAR T-cell therapy, though the lab validation covered only five drug candidates.",
+      "keyConcepts": [
+        "single-cell foundation models",
+        "drug response prediction",
+        "CRISPR perturbation modeling",
+        "open biomedical AI"
+      ],
+      "whyItMatters": "CellGemma represents a step toward AI-accelerated biology where wet-lab hypothesis generation is shifted to in silico models first—if validated at scale, it could reduce the cost and time of identifying promising drug candidates before costly physical experiments.",
+      "tags": ["google-deepmind", "cellgemma", "drug-discovery", "open-source", "biomedical-ai", "gemma"],
+      "relatedIds": ["article-novo-nordisk-ai-lab-20261202"],
+      "knowledgeChecks": [
+        {
+          "question": "On what base model architecture is CellGemma built?",
+          "options": [
+            "AlphaFold 3",
+            "Gemini 2.5",
+            "Gemma 4",
+            "MedGemma 1.5"
+          ],
+          "correctIndex": 2,
+          "explanation": "CellGemma is built on Gemma 4 E4B, Google's open-weight language model family, adapted for single-cell biology by training on over 564 million cell states rather than text."
+        },
+        {
+          "question": "Which of the following inputs can CellGemma predict cell responses for?",
+          "options": [
+            "Only small-molecule drugs",
+            "Drugs, cytokines, and CRISPR edits",
+            "Only genetic perturbations via CRISPR",
+            "Protein folding predictions from amino acid sequences"
+          ],
+          "correctIndex": 1,
+          "explanation": "CellGemma is trained to predict how cells respond to three types of perturbations: small-molecule drugs, cytokine signaling, and CRISPR-based genetic edits—making it broadly useful for drug screening, immunology, and gene therapy research."
+        }
+      ]
+    }
+  ]
+}
