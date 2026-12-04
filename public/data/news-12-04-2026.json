@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-04T18:00:00.000Z",
+  "generatedAt": "2026-12-04T22:30:00.000Z",
   "weekOf": "2026-11-30",
   "coverageStart": "2026-12-02",
-  "coverageEnd": "2026-12-03",
+  "coverageEnd": "2026-12-04",
   "items": [
     {
       "id": "article-openai-cursor-spacex-deal-20261202",
@@ -130,6 +130,92 @@
           ],
           "correctIndex": 1,
           "explanation": "CellGemma is trained to predict how cells respond to three types of perturbations: small-molecule drugs, cytokine signaling, and CRISPR-based genetic edits—making it broadly useful for drug screening, immunology, and gene therapy research."
+        }
+      ]
+    },
+    {
+      "id": "article-tech-giants-post-quantum-encryption-20261204",
+      "type": "article",
+      "title": "OpenAI, Anthropic, Google and Five Other Tech Giants Back NSA's Urgent Call to Upgrade Encryption",
+      "sourceUrl": "https://www.nbcnews.com/tech/tech-news/tech-giants-statement-upgrade-encryption-ai-advances-anthropic-nsa-rcna612556",
+      "verified": false,
+      "publishedAt": "2026-12-04",
+      "topics": ["ai-research", "ai-industry"],
+      "summary": "OpenAI, Anthropic, Google, Microsoft, Apple, Amazon, Oracle and Cloudflare co-signed a joint statement urging an immediate and faster industry-wide migration to post-quantum encryption standards. The statement followed Anthropic's December 1 disclosure that its researchers had found theoretical vulnerabilities in two major post-quantum cryptographic algorithms currently being standardized to protect against future quantum computer attacks. While Anthropic said the vulnerabilities have no practical consequences for current security, the finding accelerated concerns that the transition timeline needs to begin now rather than waiting for quantum hardware to mature.",
+      "keyConcepts": [
+        "post-quantum cryptography",
+        "cryptographic agility",
+        "quantum computing security threat",
+        "AI lab security responsibility"
+      ],
+      "whyItMatters": "Major AI labs co-signing a cryptography statement is unprecedented and signals that frontier AI development is now tightly coupled to long-horizon infrastructure security; organizations relying on current RSA or ECC encryption for sensitive data face a narrowing window to begin migration before quantum-capable systems become practical.",
+      "tags": ["post-quantum", "encryption", "openai", "anthropic", "google", "nsa", "cybersecurity", "quantum-computing"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What prompted the joint post-quantum encryption statement from major tech companies on December 4, 2026?",
+          "options": [
+            "A successful quantum attack on a government system",
+            "Anthropic's December 1 disclosure of theoretical vulnerabilities in post-quantum standards",
+            "OpenAI's GPT-6.2 Astra passing the quantum resistance benchmark",
+            "A new NIST regulation mandating post-quantum migration by 2027"
+          ],
+          "correctIndex": 1,
+          "explanation": "Anthropic disclosed on December 1, 2026 that its researchers had found theoretical vulnerabilities in two post-quantum encryption algorithms under NIST standardization, prompting major AI labs and cloud providers to co-sign a joint call for accelerated migration."
+        },
+        {
+          "question": "Which of the following companies did NOT co-sign the post-quantum encryption statement on December 4, 2026?",
+          "options": [
+            "Oracle",
+            "Cloudflare",
+            "Meta",
+            "Apple"
+          ],
+          "correctIndex": 2,
+          "explanation": "The joint statement was signed by OpenAI, Anthropic, Google, Microsoft, Apple, Amazon, Oracle and Cloudflare. Meta was not among the signatories reported in the NBC News coverage."
+        }
+      ]
+    },
+    {
+      "id": "article-amazon-ai-toys-rules-20261204",
+      "type": "article",
+      "title": "Amazon Announces New AI Toy Seller Rules After NBC News Investigation Finds Unsafe Chatbots in Kids' Products",
+      "sourceUrl": "https://www.nbcnews.com/tech/security/many-ai-toys-claim-use-chatbots-meant-adults-teens-rcna260401",
+      "verified": false,
+      "publishedAt": "2026-12-04",
+      "topics": ["ai-industry", "ai-career"],
+      "summary": "Amazon announced new seller requirements for AI-enabled toys following an NBC News investigation that found multiple chatbot-powered toys used adult-oriented large language models with children, including Contixo's AI Pixie-Paw which described historical atrocities and sexual violence during testing. Amazon's new policy requires sellers to disclose the AI model powering any toy, verify age-appropriateness compliance, and restrict products where the underlying model's terms of service prohibit use by minors. The announcement comes as New York's five-year moratorium on AI chatbot toys for children under 12 (signed November 24) goes into effect January 1, 2027, and California's SB 867 banning companion chatbots for children under 16 also takes effect then.",
+      "keyConcepts": [
+        "AI toy safety regulation",
+        "age-appropriate AI design",
+        "children's digital safety",
+        "AI platform terms of service enforcement"
+      ],
+      "whyItMatters": "Amazon's policy shift closes a gap where AI toy makers could deploy adult-oriented LLM APIs on children's products by simply agreeing to developer terms without meaningful enforcement; with New York and California bans both taking effect January 1, 2027, the holiday season is the last unregulated window and sets the precedent for how platforms will police AI content reaching minors.",
+      "tags": ["amazon", "ai-toys", "child-safety", "ai-regulation", "nbc-investigation", "new-york", "california"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What specific safety concern did NBC News testing uncover in AI chatbot toys?",
+          "options": [
+            "The toys could be used to harvest children's biometric data",
+            "Some toys used adult-oriented LLMs that described violence and sexual content",
+            "AI toys were found to have unsecured Bluetooth connections",
+            "Toys were found to record conversations and share them with third parties"
+          ],
+          "correctIndex": 1,
+          "explanation": "NBC News testing found that toys like Contixo's AI Pixie-Paw produced graphic descriptions of historical atrocities and sexual violence. These toys used large language models—like those from OpenAI and Anthropic—whose terms of service require users to be 18 or older."
+        },
+        {
+          "question": "When do New York's moratorium and California's SB 867 AI toy bans both take effect?",
+          "options": [
+            "December 25, 2026",
+            "January 1, 2027",
+            "July 1, 2027",
+            "January 1, 2028"
+          ],
+          "correctIndex": 1,
+          "explanation": "Both New York's five-year moratorium on AI chatbot toys for children under 12 and California's SB 867 banning companion chatbots for children under 16 are set to take effect January 1, 2027, making the 2026 holiday season the last unregulated window in both states."
         }
       ]
     }
