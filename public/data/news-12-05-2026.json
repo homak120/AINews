@@ -1,0 +1,137 @@
+{
+  "generatedAt": "2026-12-05T08:30:00.000Z",
+  "weekOf": "2026-11-30",
+  "coverageStart": "2026-12-04",
+  "coverageEnd": "2026-12-04",
+  "items": [
+    {
+      "id": "article-washpost-nsa-encryption-ai-20261204",
+      "type": "article",
+      "title": "Tech Companies Scramble to Upgrade Encryption After NSA Warnings About AI Cryptography Discovery",
+      "sourceUrl": "https://www.washingtonpost.com/technology/2026/12/04/tech-companies-are-scrambling-upgrade-their-encryption-after-warnings-national-security-agencies-about-an-ai-breakthrough-that-hasnt-been-made-public/",
+      "verified": false,
+      "publishedAt": "2026-12-04",
+      "topics": ["ai-research", "ai-industry"],
+      "summary": "Following Anthropic's theoretical discovery that AI models can attack lattice-based post-quantum encryption systems, national security agencies have warned organizations to accelerate migration to quantum-resistant cryptography. Eight major tech companies including Apple, Google, Microsoft, and OpenAI issued a joint statement backing the NSA directive. The NSA instructed agencies running national security systems to immediately cut off infrastructure that cannot be quickly patched.",
+      "keyConcepts": [
+        "Post-quantum cryptography",
+        "Lattice-based encryption",
+        "NSA quantum-resistant standards",
+        "AI-assisted cryptanalysis"
+      ],
+      "whyItMatters": "AI's demonstrated ability to contribute to mathematical attacks on cryptographic systems signals a new era where the same technology securing digital infrastructure could also threaten it, forcing immediate action from governments and enterprises worldwide.",
+      "tags": ["cryptography", "post-quantum", "nsa", "anthropic", "ai-security", "encryption"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What type of encryption was specifically targeted by the Anthropic AI research finding that triggered the NSA warning?",
+          "options": [
+            "RSA encryption",
+            "AES-256 symmetric encryption",
+            "Lattice-based post-quantum encryption",
+            "Elliptic curve encryption"
+          ],
+          "correctIndex": 2,
+          "explanation": "Anthropic's AI models found a theoretical attack against lattice-based encryption, a form of post-quantum cryptography considered resistant even to quantum computers. RSA and AES were not directly targeted by this finding."
+        },
+        {
+          "question": "According to reports, how many major tech companies issued a joint statement backing the NSA's encryption upgrade directive?",
+          "options": [
+            "Three",
+            "Five",
+            "Eight",
+            "Twelve"
+          ],
+          "correctIndex": 2,
+          "explanation": "Eight tech companies, including Apple, Google, Microsoft, and OpenAI, backed the NSA's warning and joined a joint statement supporting rapid migration to quantum-resistant encryption standards."
+        }
+      ]
+    },
+    {
+      "id": "article-newsgram-ai-breakthroughs-2026-20261204",
+      "type": "article",
+      "title": "AI in 2026: Autonomous Hacking, Sports Proficiency, and Three Defining Breakthroughs That Shaped the Year",
+      "sourceUrl": "https://www.newsgram.com/science/2026/12/04/top-3-ai-developments-2026",
+      "verified": false,
+      "publishedAt": "2026-12-04",
+      "topics": ["ai-research", "ai-engineering"],
+      "summary": "A year-end review identifies three consequential AI developments of 2026: AI systems achieving autonomous offensive cybersecurity capabilities, AI reaching competitive sports proficiency in complex physical games, and significant advances in AI conducting original scientific research. These breakthroughs collectively mark a year where AI transitioned from language and reasoning tasks into embodied, physical, and security domains previously considered out of reach.",
+      "keyConcepts": [
+        "Autonomous AI agents",
+        "AI in offensive cybersecurity",
+        "AI physical world interaction",
+        "AI-driven scientific discovery"
+      ],
+      "whyItMatters": "The 2026 breakthroughs signal AI's expansion beyond text and code into physical and high-stakes security domains, raising new questions about societal readiness for systems capable of autonomous action across increasingly sensitive areas.",
+      "tags": ["ai-breakthroughs", "2026-review", "autonomous-ai", "ai-cybersecurity", "ai-research", "year-in-review"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "Which of the following best describes one of the major AI breakthroughs identified in the 2026 year-end review?",
+          "options": [
+            "AI achieving general-purpose robotic construction at industrial scale",
+            "AI demonstrating autonomous offensive cybersecurity capabilities",
+            "AI passing all medical licensing boards globally",
+            "AI developing its own programming language from scratch"
+          ],
+          "correctIndex": 1,
+          "explanation": "One of the highlighted 2026 AI breakthroughs was AI systems demonstrating autonomous offensive cybersecurity capabilities, moving the field into new territory for security professionals and policymakers."
+        },
+        {
+          "question": "According to the year-end AI review, into which new broad domain did AI most notably expand in 2026?",
+          "options": [
+            "Legal document processing and financial modeling exclusively",
+            "Creative arts and entertainment primarily",
+            "Physical interaction and security domains beyond language tasks",
+            "Manufacturing and logistics supply chain management only"
+          ],
+          "correctIndex": 2,
+          "explanation": "The 2026 breakthroughs collectively marked AI's expansion into physical interaction and cybersecurity domains, complementing existing strengths in language, reasoning, and coding."
+        }
+      ]
+    },
+    {
+      "id": "article-aiweekly-industry-roundup-20261204",
+      "type": "article",
+      "title": "OpenAI Revenue Growth Stalls Near $50B; Nvidia Discloses Financial Controls Issues; AI Safety Deadline Set",
+      "sourceUrl": "https://aiweekly.co/ai-news-today",
+      "verified": false,
+      "publishedAt": "2026-12-04",
+      "topics": ["ai-industry"],
+      "summary": "The Wall Street Journal reported that OpenAI's annualized revenue stalled near $50 billion through November, falling short of internal growth targets despite aggressive product launches throughout 2026. Nvidia shares fell nearly 8% after the chip giant disclosed material weaknesses in its financial controls and missed a quarterly 10-Q filing deadline. Trump's AI task force led by Jay Clayton separately set a December 31, 2026 deadline for major AI labs—including OpenAI, Anthropic, Google, Meta, and Nvidia—to hire safety auditors and establish internal safety teams.",
+      "keyConcepts": [
+        "AI company revenue growth plateaus",
+        "Nvidia financial controls",
+        "AI safety regulatory compliance",
+        "AI lab safety auditing requirements"
+      ],
+      "whyItMatters": "The simultaneous revenue slowdown at OpenAI and financial disclosure issues at Nvidia suggest growing pains in the AI sector's financial maturation, while the government-mandated safety deadline signals a new era of regulatory pressure on frontier AI labs operating in the US.",
+      "tags": ["openai", "nvidia", "ai-regulation", "ai-safety", "ai-industry", "revenue"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "According to a Wall Street Journal report cited in December 2026, approximately where did OpenAI's annualized revenue stall?",
+          "options": [
+            "$10 billion",
+            "$25 billion",
+            "$50 billion",
+            "$100 billion"
+          ],
+          "correctIndex": 2,
+          "explanation": "OpenAI's annualized revenue stalled near $50 billion through November 2026, missing internal growth targets despite a year of product launches including new model families and enterprise tools."
+        },
+        {
+          "question": "What was the government-mandated deadline for major AI labs to hire safety auditors in the US?",
+          "options": [
+            "January 31, 2027",
+            "March 31, 2027",
+            "December 31, 2026",
+            "June 30, 2027"
+          ],
+          "correctIndex": 2,
+          "explanation": "Trump's AI task force, led by Jay Clayton, set December 31, 2026 as the deadline for major AI labs to hire safety auditors and set up internal safety teams, as announced at a December 4 meeting."
+        }
+      ]
+    }
+  ]
+}
