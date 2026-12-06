@@ -1,0 +1,223 @@
+{
+  "generatedAt": "2026-12-06T09:00:00.000Z",
+  "weekOf": "2026-11-30",
+  "coverageStart": "2026-12-05",
+  "coverageEnd": "2026-12-06",
+  "items": [
+    {
+      "id": "article-techcrunch-youtube-ai-music-20261205",
+      "type": "article",
+      "title": "YouTube Cuts 'Fully AI' Music Tracks from Subscription Payouts",
+      "sourceUrl": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "verified": false,
+      "publishedAt": "2026-12-05",
+      "topics": ["ai-industry"],
+      "summary": "YouTube announced it will exclude music that is entirely AI-generated from its subscription revenue payouts, while stopping short of removing such content from the platform. The policy targets tracks with no human creative contribution, and YouTube is adding a tool for artists to find and request removal of AI voice imitations. The move draws a sharp line between AI-assisted and fully AI-generated music for monetization purposes.",
+      "keyConcepts": [
+        "AI-generated music",
+        "Platform monetization policy",
+        "Creator economy",
+        "AI voice cloning"
+      ],
+      "whyItMatters": "YouTube's distinction between AI-assisted and fully AI-generated content sets a precedent for how major platforms may regulate and compensate creators in an era of generative AI, with direct implications for the music industry and artists' rights.",
+      "tags": ["youtube", "ai-music", "monetization", "creator-economy", "generative-ai", "music-industry"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What is YouTube's new policy regarding fully AI-generated music tracks?",
+          "options": [
+            "They will be removed from the platform entirely",
+            "They will be excluded from subscription revenue payouts",
+            "They will receive reduced but not zero payouts",
+            "They will only be allowed with a special license"
+          ],
+          "correctIndex": 1,
+          "explanation": "YouTube's policy excludes fully AI-generated music from subscription payout pools, but does not remove the content from the platform. Music with human creative contribution remains eligible for payouts."
+        },
+        {
+          "question": "In addition to the payout policy, what tool is YouTube adding for artists?",
+          "options": [
+            "A tool to automatically copyright AI-generated covers",
+            "A revenue-sharing calculator for hybrid AI-human tracks",
+            "A tool to find and request removal of AI imitations of their voice",
+            "An AI detection badge for all uploaded music"
+          ],
+          "correctIndex": 2,
+          "explanation": "YouTube is adding a tool that lets artists find and request removal of AI-generated imitations of their voice, addressing concerns about unauthorized AI voice cloning."
+        }
+      ]
+    },
+    {
+      "id": "article-techcrunch-ai-cryptography-20261205",
+      "type": "article",
+      "title": "OpenAI and Anthropic Say Newfound Cryptography Vulnerabilities Are Not an Immediate Threat",
+      "sourceUrl": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "verified": false,
+      "publishedAt": "2026-12-05",
+      "topics": ["ai-research", "ai-industry"],
+      "summary": "OpenAI and Anthropic issued statements clarifying that recent research into AI-assisted attacks on post-quantum cryptography does not represent an immediate widespread threat, following alarm from federal security agencies. The NSA and CISA had issued warnings that frontier models could theoretically threaten current cryptographic infrastructure. Despite cryptocurrency markets selling off on the news, both AI labs urged calm while supporting proactive infrastructure upgrades.",
+      "keyConcepts": [
+        "Post-quantum cryptography",
+        "AI-assisted cryptanalysis",
+        "Lattice-based encryption",
+        "NSA CISA cybersecurity warning"
+      ],
+      "whyItMatters": "The incident reveals growing tension between AI safety disclosures and market panic, and underscores the need for clear communication protocols when AI labs discover capabilities that could impact critical infrastructure security.",
+      "tags": ["cryptography", "post-quantum", "openai", "anthropic", "nsa", "cybersecurity"],
+      "relatedIds": ["article-washpost-nsa-encryption-ai-20261204"],
+      "knowledgeChecks": [
+        {
+          "question": "What type of cryptography is at the center of the AI vulnerability research concern?",
+          "options": [
+            "RSA encryption",
+            "AES-256 symmetric encryption",
+            "Post-quantum lattice-based cryptography",
+            "SHA-256 hashing"
+          ],
+          "correctIndex": 2,
+          "explanation": "The concern centers on post-quantum lattice-based cryptography, which is designed to be resistant to quantum computers but may have theoretical vulnerabilities to AI-assisted mathematical attacks."
+        },
+        {
+          "question": "How did cryptocurrency markets react to the initial NSA/CISA warning about AI and cryptography?",
+          "options": [
+            "Markets rallied as investors moved to crypto as a safe haven",
+            "Markets were unaffected as the warning was not widely publicized",
+            "Markets sold off amid fears of potential AI-driven cryptographic attacks",
+            "Individual coins reacted differently with no overall trend"
+          ],
+          "correctIndex": 2,
+          "explanation": "Cryptocurrency markets sold off after the NSA/CISA warning, as traders worried that AI advances could make cryptographic systems protecting crypto assets more vulnerable."
+        }
+      ]
+    },
+    {
+      "id": "article-thenextweb-mi6-ai-20261205",
+      "type": "article",
+      "title": "MI6 Chief Calls for AI Testing Before Release and Crisis Hotlines with China",
+      "sourceUrl": "https://thenextweb.com/news/mi6-chief-ai-crisis-hotlines-china-testing-before-release",
+      "verified": false,
+      "publishedAt": "2026-12-05",
+      "topics": ["ai-industry"],
+      "summary": "MI6 chief Blaise Metreweli called on AI developers to open their models to independent testers before public release, warning at the Doha Forum that AI is being used to accelerate conflict and drive mistrust globally. She proposed establishing crisis hotlines with China modeled on Cold War-era nuclear deescalation protocols, specifically for AI-related incidents. The speech signals a shift in intelligence community posture toward proactive AI governance rather than reactive response.",
+      "keyConcepts": [
+        "AI safety governance",
+        "Independent AI testing",
+        "AI geopolitics",
+        "AI incident response protocols"
+      ],
+      "whyItMatters": "A sitting intelligence chief publicly advocating for pre-release AI model testing represents a significant escalation in government pressure on AI labs, and the China crisis hotline proposal could shape emerging international AI safety diplomacy.",
+      "tags": ["mi6", "ai-governance", "ai-safety", "geopolitics", "china", "intelligence"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What did MI6 chief Blaise Metreweli propose as a model for AI crisis management with China?",
+          "options": [
+            "Joint AI development agreements between nations",
+            "Crisis hotlines modeled on Cold War nuclear deescalation protocols",
+            "A UN-supervised AI test ban treaty",
+            "Shared AI monitoring infrastructure with Five Eyes allies"
+          ],
+          "correctIndex": 1,
+          "explanation": "Metreweli proposed crisis hotlines with China inspired by Cold War nuclear deescalation protocols, aiming to prevent AI-related misunderstandings from escalating into international conflicts."
+        },
+        {
+          "question": "According to MI6's chief, how is AI currently being used in international conflicts?",
+          "options": [
+            "Primarily for defensive cybersecurity purposes",
+            "To accelerate conflict and drive mistrust",
+            "Mainly for logistics and supply chain optimization",
+            "To improve accuracy of military targeting with minimal casualties"
+          ],
+          "correctIndex": 1,
+          "explanation": "MI6 chief Metreweli stated at the Doha Forum that AI is being used to accelerate conflict and drive mistrust globally, warning of AI's role in information warfare and cyber operations."
+        }
+      ]
+    },
+    {
+      "id": "article-thenextweb-nvidia-10q-20261205",
+      "type": "article",
+      "title": "Nvidia Misses 10-Q Filing Deadline After Discovering Material Weaknesses in Internal Controls",
+      "sourceUrl": "https://thenextweb.com/news/nvidia-material-weaknesses-10-q-delay-puri-board-investigation",
+      "verified": false,
+      "publishedAt": "2026-12-05",
+      "topics": ["ai-industry"],
+      "summary": "Nvidia disclosed it will miss its quarterly 10-Q filing deadline after discovering material weaknesses in its internal financial controls, triggering a board-level investigation. The probe centers on ex-sales chief Jay Puri and relates to export control compliance. The disclosure raised alarm among investors already sensitive to AI chip supply and regulatory risks, with the company stating that senior management failed to set an appropriate tone at the top.",
+      "keyConcepts": [
+        "Material weakness in financial controls",
+        "SEC 10-Q filing",
+        "Export control compliance",
+        "Corporate governance"
+      ],
+      "whyItMatters": "Nvidia's disclosure underscores the mounting regulatory pressures facing AI chip makers over export controls, and signals that internal governance challenges could create near-term uncertainty for one of the most important companies in the AI supply chain.",
+      "tags": ["nvidia", "export-controls", "corporate-governance", "ai-chips", "sec-filing", "material-weakness"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What was the stated reason Nvidia missed its 10-Q quarterly report deadline?",
+          "options": [
+            "An accounting software failure that corrupted financial records",
+            "A hostile acquisition attempt that required board attention",
+            "Discovery of material weaknesses in its internal controls",
+            "The departure of its CFO delayed the audit process"
+          ],
+          "correctIndex": 2,
+          "explanation": "Nvidia disclosed that it discovered material weaknesses in its internal financial controls, which prevented it from filing its 10-Q on time and triggered a board investigation."
+        },
+        {
+          "question": "Which area of compliance is Nvidia's board investigation focused on?",
+          "options": [
+            "Data privacy regulations for AI training datasets",
+            "Environmental reporting standards for data center energy use",
+            "Export control compliance",
+            "Labor practices in its chip manufacturing supply chain"
+          ],
+          "correctIndex": 2,
+          "explanation": "The Nvidia board investigation centers on export control compliance, with the probe covering ex-sales chief Jay Puri and how the company managed sales of its chips under export restrictions."
+        }
+      ]
+    },
+    {
+      "id": "article-manilatimes-mi6-ai-20261206",
+      "type": "article",
+      "title": "British Spy Chief Warns of AI's Catastrophic Risks and Cyber Disruption Ahead",
+      "sourceUrl": "https://manilatimes.net/2026/12/06/world/americas-emea/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/2484369",
+      "verified": false,
+      "publishedAt": "2026-12-06",
+      "topics": ["ai-industry", "ai-research"],
+      "summary": "MI6 Director Blaise Metreweli made headlines globally after her speech at the Doha Forum warning that AI poses catastrophic risks and is actively accelerating cyber disruption. She emphasized that AI-enabled cyber attacks are already growing in sophistication and urged the UK's G20 presidency to pursue a global agreement on AI safety standards. The speech drew international attention as one of the highest-profile intelligence community warnings about near-term AI risks.",
+      "keyConcepts": [
+        "AI catastrophic risk",
+        "AI-enabled cyberattacks",
+        "G20 AI governance",
+        "Intelligence community AI policy"
+      ],
+      "whyItMatters": "When a sitting intelligence director publicly labels AI as posing catastrophic risks, it marks a turning point in how governments communicate the urgency of AI safety challenges to the public and to policymakers considering regulation.",
+      "tags": ["mi6", "ai-risk", "cybersecurity", "g20", "ai-governance", "doha-forum"],
+      "relatedIds": ["article-thenextweb-mi6-ai-20261205"],
+      "knowledgeChecks": [
+        {
+          "question": "In what international forum did MI6 chief Metreweli deliver her AI warning speech?",
+          "options": [
+            "The World Economic Forum in Davos",
+            "The NATO Summit in Brussels",
+            "The Doha Forum in Qatar",
+            "The UN General Assembly in New York"
+          ],
+          "correctIndex": 2,
+          "explanation": "MI6 chief Metreweli delivered her warning about AI's catastrophic risks at the Doha Forum in Qatar, where she called for global cooperation on AI safety through the UK's G20 presidency."
+        },
+        {
+          "question": "What multilateral mechanism did the MI6 chief propose to address global AI safety?",
+          "options": [
+            "A bilateral US-UK AI oversight body",
+            "An Interpol AI crime division",
+            "A binding treaty under the International Court of Justice",
+            "A global agreement pursued through the UK's G20 presidency"
+          ],
+          "correctIndex": 3,
+          "explanation": "Metreweli called for leveraging the UK's G20 presidency to pursue a global agreement on AI safety standards, framing AI risk as a multilateral challenge requiring coordinated international response."
+        }
+      ]
+    }
+  ]
+}
