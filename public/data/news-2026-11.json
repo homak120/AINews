@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-06T03:09:05.900Z",
+  "generatedAt": "2026-12-07T03:10:47.662Z",
   "weekOf": "2026-10-30",
   "coverageStart": "2026-10-30",
-  "coverageEnd": "2026-11-05",
+  "coverageEnd": "2026-11-06",
   "items": [
     {
       "id": "article-ai-crawling-opt-out-standard-oct30",
@@ -1774,6 +1774,433 @@
           ],
           "correctIndex": 2,
           "explanation": "Vendor-reported benchmarks position Kimi K3.1 Pro competitively against Claude and other frontier models specifically on coding agent tasks—the primary focus of its release."
+        }
+      ]
+    },
+    {
+      "id": "article-mit-weight-space-programming-20261105",
+      "type": "article",
+      "title": "MIT Researchers Use GPT-6 Astra to Edit Neural Network Weights Directly, Boosting Math 6x",
+      "sourceUrl": "https://venturebeat.com/technology/like-gene-editing-for-neural-networks-mit-researchers-used-gpt-6-astra-to-edit-qwens-open-weights-directly-boosting-math-performance",
+      "verified": false,
+      "publishedAt": "2026-11-05",
+      "topics": [
+        "ai-research"
+      ],
+      "summary": "MIT CSAIL researchers demonstrated 'weight-space programming'—using GPT-6 Astra to directly read and edit a smaller open-weight model's (Qwen3.5-0.8B) neural network parameters without gradient-based training. The intervention improved the model's MATH-500 benchmark score from 7.9% to 48.1% while modifying only 0.016% of the model's total weights. The technique has drawn both excitement and skepticism: some researchers noted the idea echoes 1990s neural fast-weight programming, and critics argue the 'reading and writing weights through pure reasoning' framing overstates what actually happens.",
+      "keyConcepts": [
+        "weight-space programming",
+        "neural network weight editing",
+        "GPT-6 Astra capabilities",
+        "open-weight model modification"
+      ],
+      "whyItMatters": "If scalable, the ability for large models to surgically improve smaller models without retraining could reshape how AI labs iterate on model quality—collapsing fine-tuning cycles from days to minutes and opening new questions about model autonomy and safety boundaries.",
+      "tags": [
+        "mit-csail",
+        "weight-space-programming",
+        "neural-networks",
+        "model-editing",
+        "gpt-6-astra",
+        "ai-research"
+      ],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What percentage of Qwen3.5-0.8B's total weights did MIT researchers modify to achieve the 6x math improvement?",
+          "options": [
+            "0.016%",
+            "1.6%",
+            "16%",
+            "60%"
+          ],
+          "correctIndex": 0,
+          "explanation": "The MIT CSAIL team modified only 0.016% of the model's total weights, demonstrating that highly targeted, surgical edits guided by GPT-6 Astra could produce large performance gains on the MATH-500 benchmark."
+        },
+        {
+          "question": "What is a key criticism of the 'weight-space programming' framing used by researchers?",
+          "options": [
+            "It overstates the technique's scalability, since it only worked on a 0.8B-parameter model",
+            "The 'reading and writing weights through pure reasoning' description misrepresents what the LLM actually does",
+            "The MATH-500 benchmark is widely considered too easy to be meaningful",
+            "GPT-6 Astra lacks the reasoning ability needed for weight editing"
+          ],
+          "correctIndex": 1,
+          "explanation": "Critics argued that describing the process as GPT-6 Astra 'natively reading and writing weights through pure reasoning' is misleading about the underlying mechanics—and that the core idea itself traces back to neural fast-weight programmer concepts from the 1990s."
+        }
+      ]
+    },
+    {
+      "id": "article-openai-gpt6-cyber-launch-20261105",
+      "type": "article",
+      "title": "OpenAI Launches GPT-6 Cyber for Premium API Customers, Scoring 48% on ExploitGym",
+      "sourceUrl": "https://parameter.io/openai-unveils-gpt-6-cyber-a-revolutionary-defense-against-digital-threats/",
+      "verified": false,
+      "publishedAt": "2026-11-05",
+      "topics": [
+        "ai-industry",
+        "ai-engineering"
+      ],
+      "summary": "OpenAI officially released GPT-6 Cyber on November 5, making it available to premium API customers through its application-only Daybreak Red cybersecurity program. The model scores 48% on the ExploitGym benchmark, up from 32% for its predecessor GPT-5.6-Cyber, and reportedly identifies multiple Linux kernel privilege escalation vulnerabilities in a single run. The release positions GPT-6 Cyber as OpenAI's fourth specialized cybersecurity model of 2026, with pricing higher than comparable cyber models from Anthropic and Google.",
+      "keyConcepts": [
+        "GPT-6 Cyber release",
+        "ExploitGym benchmark",
+        "Daybreak Red program",
+        "AI-assisted vulnerability research"
+      ],
+      "whyItMatters": "The rapid cadence of specialized cybersecurity AI model releases—four from OpenAI alone in 2026—signals that frontier labs view offensive security capability as a core competitive dimension, raising both defensive opportunities and dual-use risks as these tools become more accessible.",
+      "tags": [
+        "openai",
+        "gpt-6-cyber",
+        "cybersecurity",
+        "exploit-research",
+        "vulnerability-detection",
+        "api"
+      ],
+      "relatedIds": [
+        "article-openai-kernel-security-20261104"
+      ],
+      "knowledgeChecks": [
+        {
+          "question": "What is GPT-6 Cyber's score on the ExploitGym benchmark?",
+          "options": [
+            "32%",
+            "48%",
+            "64%",
+            "78%"
+          ],
+          "correctIndex": 1,
+          "explanation": "GPT-6 Cyber scores 48% on ExploitGym, a significant improvement over its predecessor GPT-5.6-Cyber which scored 32%—representing roughly 50% relative gain on this exploit-finding benchmark."
+        },
+        {
+          "question": "Through what program does OpenAI provide access to GPT-6 Cyber?",
+          "options": [
+            "OpenAI Red Team Access",
+            "GPT Enterprise Security Tier",
+            "Daybreak Red",
+            "OpenAI Cybersecurity API"
+          ],
+          "correctIndex": 2,
+          "explanation": "GPT-6 Cyber is available through OpenAI's application-only Daybreak Red cybersecurity program, which restricts access to vetted premium customers rather than offering it via the general API."
+        }
+      ]
+    },
+    {
+      "id": "article-anthropic-metr-acceleration-20261105",
+      "type": "article",
+      "title": "Independent Study Finds Anthropic's AI Models Are Improving Nearly Twice as Fast with AI Assistance",
+      "sourceUrl": "https://srnnews.com/anthropics-models-improving-nearly-twice-as-fast-with-help-from-ai-study-finds",
+      "verified": false,
+      "publishedAt": "2026-11-05",
+      "topics": [
+        "ai-research",
+        "ai-industry"
+      ],
+      "summary": "An independent study by METR (Model Evaluation and Threat Research) found that Anthropic's AI models are now improving at nearly twice their earlier rate of development. Researchers attributed approximately 80% of this acceleration to AI-assisted development workflows—where AI models help write, debug, and evaluate the code used to train future AI models. METR cautioned that the 80% figure carries significant uncertainty, but the directional finding points to a feedback loop where AI is meaningfully compressing AI development timelines.",
+      "keyConcepts": [
+        "AI-assisted AI development",
+        "recursive capability improvement",
+        "METR evaluation methodology",
+        "AI development timeline compression"
+      ],
+      "whyItMatters": "A credible independent measurement of AI-accelerated AI development is exactly the kind of signal that AI safety researchers have flagged as a critical inflection point—if AI is now materially compressing the pace at which new AI is built, timelines for both capabilities and safety challenges may be shorter than previously projected.",
+      "tags": [
+        "anthropic",
+        "metr",
+        "ai-acceleration",
+        "ai-safety",
+        "recursive-improvement",
+        "model-development"
+      ],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What percentage of Anthropic's accelerated development pace does the METR study attribute to AI assistance?",
+          "options": [
+            "About 20%",
+            "About 50%",
+            "About 80%",
+            "About 95%"
+          ],
+          "correctIndex": 2,
+          "explanation": "METR researchers estimated that approximately 80% of Anthropic's observed development acceleration could be attributed to AI-assisted workflows, though they explicitly cautioned that this estimate carries significant uncertainty."
+        },
+        {
+          "question": "Who conducted the study on Anthropic's accelerating model improvement rate?",
+          "options": [
+            "Stanford AI Lab",
+            "OpenAI Research",
+            "MIT CSAIL",
+            "METR (Model Evaluation and Threat Research)"
+          ],
+          "correctIndex": 3,
+          "explanation": "METR—Model Evaluation and Threat Research—is an independent organization focused on evaluating frontier AI capabilities. Their independence from Anthropic gives their finding particular credibility compared to self-reported metrics."
+        }
+      ]
+    },
+    {
+      "id": "article-tel-aviv-self-generated-training-20261105",
+      "type": "article",
+      "title": "Tel Aviv University and Stanford Researchers Enable AI Models to Learn from Self-Generated Data",
+      "sourceUrl": "https://www.ynetnews.com/tech-and-digital/article/rjlpwql6zg",
+      "verified": false,
+      "publishedAt": "2026-11-05",
+      "topics": [
+        "ai-research"
+      ],
+      "summary": "Researchers from Tel Aviv University and Stanford have developed a technique that enables AI models to synthesize their own training sequences and then learn from them—potentially reducing dependence on large volumes of human-curated real-world data. Their experimental model demonstrated improved pattern prediction across text, images, music, and DNA sequences. Crucially, pretraining with the synthetic data method accelerated subsequent learning when the model was later exposed to real-world data, suggesting the approach could complement rather than replace conventional data collection.",
+      "keyConcepts": [
+        "self-supervised learning on synthetic data",
+        "model-generated training data",
+        "cross-modal generalization",
+        "pretraining efficiency"
+      ],
+      "whyItMatters": "As frontier models exhaust high-quality human-generated data sources, techniques that allow models to bootstrap their own training could remove one of the core scaling bottlenecks—while also raising questions about feedback loops between what models generate and what they learn.",
+      "tags": [
+        "synthetic-data",
+        "self-supervised-learning",
+        "tel-aviv-university",
+        "stanford",
+        "pretraining",
+        "ai-research"
+      ],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What was the key advantage of the synthetic pretraining approach discovered by Tel Aviv and Stanford researchers?",
+          "options": [
+            "It eliminated the need for any real-world data entirely",
+            "Models pretrained on synthetic data learned faster when later exposed to real-world data",
+            "The models achieved state-of-the-art results on all standard benchmarks",
+            "The technique only worked for language tasks, not images or audio"
+          ],
+          "correctIndex": 1,
+          "explanation": "The key finding was that synthetic pretraining served as an accelerant: models exposed to self-generated training sequences learned more efficiently when subsequently trained on real-world data, suggesting a complementary rather than replacement role for synthetic data."
+        },
+        {
+          "question": "Across which domains did the experimental model show improved pattern prediction using this technique?",
+          "options": [
+            "Text and images only",
+            "Audio and video only",
+            "Text, images, music, and DNA sequences",
+            "Programming code and mathematical proofs"
+          ],
+          "correctIndex": 2,
+          "explanation": "The model showed improved cross-modal generalization across four different domains—text, images, music, and DNA sequences—demonstrating that the self-generated training approach transferred across substantially different types of data."
+        }
+      ]
+    },
+    {
+      "id": "article-cognition-swe2-flash-20261105",
+      "type": "article",
+      "title": "Cognition Releases SWE-2 Flash: A Cost-Optimized Coding Agent Model at 64% Lower Cost Than Frontier",
+      "sourceUrl": "https://www.orcarouter.ai/blog/cognition-swe-2-release",
+      "verified": false,
+      "publishedAt": "2026-11-05",
+      "dateEstimated": true,
+      "topics": [
+        "ai-engineering",
+        "ai-industry"
+      ],
+      "summary": "Cognition, the company behind the Devin coding agent, released SWE-2, a coding-focused model post-trained from Moonshot AI's Kimi K3 through reinforcement learning. The model offers three reasoning-effort levels (Medium, High, and Max) and achieves a reported 50.0% score on the FrontierCode 1.1 Main benchmark—just below Claude Fable 5.1's 50.9%—at approximately 64% lower cost per rollout. SWE-2 is available inside Devin Desktop and the Devin CLI, with no standalone API offering.",
+      "keyConcepts": [
+        "coding agent benchmarks",
+        "reinforcement learning from code execution",
+        "Devin integration",
+        "cost-performance tradeoffs in coding AI"
+      ],
+      "whyItMatters": "A coding agent model that matches frontier performance at a fraction of the price—if the benchmarks hold up—could significantly lower the economic barrier to deploying autonomous coding agents in production, accelerating adoption beyond well-funded enterprises.",
+      "tags": [
+        "cognition",
+        "swe-2",
+        "devin",
+        "coding-agents",
+        "ai-engineering",
+        "cost-efficiency"
+      ],
+      "relatedIds": [
+        "article-kimi-k31-pro-weights-20261105"
+      ],
+      "knowledgeChecks": [
+        {
+          "question": "What base model is Cognition's SWE-2 post-trained from?",
+          "options": [
+            "GPT-6 Astra",
+            "Claude Fable 5.1",
+            "Moonshot AI's Kimi K3",
+            "Meta Llama 4"
+          ],
+          "correctIndex": 2,
+          "explanation": "SWE-2 is post-trained from Moonshot AI's Kimi K3 model using reinforcement learning optimized for coding tasks—a notable cross-company collaboration that produced a competitive coding agent at lower cost than training from scratch."
+        },
+        {
+          "question": "How does SWE-2's FrontierCode 1.1 Main score compare to Claude Fable 5.1?",
+          "options": [
+            "SWE-2 significantly outperforms Claude Fable 5.1 at 65% vs 50.9%",
+            "SWE-2 scores 50.0% vs Claude Fable 5.1 at 50.9%, at 64% lower cost",
+            "SWE-2 scores the same as Claude Fable 5.1 at 50.9%",
+            "SWE-2 significantly underperforms at 32% vs 50.9%"
+          ],
+          "correctIndex": 1,
+          "explanation": "SWE-2 scores 50.0% on FrontierCode 1.1 Main, just below Claude Fable 5.1's 50.9%, while offering approximately 64% lower cost per rollout—making it compelling for cost-sensitive production deployments."
+        }
+      ]
+    },
+    {
+      "id": "article-ramp-ai-spending-plateau-20261106",
+      "type": "article",
+      "title": "Ramp Data Shows Enterprise AI Spending Has Stalled Even as Usage Climbs",
+      "sourceUrl": "https://techcrunch.com/2026/11/06/ramp-data-shows-ai-spending-stalling-just-as-anthropic-nears-its-ipo/",
+      "verified": false,
+      "publishedAt": "2026-11-06",
+      "topics": [
+        "ai-industry",
+        "ai-career"
+      ],
+      "summary": "Financial data from corporate card provider Ramp shows that enterprise spending on AI tools has leveled off even as companies report using AI more than ever, creating an unexpected divergence. The data, surfaced just as Anthropic prepares for its IPO, suggests companies have consolidated onto fewer AI vendors rather than expanding their AI tool budgets. This spending plateau raises questions about the AI sector's near-term revenue growth trajectory, particularly for mid-tier providers squeezed between free tiers and enterprise contracts.",
+      "keyConcepts": [
+        "enterprise AI spending trends",
+        "AI vendor consolidation",
+        "usage vs. spend divergence",
+        "AI market saturation signals"
+      ],
+      "whyItMatters": "Real spending data cutting against the narrative of unbounded AI growth matters for practitioners and investors alike—if enterprise budgets are consolidating rather than expanding, mid-market AI tools and startups face a more challenging environment than the usage metrics alone suggest.",
+      "tags": [
+        "enterprise-ai",
+        "ai-spending",
+        "ramp",
+        "anthropic-ipo",
+        "market-trends",
+        "ai-adoption"
+      ],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What divergence does Ramp's enterprise data reveal about AI adoption?",
+          "options": [
+            "Spending is growing faster than actual usage",
+            "Usage is growing but spending has leveled off",
+            "Both spending and usage have declined sharply",
+            "Enterprise AI spending is concentrated only in Fortune 500 companies"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ramp's data shows that companies are using AI more than ever, but their spending on AI tools has plateaued—suggesting vendor consolidation rather than expanded AI budgets, which has significant implications for smaller AI providers."
+        },
+        {
+          "question": "What context makes the Ramp spending data particularly notable?",
+          "options": [
+            "It was released alongside a major OpenAI product announcement",
+            "It emerged just as Anthropic is preparing for its IPO",
+            "It contradicts a recent Stanford AI Index report",
+            "It follows a government mandate for AI spend reporting"
+          ],
+          "correctIndex": 1,
+          "explanation": "The spending plateau data is especially notable because it surfaces just as Anthropic is approaching its IPO, raising questions about the AI sector's near-term revenue growth story at a critical moment for investor sentiment."
+        }
+      ]
+    },
+    {
+      "id": "article-underdog-32mb-speech-model-20261106",
+      "type": "article",
+      "title": "Startup Underdog Ships a 32MB Voice Model That Runs Entirely in the Browser",
+      "sourceUrl": "https://techcrunch.com/2026/11/06/underdog-shows-off-a-32mb-speech-model-in-new-demo/",
+      "verified": false,
+      "publishedAt": "2026-11-06",
+      "topics": [
+        "ai-engineering",
+        "ai-research"
+      ],
+      "summary": "AI startup Underdog has released a demo game called Woof built on its new 32MB speech model that runs entirely in a web browser without server round-trips. The model represents a significant reduction from typical speech model sizes, which commonly require hundreds of megabytes to gigabytes when deployed locally. By fitting a functional speech model into 32MB, Underdog is targeting use cases where low latency, offline operation, or cost-sensitive edge deployments are priorities over raw accuracy.",
+      "keyConcepts": [
+        "edge AI model compression",
+        "browser-native voice AI",
+        "on-device speech processing",
+        "model size vs. latency tradeoffs"
+      ],
+      "whyItMatters": "Running AI voice models in a browser at 32MB—no server, no latency, no API cost—points toward a future where sophisticated AI features ship as standard web assets, democratizing voice interfaces for indie developers and low-budget applications that can't afford cloud inference costs.",
+      "tags": [
+        "edge-ai",
+        "speech-model",
+        "browser-ai",
+        "model-compression",
+        "voice-interface",
+        "ai-engineering"
+      ],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What is the key technical achievement of Underdog's voice model demo?",
+          "options": [
+            "It achieves state-of-the-art accuracy on the LibriSpeech benchmark",
+            "A functional speech model runs entirely in the browser at only 32MB",
+            "It supports 50 languages with no additional model size increase",
+            "The model runs on a Raspberry Pi Zero with no GPU"
+          ],
+          "correctIndex": 1,
+          "explanation": "The key achievement is packaging a working speech model into just 32MB that executes entirely in-browser, eliminating server infrastructure and enabling offline voice applications as standard web assets."
+        },
+        {
+          "question": "What type of application did Underdog use to demonstrate the speech model?",
+          "options": [
+            "A voice-to-text transcription tool",
+            "A multilingual translation service",
+            "A game called Woof",
+            "An AI customer service chatbot"
+          ],
+          "correctIndex": 2,
+          "explanation": "Underdog released a browser game called Woof as the demonstration vehicle for its 32MB speech model, showing practical deployment of voice interaction without cloud infrastructure."
+        }
+      ]
+    },
+    {
+      "id": "article-physicl-robot-training-funding-20261106",
+      "type": "article",
+      "title": "Physicl Raises $10M to Build Photo-Realistic 3D Environments for Robot Training",
+      "sourceUrl": "https://techcrunch.com/2026/11/06/physicl-raises-10m-to-make-the-digital-world-real-enough-for-robots/",
+      "verified": false,
+      "publishedAt": "2026-11-06",
+      "topics": [
+        "ai-research",
+        "ai-industry"
+      ],
+      "summary": "Physicl, a startup founded by a former e-commerce rendering engineer, raised a $10M seed round to create highly realistic 3D digital environments for training physical robots. The company's approach repurposes techniques from product visualization—where photorealism directly impacts purchasing decisions—to generate training data for robot manipulation tasks. The goal is to close the sim-to-real gap, the persistent challenge where robots trained in simulation fail to transfer skills reliably to the physical world.",
+      "keyConcepts": [
+        "sim-to-real transfer gap",
+        "synthetic training data for robotics",
+        "photorealistic simulation environments",
+        "robot manipulation training"
+      ],
+      "whyItMatters": "The sim-to-real gap remains one of robotics AI's hardest unsolved problems—if Physicl's photorealism approach meaningfully narrows it, it could accelerate robot deployment in unstructured environments like homes and warehouses without requiring costly real-world data collection at scale.",
+      "tags": [
+        "robotics",
+        "sim-to-real",
+        "synthetic-data",
+        "robot-training",
+        "physicl",
+        "ai-research"
+      ],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What is the 'sim-to-real gap' problem that Physicl is trying to address?",
+          "options": [
+            "The latency difference between cloud and edge AI inference",
+            "The challenge of robots trained in simulation failing to transfer skills to the physical world",
+            "The cost gap between simulated and real-world robot hardware",
+            "The accuracy gap between AI visual recognition in photos vs. live video"
+          ],
+          "correctIndex": 1,
+          "explanation": "The sim-to-real gap describes the persistent challenge where robots trained on simulated data struggle to perform reliably in the physical world—different lighting, surface textures, and physics make the real world harder than any simulation."
+        },
+        {
+          "question": "What is Physicl's founder's background that informs their approach to robot training environments?",
+          "options": [
+            "Academic robotics research at a major university",
+            "Computer vision engineering at a self-driving car company",
+            "E-commerce product rendering for photorealistic visuals",
+            "Game engine development for major console titles"
+          ],
+          "correctIndex": 2,
+          "explanation": "Physicl's founder comes from e-commerce product rendering, where photorealism is commercially critical—that expertise in creating convincing digital representations of physical objects directly transfers to building training environments where robots need to recognize and manipulate real-world objects."
         }
       ]
     }

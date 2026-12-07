@@ -1,0 +1,266 @@
+{
+  "generatedAt": "2026-12-07T10:00:00Z",
+  "weekOf": "2026-12-07",
+  "coverageStart": "2026-12-06",
+  "coverageEnd": "2026-12-07",
+  "items": [
+    {
+      "id": "article-anthropic-sec-rsi-tripwire-dec2026",
+      "type": "article",
+      "title": "Anthropic Tells SEC Its Self-Improvement Tripwire Has Been Met",
+      "sourceUrl": "https://aiweekly.co/alerts/anthropic-tells-sec-its-self-improvement-tripwire-is-met",
+      "verified": false,
+      "publishedAt": "2026-12-07",
+      "topics": ["ai-research", "ai-industry"],
+      "summary": "Anthropic disclosed to the SEC that it has formally met the self-improvement threshold defined in its Responsible Scaling Policy — a milestone the company had warned was 'imminent' in its November S-1/A IPO filing. The company stated that Claude now writes over 90% of its own code contributions, and announced a six-week delay to its next frontier model's pre-training to allow for additional safety evaluation. Anthropic acknowledged that significant acceleration in development rates may not be detected until after the fact, raising new urgency around its internal governance mechanisms.",
+      "keyConcepts": [
+        "Recursive Self-Improvement (RSI)",
+        "Responsible Scaling Policy",
+        "AI safety tripwires",
+        "SEC disclosure obligations for AI risk"
+      ],
+      "whyItMatters": "This is the first time a major AI lab has formally disclosed to securities regulators that an internal AI safety threshold has been crossed, setting a precedent for how frontier AI risks may be governed and disclosed to investors going forward.",
+      "tags": ["anthropic", "recursive-self-improvement", "ai-safety", "sec-disclosure", "frontier-ai", "responsible-scaling"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What does Anthropic's Responsible Scaling Policy 'tripwire' measure?",
+          "options": [
+            "The number of parameters in a new model",
+            "A doubling of the baseline rate of AI-driven self-improvement",
+            "The revenue threshold triggering IPO obligations",
+            "The percentage of code written by human engineers"
+          ],
+          "correctIndex": 1,
+          "explanation": "Anthropic's RSP defines a tripwire as a doubling of the baseline rate of improvement that is plausibly attributable to AI assistance itself — a signal of recursive self-improvement beginning to take hold."
+        },
+        {
+          "question": "What action did Anthropic take after disclosing the tripwire was met?",
+          "options": [
+            "It immediately open-sourced its frontier model weights",
+            "It delayed next frontier model pre-training by six weeks for safety evaluation",
+            "It paused all Claude API access for 30 days",
+            "It transferred oversight to a government regulatory body"
+          ],
+          "correctIndex": 1,
+          "explanation": "Anthropic announced a six-week delay to its next frontier model's pre-training phase to allow for strengthened safety guardrails and evaluation before proceeding, citing the newly met RSI threshold."
+        }
+      ]
+    },
+    {
+      "id": "article-ai-encryption-vulnerabilities-dec2026",
+      "type": "article",
+      "title": "OpenAI and Anthropic AI Models Independently Identify Weaknesses in Internet Encryption Math",
+      "sourceUrl": "https://aienews.org/digest/2026-12-06/",
+      "verified": false,
+      "publishedAt": "2026-12-06",
+      "topics": ["ai-research", "ai-industry"],
+      "summary": "AI models from both OpenAI and Anthropic reportedly identified weaknesses in cryptographic algorithms underpinning internet security, surfacing findings independently that have been shared with government cybersecurity agencies. The discoveries concern mathematical structures in widely deployed asymmetric encryption schemes, adding urgency to the ongoing push for post-quantum cryptography migration. The NSA previously noted that AI progress poses a 'significant threat' to current encryption but emphasized the risk is not yet immediate.",
+      "keyConcepts": [
+        "Asymmetric encryption vulnerabilities",
+        "Post-quantum cryptography (PQC)",
+        "AI-assisted cryptanalysis",
+        "NSA cryptographic guidance"
+      ],
+      "whyItMatters": "If frontier AI models can identify novel weaknesses in deployed encryption, it could accelerate the timeline for mandatory PQC migration and fundamentally alter the global cybersecurity posture, affecting everything from financial infrastructure to government communications.",
+      "tags": ["cryptography", "post-quantum", "encryption", "ai-security", "openai", "anthropic"],
+      "relatedIds": ["article-california-ai-customer-service-dec2026"],
+      "knowledgeChecks": [
+        {
+          "question": "What type of cryptography is considered resistant to both classical and quantum computer attacks?",
+          "options": [
+            "RSA-2048",
+            "AES-256 symmetric encryption",
+            "Post-quantum cryptography (PQC)",
+            "SHA-256 hashing"
+          ],
+          "correctIndex": 2,
+          "explanation": "Post-quantum cryptography (PQC) algorithms are specifically designed to resist attacks from both classical computers and future quantum computers, unlike RSA or ECC which are vulnerable to Shor's algorithm."
+        },
+        {
+          "question": "Which US agency has previously warned that AI progress poses a significant threat to current encryption?",
+          "options": [
+            "FBI",
+            "CISA",
+            "NSA",
+            "FTC"
+          ],
+          "correctIndex": 2,
+          "explanation": "The NSA issued warnings that unspecified AI discoveries pose a 'significant threat' to encryption, while emphasizing the risk is not yet immediate — prompting accelerated government guidance on PQC transition timelines."
+        }
+      ]
+    },
+    {
+      "id": "article-california-ai-customer-service-dec2026",
+      "type": "article",
+      "title": "California Law Requires Companies to Offer Human Option When AI Handles Customer Service",
+      "sourceUrl": "https://www.emerjable.com/ai-news-updates/",
+      "verified": false,
+      "publishedAt": "2026-12-06",
+      "topics": ["ai-industry"],
+      "summary": "California enacted legislation requiring large companies to offer customers a live human agent option whenever AI is handling customer service interactions. The law applies to businesses above a revenue threshold and is intended to protect consumers who struggle with automated AI systems, particularly in high-stakes contexts like insurance claims, medical billing, and financial disputes. It becomes the most comprehensive US state-level AI consumer protection mandate to date.",
+      "keyConcepts": [
+        "AI consumer protection regulation",
+        "Human-in-the-loop requirements",
+        "State-level AI legislation",
+        "AI customer service deployment"
+      ],
+      "whyItMatters": "California's customer service law signals a new wave of practical AI regulation focused on consumer rights rather than abstract risk — and given California's economic influence, it effectively sets a national de-facto standard for how large enterprises deploy AI in customer-facing roles.",
+      "tags": ["california", "ai-regulation", "consumer-protection", "customer-service", "legislation", "human-in-the-loop"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What is the core requirement of California's new AI customer service law?",
+          "options": [
+            "All customer service must be handled by humans",
+            "AI agents must identify themselves as AI",
+            "Companies must offer a human agent option when AI handles customer service",
+            "AI customer service systems must be audited annually"
+          ],
+          "correctIndex": 2,
+          "explanation": "The California law requires that large companies provide customers with a live human agent option whenever AI is managing the customer service interaction, rather than eliminating AI use entirely."
+        },
+        {
+          "question": "In which high-stakes domains is the new human-option requirement most critically relevant?",
+          "options": [
+            "Entertainment streaming and social media",
+            "Insurance claims, medical billing, and financial disputes",
+            "Food delivery and ride-sharing",
+            "Gaming and in-app purchases"
+          ],
+          "correctIndex": 1,
+          "explanation": "The legislation is particularly aimed at protecting consumers in high-stakes contexts like insurance claims, medical billing, and financial disputes — areas where AI errors or misunderstandings can have serious real-world consequences."
+        }
+      ]
+    },
+    {
+      "id": "article-jensen-inference-era-dec2026",
+      "type": "article",
+      "title": "Jensen Huang: AI Capital Investment Is Shifting from Training to Inference, Driving New GPU Demand",
+      "sourceUrl": "https://dailyai.report/archive/2026-12-06",
+      "verified": false,
+      "publishedAt": "2026-12-06",
+      "topics": ["ai-industry", "ai-engineering"],
+      "summary": "Nvidia CEO Jensen Huang told employees that AI investment is fundamentally shifting from model training to inference workloads, as deployed AI agents and reasoning models drive sustained, high-volume compute demand. Huang argued this transition will generate greater and more consistent GPU revenue than the original training buildout, since inference requires continuous operation at scale rather than episodic large training runs. The statement comes as Nvidia faces scrutiny over its CEO's relationships with chip customers and a California subpoena related to business practices.",
+      "keyConcepts": [
+        "AI inference vs. training compute",
+        "GPU demand dynamics",
+        "Agentic AI workloads",
+        "Nvidia market positioning"
+      ],
+      "whyItMatters": "The shift from training-dominant to inference-dominant AI compute represents a structural change in how AI infrastructure is deployed and monetized — with major implications for data center design, cloud pricing, and which hardware architectures win the next phase of the AI arms race.",
+      "tags": ["nvidia", "jensen-huang", "inference", "gpu", "ai-infrastructure", "data-centers"],
+      "relatedIds": ["article-huawei-ascend-frontier-ai-dec2026"],
+      "knowledgeChecks": [
+        {
+          "question": "What is the key difference between AI training and AI inference workloads?",
+          "options": [
+            "Training uses CPUs while inference uses GPUs",
+            "Training builds model weights in episodic runs; inference deploys models continuously for user queries",
+            "Inference is only used in research settings",
+            "Training is cheaper but slower than inference"
+          ],
+          "correctIndex": 1,
+          "explanation": "AI training involves large, episodic compute runs to build model weights. Inference is the continuous, production-scale serving of those models to users — and as AI agents proliferate, inference demand becomes constant and potentially larger than training demand."
+        },
+        {
+          "question": "Why might agentic AI workloads drive more GPU demand than training workloads?",
+          "options": [
+            "Agents require retraining every day",
+            "Agents run continuously at scale, creating sustained inference demand vs. episodic training jobs",
+            "Agents use more parameters than training models",
+            "Agents are incompatible with existing training infrastructure"
+          ],
+          "correctIndex": 1,
+          "explanation": "Unlike training, which is episodic, AI agents operate continuously — handling millions of parallel requests, long reasoning chains, and tool calls — creating sustained, high-volume inference demand that grows with deployment scale."
+        }
+      ]
+    },
+    {
+      "id": "article-huawei-ascend-frontier-ai-dec2026",
+      "type": "article",
+      "title": "DeepSeek and MiniMax Demonstrate Huawei Ascend Chips Running Frontier AI in Production",
+      "sourceUrl": "https://aienews.org/digest/2026-12-06/",
+      "verified": false,
+      "publishedAt": "2026-12-06",
+      "topics": ["ai-industry", "ai-engineering"],
+      "summary": "Chinese AI labs DeepSeek and MiniMax have demonstrated that Huawei's Ascend AI chips can successfully run frontier-scale AI models in production environments, undermining assumptions that US export controls have effectively blocked China's AI progress. MiniMax's M4 model, a 2.74 trillion parameter mixture-of-experts architecture, is reportedly running on Ascend hardware in live deployment. The development signals that China's domestic chip ecosystem has matured enough to support globally competitive AI training and inference at scale.",
+      "keyConcepts": [
+        "Huawei Ascend NPU architecture",
+        "US AI chip export controls",
+        "Mixture-of-Experts (MoE) models",
+        "China's domestic AI chip ecosystem"
+      ],
+      "whyItMatters": "If Huawei's Ascend chips can truly run trillion-parameter frontier models in production, it represents a significant failure of US export control strategy and demonstrates that China has developed a viable alternative AI hardware stack — with major geopolitical and competitive implications for the global AI race.",
+      "tags": ["huawei", "ascend", "export-controls", "deepseek", "minimax", "china-ai", "ai-chips"],
+      "relatedIds": ["article-jensen-inference-era-dec2026"],
+      "knowledgeChecks": [
+        {
+          "question": "What is the significance of Huawei Ascend chips running frontier AI models in production?",
+          "options": [
+            "It proves Huawei is better than Nvidia at all AI workloads",
+            "It suggests US chip export controls have not blocked China's frontier AI development",
+            "It means China can now train models without any compute",
+            "It shows Nvidia chips are no longer needed for inference"
+          ],
+          "correctIndex": 1,
+          "explanation": "US export controls on AI chips like Nvidia's H100/H200 were intended to slow China's AI development. DeepSeek and MiniMax running frontier models on Huawei Ascend suggests China has developed a viable domestic alternative, reducing the effectiveness of those controls."
+        },
+        {
+          "question": "What is a Mixture-of-Experts (MoE) model architecture?",
+          "options": [
+            "A model trained by multiple competing AI labs simultaneously",
+            "A model that uses multiple small expert sub-networks, activating only relevant ones per token",
+            "A model that combines human and AI-generated training data",
+            "A model that runs on multiple different chip architectures simultaneously"
+          ],
+          "correctIndex": 1,
+          "explanation": "MoE architectures use a large number of specialized sub-networks ('experts'), but only activate a small subset for each token or input. This allows building much larger total parameter counts while keeping per-token compute costs manageable."
+        }
+      ]
+    },
+    {
+      "id": "article-deepmind-cohen-lenstra-conjecture-dec2026",
+      "type": "article",
+      "title": "Google DeepMind's Gemini 4 Agents Prove 1984 Cohen-Lenstra Conjecture in Mathematics",
+      "sourceUrl": "https://aiagentstore.ai/ai-agent-news/daily/2026-12-06",
+      "verified": false,
+      "publishedAt": "2026-12-06",
+      "topics": ["ai-research"],
+      "summary": "Google DeepMind's Gemini 4 agents reportedly proved the Cohen-Lenstra conjecture, a longstanding open problem in algebraic number theory first proposed in 1984 that concerns the distribution of class groups of imaginary quadratic fields. The achievement extends AI's growing record in formal mathematics, following earlier milestones in competitive math olympiad problems and fluid dynamics. If verified by the mathematical community, it would represent the first AI-driven proof of a named decades-old conjecture with significant structural implications for number theory.",
+      "keyConcepts": [
+        "Cohen-Lenstra conjecture",
+        "AI-assisted formal mathematics",
+        "Algebraic number theory",
+        "Gemini 4 reasoning capabilities"
+      ],
+      "whyItMatters": "AI systems proving named mathematical conjectures signals that frontier models are moving beyond pattern-matching into genuine mathematical reasoning — a capability that could accelerate progress across fields from cryptography to physics where unsolved mathematical problems are core blockers.",
+      "tags": ["deepmind", "gemini-4", "mathematics", "formal-proof", "cohen-lenstra", "ai-research", "number-theory"],
+      "relatedIds": ["article-ai-encryption-vulnerabilities-dec2026"],
+      "knowledgeChecks": [
+        {
+          "question": "What field of mathematics does the Cohen-Lenstra conjecture concern?",
+          "options": [
+            "Differential geometry and manifolds",
+            "Algebraic number theory, specifically class group distributions",
+            "Combinatorics and graph theory",
+            "Numerical analysis and approximation theory"
+          ],
+          "correctIndex": 1,
+          "explanation": "The Cohen-Lenstra conjecture concerns the statistical distribution of class groups in algebraic number theory — specifically predicting how often imaginary quadratic fields have class groups with particular structure."
+        },
+        {
+          "question": "What was a notable earlier milestone that demonstrated AI's growing capabilities in formal mathematics?",
+          "options": [
+            "Solving the traveling salesman problem",
+            "AI achieving gold-medal level performance on International Mathematical Olympiad problems",
+            "Discovering the Higgs boson via mathematical inference",
+            "Generating proof assistants for Euclidean geometry"
+          ],
+          "correctIndex": 1,
+          "explanation": "Prior to proving research-level conjectures, AI systems (including DeepMind's AlphaProof and successors) demonstrated gold-medal level performance on International Mathematical Olympiad problems — a key benchmark showing AI can handle complex, multi-step mathematical reasoning."
+        }
+      ]
+    }
+  ]
+}
