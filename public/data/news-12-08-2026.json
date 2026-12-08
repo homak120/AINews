@@ -1,0 +1,225 @@
+{
+  "generatedAt": "2026-12-08T10:30:00Z",
+  "weekOf": "2026-12-07",
+  "coverageStart": "2026-12-07",
+  "coverageEnd": "2026-12-08",
+  "items": [
+    {
+      "id": "article-amodei-five-principles-ai-laws-dec8-2026",
+      "type": "article",
+      "title": "Anthropic CEO Calls for Federal AI Limits as Incoming Congress Plans Oversight Bills",
+      "sourceUrl": "https://thenationaldesk.com/news/politics/anthropic-ceo-calls-for-limits-on-ai-development-as-congress-weighs-new-regulations",
+      "verified": false,
+      "publishedAt": "2026-12-08",
+      "topics": ["ai-industry", "ai-research"],
+      "summary": "Anthropic CEO Dario Amodei proposed five core principles for federal AI legislation: mandatory risk assessments for external model releases, government-licensed testing and auditing requirements, embedded evaluators with direct company access, a 60-to-90-day waiting period before new frontier models can accelerate self-improvement, and government authority to block dangerous commercial releases. Congressional Democrats, preparing to take over in January, have signaled they will introduce a cluster of AI regulation bills when the new session begins. Republicans remain divided, with some opposing oversight and others expressing national-security concerns about the AI race with China.",
+      "keyConcepts": [
+        "Frontier AI regulation",
+        "Responsible Scaling Policy",
+        "Congressional AI oversight",
+        "Recursive self-improvement limits"
+      ],
+      "whyItMatters": "With Democrats set to control the new Congress starting in January, Amodei's five-part framework is shaping up as the most prominent industry-backed template for US federal AI safety law, setting the terms of a debate that will determine how the most powerful AI systems are governed.",
+      "tags": ["anthropic", "dario-amodei", "ai-regulation", "congress", "frontier-ai", "ai-safety"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What is the waiting period Dario Amodei proposed before a frontier AI model can be used to accelerate the development of its successors?",
+          "options": [
+            "14 to 30 days",
+            "60 to 90 days",
+            "6 months",
+            "1 year"
+          ],
+          "correctIndex": 1,
+          "explanation": "Amodei proposed a 60-to-90-day waiting period before a significantly more capable frontier model could be used to improve future frontier models, giving regulators and auditors time to assess safety before the development acceleration loop begins."
+        },
+        {
+          "question": "According to Amodei's proposal, federal AI legislation should function as which of the following relative to state laws?",
+          "options": [
+            "A ceiling that prevents states from adding stronger rules",
+            "A replacement that pre-empts all state AI regulations",
+            "A floor that leaves states free to introduce stronger protections",
+            "A temporary measure pending a UN agreement"
+          ],
+          "correctIndex": 2,
+          "explanation": "Amodei argued that any federal AI legislation should act as a floor, not a ceiling, leaving states free to enact stronger protections in most areas — a position that contrasts with an earlier Republican proposal for a 10-year moratorium on state AI regulation."
+        }
+      ]
+    },
+    {
+      "id": "article-nvidia-ai-buildout-power-labor-dec8-2026",
+      "type": "article",
+      "title": "Nvidia Suppliers: US AI Infrastructure Build-Outs Constrained by Power Shortages and Labor Gaps",
+      "sourceUrl": "https://thereader.ai/news/technology/global-market-today-asian-stocks-drop-on-ai-trade-woes-oil-declines-6b17695bad6317fd0e602451",
+      "verified": false,
+      "publishedAt": "2026-12-08",
+      "topics": ["ai-industry", "ai-engineering"],
+      "summary": "Major Nvidia suppliers warned investors that US AI data-center expansion is being throttled not by capital, but by physical constraints: inadequate power grid capacity (with new utility-scale connections taking 8-10 years to provision) and a skilled-labor shortage the Semiconductor Industry Association projects will reach 67,000 workers by 2030. The bottleneck is contributing to continued market stress in Asian chip stocks, which fell for a third consecutive day as geopolitical tensions around Nvidia's China dealings amplify investor concern about the company's ability to maintain its dominant position in AI infrastructure.",
+      "keyConcepts": [
+        "AI data-center energy demand",
+        "Semiconductor workforce shortage",
+        "AI infrastructure supply chain",
+        "Geopolitical tech risk"
+      ],
+      "whyItMatters": "The power and labor constraints identified by Nvidia suppliers suggest that the pace of AI capability growth will increasingly be determined by physical infrastructure bottlenecks rather than algorithmic breakthroughs or investment appetite, with significant implications for where and how fast AI compute can expand.",
+      "tags": ["nvidia", "ai-infrastructure", "data-centers", "semiconductor", "energy", "workforce"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "According to the Semiconductor Industry Association projection cited in Nvidia supplier warnings, how large will the US skilled-labor shortage be in the semiconductor sector by 2030?",
+          "options": [
+            "10,000 workers",
+            "30,000 workers",
+            "67,000 workers",
+            "150,000 workers"
+          ],
+          "correctIndex": 2,
+          "explanation": "The SIA projected a shortfall of approximately 67,000 workers in the US semiconductor sector by 2030, a figure suppliers cited alongside the 8-to-10-year timeline for new utility-scale power connections as the main constraints on AI infrastructure expansion."
+        },
+        {
+          "question": "What is the main reason Nvidia suppliers cited for US AI build-out constraints, beyond capital availability?",
+          "options": [
+            "Insufficient GPU production capacity",
+            "Lack of investor interest in AI infrastructure",
+            "Power grid provisioning timelines and skilled-labor shortages",
+            "US export restrictions limiting chip availability domestically"
+          ],
+          "correctIndex": 2,
+          "explanation": "Suppliers specifically pointed to power grid constraints — where new utility-scale connections take 8-10 years to provision — and a projected 67,000-person skilled-labor gap by 2030 as the binding constraints on US AI infrastructure expansion, not capital or chip availability."
+        }
+      ]
+    },
+    {
+      "id": "article-amd-world-labs-acquisition-dec8-2026",
+      "type": "article",
+      "title": "AMD to Acquire World Labs for $8.2B to Add Spatial AI to Its Stack",
+      "sourceUrl": "https://www.eweek.com/news/amd-acquire-world-labs-8-2b-ai-partnership/",
+      "verified": false,
+      "publishedAt": "2026-12-08",
+      "topics": ["ai-industry", "ai-research"],
+      "summary": "AMD announced it has agreed to acquire World Labs, a spatial-intelligence startup co-founded by Fei-Fei Li, for approximately $8.2 billion. World Labs specializes in AI 'world models' — systems that build internal representations of physical space and physics to reason about and simulate the real world. The deal follows an earlier partnership between the two companies and would give AMD a differentiating capability in the emerging embodied-AI and robotics market, where GPU-based training workloads are increasingly important. The acquisition is expected to close pending regulatory review.",
+      "keyConcepts": [
+        "Spatial intelligence AI",
+        "World models",
+        "Embodied AI and robotics",
+        "Semiconductor M&A strategy"
+      ],
+      "whyItMatters": "AMD's acquisition of World Labs signals that GPU makers are moving beyond chips into the AI application layer, directly competing with Nvidia's expanding software and research ecosystem. Spatial world models are considered a key missing ingredient for robotics and autonomous systems at scale.",
+      "tags": ["amd", "world-labs", "spatial-ai", "world-models", "robotics", "acquisition"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What type of AI technology does World Labs specialize in that made it attractive to AMD?",
+          "options": [
+            "Large language models for enterprise chatbots",
+            "AI 'world models' that build internal representations of physical space",
+            "Diffusion models for image and video generation",
+            "Reinforcement learning for financial trading"
+          ],
+          "correctIndex": 1,
+          "explanation": "World Labs focuses on spatial-intelligence 'world models' — AI systems that build internal representations of physical space and physics to reason about the real world, a capability considered essential for robotics and autonomous systems."
+        },
+        {
+          "question": "Who is the high-profile AI researcher associated with co-founding World Labs?",
+          "options": [
+            "Yann LeCun",
+            "Geoffrey Hinton",
+            "Fei-Fei Li",
+            "Ilya Sutskever"
+          ],
+          "correctIndex": 2,
+          "explanation": "World Labs was co-founded by Fei-Fei Li, former head of AI at Google Cloud and professor at Stanford known for leading the creation of ImageNet, the dataset that catalyzed the deep learning revolution."
+        }
+      ]
+    },
+    {
+      "id": "article-spirit-v18-open-source-robotics-dec8-2026",
+      "type": "article",
+      "title": "Spirit AI Open-Sources Spirit v1.8, Its Most Capable Embodied AI Model Yet",
+      "sourceUrl": "https://humanoid.guide/?p=21623",
+      "verified": false,
+      "publishedAt": "2026-12-08",
+      "dateEstimated": true,
+      "topics": ["ai-research", "ai-engineering"],
+      "summary": "Chinese embodied-AI startup Spirit AI (Qianxun Intelligence) released Spirit v1.8 as an open-source vision-language-action model, making the weights, code, and evaluation suite available on GitHub and Hugging Face under a permissive license. The model is designed to help robots learn physical manipulation skills from significantly less training data than previous approaches, using a combined learning strategy. Spirit v1.8 improves on the company's earlier v1.5, which was the top-ranked model on the RoboChallenge real-robot leaderboard with a 50.33% task success rate across complex manipulation benchmarks.",
+      "keyConcepts": [
+        "Vision-language-action (VLA) models",
+        "Embodied AI",
+        "Data-efficient robot learning",
+        "Open-source robotics AI"
+      ],
+      "whyItMatters": "Open-sourcing a state-of-the-art embodied AI model lowers the barrier for robotics labs and startups worldwide to build capable manipulation systems, accelerating the timeline toward robots that can operate reliably in unstructured real-world environments.",
+      "tags": ["spirit-ai", "embodied-ai", "robotics", "open-source", "vla-models", "robot-learning"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What type of model architecture does Spirit v1.8 use, combining vision, language, and physical action?",
+          "options": [
+            "Diffusion policy model",
+            "Vision-Language-Action (VLA) model",
+            "Graph neural network",
+            "Transformer-only decoder"
+          ],
+          "correctIndex": 1,
+          "explanation": "Spirit v1.8 is a Vision-Language-Action (VLA) model, an architecture that integrates visual perception, language understanding, and physical action planning into a single model, enabling robots to interpret instructions and manipulate objects in real environments."
+        },
+        {
+          "question": "On which benchmark did Spirit v1.5 (the predecessor) achieve the top rank?",
+          "options": [
+            "BenchBot Manipulation Challenge",
+            "NIST Robotics Test Facility Leaderboard",
+            "RoboChallenge real-robot leaderboard",
+            "OpenAI Robotics Benchmark Suite"
+          ],
+          "correctIndex": 2,
+          "explanation": "Spirit v1.5 achieved first place on the RoboChallenge real-robot leaderboard with a 50.33% task success rate, surpassing Physical Intelligence's pi0.5 and establishing Spirit AI as a leading force in open embodied AI research."
+        }
+      ]
+    },
+    {
+      "id": "article-openai-quarterly-revenue-10b-dec8-2026",
+      "type": "article",
+      "title": "OpenAI Crosses $10 Billion in Quarterly Revenue Amid Mounting Losses",
+      "sourceUrl": "https://thereader.ai/news/technology/global-market-today-asian-stocks-drop-on-ai-trade-woes-oil-declines-6b17695bad6317fd0e602451",
+      "verified": false,
+      "publishedAt": "2026-12-08",
+      "dateEstimated": true,
+      "topics": ["ai-industry"],
+      "summary": "OpenAI reported approximately $10 billion in quarterly revenue, a milestone that underscores the explosive commercial growth of its ChatGPT and API products. Despite the revenue record, the company continues to operate at a significant loss as compute costs for training and inference, combined with heavy investment in research and infrastructure, keep expenses well above income. The revenue figure was cited in market coverage as AI companies prepare for increased scrutiny from an incoming Congress focused on regulating frontier AI labs.",
+      "keyConcepts": [
+        "AI company unit economics",
+        "Compute cost scaling",
+        "ChatGPT revenue model",
+        "AI lab financial sustainability"
+      ],
+      "whyItMatters": "OpenAI crossing $10B in quarterly revenue demonstrates that large-scale AI products are generating real commercial traction, but the persistent losses highlight an unresolved question about whether frontier AI development can become sustainably profitable at the current pace of investment.",
+      "tags": ["openai", "revenue", "ai-industry", "chatgpt", "business-model", "ai-economics"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "Despite OpenAI's record quarterly revenue, what financial challenge does the company continue to face?",
+          "options": [
+            "Inability to monetize API access",
+            "Significant operating losses due to compute and research costs",
+            "Declining subscriber growth for ChatGPT",
+            "Legal judgments that have frozen accounts"
+          ],
+          "correctIndex": 1,
+          "explanation": "OpenAI continues to operate at a large net loss even as revenues grow, because the costs of training frontier models, running inference at scale, and investing in research and infrastructure significantly exceed income, making profitability a long-term rather than near-term goal."
+        },
+        {
+          "question": "What was the approximate quarterly revenue OpenAI reached, as reported in December 2026?",
+          "options": [
+            "$1 billion",
+            "$5 billion",
+            "$10 billion",
+            "$25 billion"
+          ],
+          "correctIndex": 2,
+          "explanation": "OpenAI reached approximately $10 billion in quarterly revenue by December 2026, a figure that represents massive commercial growth from its ChatGPT products and API services, though the company continued to run at a loss due to its high compute and infrastructure costs."
+        }
+      ]
+    }
+  ]
+}
