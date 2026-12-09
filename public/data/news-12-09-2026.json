@@ -1,0 +1,180 @@
+{
+  "generatedAt": "2026-12-09T08:00:00Z",
+  "weekOf": "2026-12-07",
+  "coverageStart": "2026-12-07",
+  "coverageEnd": "2026-12-09",
+  "items": [
+    {
+      "id": "article-doj-nvidia-gpu-smuggling-dec9",
+      "type": "article",
+      "title": "DOJ Charges Network for Smuggling $2.5 Billion in Nvidia GPU Servers to China",
+      "sourceUrl": "https://www.justice.gov/opa/pr/us-authorities-shut-down-major-china-linked-ai-tech-smuggling-network",
+      "verified": false,
+      "publishedAt": "2026-12-09",
+      "topics": ["ai-industry"],
+      "summary": "The U.S. Department of Justice charged Shuwei 'Sam' Shao and two others with running a network that smuggled over $2.5 billion worth of Nvidia GPU servers to China in violation of export control laws. A separate indictment also targeted a Megaspeed executive in a similar scheme, underscoring DOJ's escalating enforcement of AI chip restrictions.",
+      "keyConcepts": [
+        "AI chip export controls",
+        "Nvidia GPU server smuggling",
+        "DOJ enforcement action",
+        "China technology restrictions"
+      ],
+      "whyItMatters": "This prosecution signals escalating U.S. enforcement of AI hardware export controls as the US-China technology competition intensifies, with potential ripple effects on global AI hardware supply chains and national security policy.",
+      "tags": ["export-controls", "nvidia", "china", "doj", "gpu-smuggling", "ai-hardware"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What was the primary charge against the individuals in this DOJ case?",
+          "options": [
+            "IP theft and corporate espionage",
+            "Smuggling Nvidia GPU servers to China in violation of export controls",
+            "Unauthorized access to federal AI databases",
+            "Market manipulation of Nvidia stock"
+          ],
+          "correctIndex": 1,
+          "explanation": "The DOJ charged Shuwei 'Sam' Shao and others with smuggling over $2.5 billion in Nvidia GPU servers to China, violating U.S. export control laws designed to restrict advanced AI hardware from reaching China."
+        },
+        {
+          "question": "Why do U.S. export controls restrict advanced Nvidia GPUs from going to China?",
+          "options": [
+            "To protect Nvidia's market share in the US",
+            "Because GPUs are exclusively used for gaming",
+            "To prevent China from acquiring hardware critical for training frontier AI models",
+            "To comply with WTO trade agreements"
+          ],
+          "correctIndex": 2,
+          "explanation": "Advanced Nvidia GPUs like the H100 and H200 are the primary hardware used to train large-scale AI models. Export controls aim to slow China's ability to develop frontier AI systems that could have military or strategic applications."
+        }
+      ]
+    },
+    {
+      "id": "article-deepmind-lean4-papers-dec7",
+      "type": "article",
+      "title": "Google DeepMind Releases AI-Formalized Lean 4 Proofs for Nearly 28,000 Research Papers",
+      "sourceUrl": "https://emergent.sh/news/deepmind-formal-papers-27-939-lean-proofs",
+      "verified": false,
+      "publishedAt": "2026-12-07",
+      "topics": ["ai-research"],
+      "summary": "Google DeepMind released a GitHub repository containing 27,939 Lean 4 machine-checked formalizations of research papers, nearly all produced by Gemini 4 agents. The proofs are verified by the Lean 4 kernel without 'sorry', though the README notes that some theorem statements may still diverge from the intended mathematics. The repository count grew from roughly 25,000 on December 5 to nearly 28,000 by December 7.",
+      "keyConcepts": [
+        "Lean 4 formal verification",
+        "AI-assisted theorem proving",
+        "Gemini 4 multi-agent systems",
+        "Machine-checked mathematical proofs"
+      ],
+      "whyItMatters": "This massive open release represents a milestone in AI-assisted formal mathematics, providing machine-verified proofs at unprecedented scale and opening new possibilities for AI systems to audit, verify, and build upon scientific literature.",
+      "tags": ["formal-verification", "lean4", "theorem-proving", "deepmind", "gemini", "mathematics"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What tool verifies the correctness of the proofs in DeepMind's Formal Papers repository?",
+          "options": [
+            "GPT-4 as a judge model",
+            "Human mathematicians at DeepMind",
+            "The Lean 4 kernel",
+            "Automated unit tests"
+          ],
+          "correctIndex": 2,
+          "explanation": "The proofs are checked by the Lean 4 proof assistant kernel, which mathematically verifies that each proof is logically valid — a much stronger guarantee than human review or model-based evaluation."
+        },
+        {
+          "question": "What important caveat does the Formal Papers README include about the proofs?",
+          "options": [
+            "The proofs are only valid for papers published after 2020",
+            "Some theorem statements may misstate or diverge from the intended informal mathematics",
+            "The proofs require a subscription to verify",
+            "All proofs are considered preliminary and unverified"
+          ],
+          "correctIndex": 1,
+          "explanation": "While the proofs themselves pass Lean 4's kernel check, the README warns that the AI-generated theorem statements can still misstate, oversimplify, or specialize the actual claims from the original paper — meaning the formalization may not capture what the human author intended."
+        }
+      ]
+    },
+    {
+      "id": "article-youtube-ai-music-royalties-dec8",
+      "type": "article",
+      "title": "YouTube Excludes Fully AI-Generated Music from Subscription Royalty Pool",
+      "sourceUrl": "https://www.macobserver.com/news/youtube-cuts-subscription-payouts-for-fully-ai-generated-music/",
+      "verified": false,
+      "publishedAt": "2026-12-08",
+      "topics": ["ai-industry"],
+      "summary": "YouTube announced it will exclude fully AI-generated music tracks from its subscription royalty pool, though such tracks remain eligible for ad revenue and are not banned from the platform. The company is also rolling out vocal likeness detection technology to help musicians identify unauthorized AI-generated imitations of their voices. Major labels Universal Music Group, Sony Music, and Warner Music Group backed the decision.",
+      "keyConcepts": [
+        "AI music monetization policy",
+        "Subscription royalty pool",
+        "Vocal likeness detection",
+        "AI-generated content policy"
+      ],
+      "whyItMatters": "YouTube's decision sets a significant industry precedent by financially distinguishing between human-created and fully AI-generated music, potentially reshaping how streaming platforms handle AI content monetization and protecting human artists' revenue streams.",
+      "tags": ["youtube", "ai-music", "royalties", "monetization", "content-policy", "music-industry"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What specific revenue stream did YouTube exclude fully AI-generated music from?",
+          "options": [
+            "Ad revenue from music videos",
+            "Subscription royalty pool payouts",
+            "YouTube Premium revenue sharing",
+            "Live stream super chats"
+          ],
+          "correctIndex": 1,
+          "explanation": "YouTube is excluding fully AI-generated tracks from its subscription royalty pool — the revenue distributed from YouTube Music and Premium subscriptions. These tracks can still earn ad revenue, so they are not fully demonetized."
+        },
+        {
+          "question": "What additional feature is YouTube rolling out alongside the payout change?",
+          "options": [
+            "An AI music generation tool for artists",
+            "A new AI-only playlist feature",
+            "Vocal likeness detection to identify unauthorized AI voice imitations",
+            "Automatic copyright claims on all AI music"
+          ],
+          "correctIndex": 2,
+          "explanation": "YouTube is also deploying vocal likeness detection technology specifically to help musicians identify when AI has generated unauthorized imitations of their singing voices — addressing a key concern about AI replicating real artists."
+        }
+      ]
+    },
+    {
+      "id": "article-anthropic-cyber-tiers-dec9",
+      "type": "article",
+      "title": "Anthropic Expands Claude Cyber Verification Program Into Three Access Tiers",
+      "sourceUrl": "https://securityaffairs.com/200521/ai/anthropic-creates-three-tiers-for-claude-cyber-access.html",
+      "verified": false,
+      "publishedAt": "2026-12-09",
+      "topics": ["ai-engineering", "ai-industry"],
+      "summary": "Anthropic expanded its Cyber Verification Program by creating three tiered access levels for Claude's offensive and defensive cybersecurity capabilities: Defense Access for self-owned system defenders, Red Team Access for penetration testers and red teams, and Specialized Access for verified organizations testing critical safety systems. In Anthropic's own CyScenarioBench testing, Defense Access blocked 46 of 50 trials while Red Team Access blocked none.",
+      "keyConcepts": [
+        "Claude Cyber Verification Program",
+        "Tiered AI access controls",
+        "Offensive security capabilities",
+        "Critical infrastructure testing"
+      ],
+      "whyItMatters": "This tiered access approach represents a maturing model for how AI labs can responsibly enable advanced cybersecurity use cases — granting more capability to verified professionals while maintaining controls for the broader user base, potentially influencing how other AI labs manage dual-use security capabilities.",
+      "tags": ["anthropic", "claude", "cybersecurity", "offensive-security", "access-controls", "ai-safety"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "In Anthropic's CyScenarioBench testing, which tier blocked the most trial scenarios?",
+          "options": [
+            "Specialized Access",
+            "Red Team Access",
+            "Defense Access",
+            "All tiers performed identically"
+          ],
+          "correctIndex": 2,
+          "explanation": "Defense Access blocked 46 out of 50 scenarios in Anthropic's own testing, reflecting its design for defenders working on self-owned systems where extensive offensive capability is not needed. Red Team Access blocked none, as it's designed for authorized offensive security work."
+        },
+        {
+          "question": "What was formerly known as 'Project Glasswing' folded into which tier?",
+          "options": [
+            "Defense Access",
+            "Red Team Access",
+            "Specialized Access",
+            "It was discontinued entirely"
+          ],
+          "correctIndex": 2,
+          "explanation": "Project Glasswing, which had given select organizations access to Claude Mythos for critical safety system testing, was absorbed into the top-tier Specialized Access, which allows offensive security testing against infrastructure like power grids, flight systems, and telecom networks."
+        }
+      ]
+    }
+  ]
+}
