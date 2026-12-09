@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T08:00:00Z",
+  "generatedAt": "2026-12-09T12:00:00Z",
   "weekOf": "2026-12-07",
   "coverageStart": "2026-12-07",
   "coverageEnd": "2026-12-09",
@@ -173,6 +173,49 @@
           ],
           "correctIndex": 2,
           "explanation": "Project Glasswing, which had given select organizations access to Claude Mythos for critical safety system testing, was absorbed into the top-tier Specialized Access, which allows offensive security testing against infrastructure like power grids, flight systems, and telecom networks."
+        }
+      ]
+    },
+    {
+      "id": "article-nsa-crypto-pause-dec7",
+      "type": "article",
+      "title": "NSA Requests AI Labs Pause Cryptography Research; Google, OpenAI and Anthropic Comply",
+      "sourceUrl": "https://axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
+      "verified": false,
+      "publishedAt": "2026-12-07",
+      "topics": ["ai-research", "ai-industry"],
+      "summary": "The NSA asked Google, OpenAI, and Anthropic to pause AI-powered cryptography research, with all three labs reportedly complying, according to an Axios exclusive confirmed by Reuters. Google halted its research in November 2026, Anthropic in October, and OpenAI shortly after. The NSA is now weighing formal restrictions including security clearances, limits on AI probing of cryptographic algorithms, and a first-look rule requiring labs to hand significant codebreaking findings to the agency before publication.",
+      "keyConcepts": [
+        "AI-assisted cryptanalysis",
+        "NSA national security coordination",
+        "Dual-use AI research controls",
+        "Post-quantum cryptography"
+      ],
+      "whyItMatters": "This unprecedented voluntary pause by three frontier AI labs at a government agency's request sets a significant precedent for how national security interests could shape AI research boundaries, with potential long-term implications for academic openness and the global AI development race.",
+      "tags": ["nsa", "cryptography", "openai", "anthropic", "google", "national-security", "research-restrictions"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "Which government agency requested that AI labs pause their cryptography research?",
+          "options": [
+            "The Federal Bureau of Investigation (FBI)",
+            "The National Security Agency (NSA)",
+            "The Department of Homeland Security (DHS)",
+            "The Cybersecurity and Infrastructure Security Agency (CISA)"
+          ],
+          "correctIndex": 1,
+          "explanation": "The NSA, the U.S. signals intelligence and cryptography agency, reportedly made the request. The NSA has historically been central to cryptographic standards and is particularly concerned about AI's potential to break widely used encryption systems."
+        },
+        {
+          "question": "What formal restriction is the NSA reportedly considering beyond the current voluntary pause?",
+          "options": [
+            "A complete ban on AI use in security research",
+            "Requiring all cryptography models to be open-sourced",
+            "A first-look rule requiring labs to share codebreaking findings with the NSA before publication",
+            "Mandatory government equity stakes in AI labs"
+          ],
+          "correctIndex": 2,
+          "explanation": "Among the restrictions under consideration is a 'first-look' rule that would require AI labs to hand significant cryptographic discoveries to a small NSA-coordinated group before publishing them publicly — giving the government advance notice of potential vulnerabilities in widely used encryption standards."
         }
       ]
     }
