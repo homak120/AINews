@@ -1,0 +1,180 @@
+{
+  "generatedAt": "2026-12-10T12:00:00.000Z",
+  "weekOf": "2026-12-07",
+  "coverageStart": "2026-12-09",
+  "coverageEnd": "2026-12-10",
+  "items": [
+    {
+      "id": "article-broadcom-q4-fy2026-ai-earnings",
+      "type": "article",
+      "title": "Broadcom Q4 FY2026: AI Semiconductor Revenue Surges 245% to $22.3 Billion",
+      "sourceUrl": "https://broadcom.com/company/news/financial-releases/64671",
+      "verified": false,
+      "publishedAt": "2026-12-10",
+      "topics": ["ai-industry"],
+      "summary": "Broadcom reported fiscal Q4 2026 results showing AI semiconductor revenue of $22.3 billion, a 245% year-over-year increase, driven by surging demand for custom AI processors from hyperscalers. Total revenue reached $35.4 billion, up 97% year-over-year. The company guided AI semiconductor revenue to $26 billion for Q1 FY2027, indicating continued explosive growth.",
+      "keyConcepts": [
+        "Custom AI ASICs (Application-Specific Integrated Circuits)",
+        "Hyperscaler AI infrastructure spending",
+        "AI semiconductor supply chain",
+        "Custom silicon vs. GPU-based inference"
+      ],
+      "whyItMatters": "Broadcom's results confirm that custom AI silicon from hyperscalers—not just Nvidia GPUs—is a dominant force in AI infrastructure buildout. The 245% revenue growth rate signals that AI chip demand remains far from saturation heading into 2027.",
+      "tags": ["broadcom", "ai-chips", "semiconductor", "earnings", "hyperscalers", "custom-silicon"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What drove Broadcom's 245% AI semiconductor revenue growth in Q4 FY2026?",
+          "options": [
+            "Consumer smartphone AI chip demand",
+            "Custom AI processors built for hyperscaler training and inference",
+            "GPU memory manufacturing contracts",
+            "Autonomous vehicle chip licensing deals"
+          ],
+          "correctIndex": 1,
+          "explanation": "Broadcom's AI semiconductor growth is primarily driven by custom ASICs it designs and manufactures for large cloud providers (hyperscalers) for AI training and inference workloads, rather than consumer or automotive markets."
+        },
+        {
+          "question": "What was Broadcom's Q1 FY2027 AI semiconductor revenue guidance?",
+          "options": [
+            "$18 billion",
+            "$22.3 billion",
+            "$26 billion",
+            "$30 billion"
+          ],
+          "correctIndex": 2,
+          "explanation": "Broadcom guided AI semiconductor revenue to $26 billion for Q1 FY2027, representing continued strong growth above the Q4 FY2026 record of $22.3 billion."
+        }
+      ]
+    },
+    {
+      "id": "article-openai-chatgpt-agents-outbound-calls",
+      "type": "article",
+      "title": "OpenAI Tests ChatGPT Agents Making Outbound Phone Calls on Users' Behalf",
+      "sourceUrl": "https://techcrunch.com/?p=3194280",
+      "verified": false,
+      "publishedAt": "2026-12-10",
+      "topics": ["ai-engineering", "ai-industry"],
+      "summary": "OpenAI is running a small-group test of a new feature allowing AI agents within ChatGPT to make outbound phone calls on behalf of users, extending agent capabilities from text into voice-based real-world action. The feature builds on OpenAI's Presence platform, which already handles inbound voice support. This represents a significant step toward agentic AI that can interact with legacy phone-based systems and services.",
+      "keyConcepts": [
+        "Agentic AI and real-world action-taking",
+        "Voice AI agents and telephony integration",
+        "OpenAI Presence platform",
+        "Human-in-the-loop agent workflows"
+      ],
+      "whyItMatters": "Outbound phone calling is a major step in AI agents moving beyond digital sandboxes to interact with the real world on users' behalf. This capability could automate tasks like scheduling appointments or customer service calls, raising both productivity and accountability questions about AI acting in users' names.",
+      "tags": ["openai", "chatgpt", "ai-agents", "voice-ai", "telephony", "agentic-ai"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What platform does OpenAI use to support its AI voice agent capabilities?",
+          "options": [
+            "OpenAI Agents SDK",
+            "OpenAI Realtime API",
+            "OpenAI Presence",
+            "OpenAI Function Calling"
+          ],
+          "correctIndex": 2,
+          "explanation": "OpenAI Presence is the company's managed platform for launching and operating AI voice agents, supporting real-time experiences across voice and chat including outbound and inbound calling capabilities."
+        },
+        {
+          "question": "Which best describes the current state of ChatGPT outbound calling as of December 2026?",
+          "options": [
+            "Generally available to all ChatGPT users worldwide",
+            "Available only to enterprise customers via API",
+            "Limited small-group test, not broadly available",
+            "Available via the 1-800-CHATGPT number only"
+          ],
+          "correctIndex": 2,
+          "explanation": "As of December 10, 2026, OpenAI is running only a small-group test of outbound calling for ChatGPT agents — it has not been released broadly to all users."
+        }
+      ]
+    },
+    {
+      "id": "article-hawley-ai-data-center-moratorium-allies",
+      "type": "article",
+      "title": "Sen. Hawley Seeks Allies for AI Data Center Moratorium Bill Before Congress Changes",
+      "sourceUrl": "https://newsweek.com/josh-hawleys-allies-on-data-center-bill-before-republicans-lose-majority-12713403",
+      "verified": false,
+      "publishedAt": "2026-12-10",
+      "topics": ["ai-industry", "ai-career"],
+      "summary": "Senator Josh Hawley is pushing to build bipartisan support for his proposed one-year federal moratorium on new AI data center construction before Congressional leadership shifts. The bill, introduced alongside infrastructure concerns about electricity costs and water usage, currently has zero cosponsors. Hawley frames the moratorium as necessary to protect consumers from utility rate increases caused by AI infrastructure expansion.",
+      "keyConcepts": [
+        "AI data center regulation and policy",
+        "Energy and water consumption of AI infrastructure",
+        "Federal vs. state AI governance",
+        "AI policy during congressional transitions"
+      ],
+      "whyItMatters": "A federal data center moratorium would directly impact AI infrastructure buildout at a critical moment when hyperscalers are investing hundreds of billions. Even without passing, the bill signals growing political pressure around AI's environmental and consumer cost impacts, which AI engineers and companies need to track.",
+      "tags": ["ai-policy", "data-centers", "regulation", "congress", "energy", "infrastructure"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What is the primary stated rationale for Hawley's proposed AI data center moratorium?",
+          "options": [
+            "National security concerns about foreign AI chip suppliers",
+            "Protecting consumers from electricity rate increases caused by data center energy demands",
+            "Preventing AI monopolization by large tech companies",
+            "Reducing carbon emissions from AI training workloads"
+          ],
+          "correctIndex": 1,
+          "explanation": "Hawley's moratorium is primarily framed around protecting American consumers from higher utility bills caused by massive AI data center energy consumption, not primarily national security or climate concerns."
+        },
+        {
+          "question": "How many Senate cosponsors did Hawley's data center moratorium bill have as of December 2026?",
+          "options": [
+            "0",
+            "5",
+            "12",
+            "23"
+          ],
+          "correctIndex": 0,
+          "explanation": "Despite Hawley's efforts to build allies, his data center moratorium bill had zero Senate cosponsors as of December 2026, reflecting significant political headwinds for the proposal."
+        }
+      ]
+    },
+    {
+      "id": "article-nvidia-sec-doj-investigations-filing",
+      "type": "article",
+      "title": "Nvidia's Annual Filing Discloses SEC, DOJ, and Commerce Investigations Following Jensen Huang Scandal",
+      "sourceUrl": "https://news.bgov.com/securities-law/sec-is-probing-nvidia-amid-jensen-huangs-exit-wsj-reports",
+      "verified": false,
+      "publishedAt": "2026-12-10",
+      "topics": ["ai-industry"],
+      "summary": "Nvidia's delayed annual SEC filing disclosed active investigations by the SEC, DOJ, and Commerce Department, stemming from the Jensen Huang scandal involving a Singapore-based business associate with alleged ties to Chinese intelligence. The SEC probe focuses on whether investors were misled about international sales disclosures, while the DOJ's criminal investigation involves a suspected supply chain intermediary. Huang was reinstated as CEO on November 23 after resigning November 12.",
+      "keyConcepts": [
+        "SEC securities law enforcement and AI companies",
+        "Export control compliance for AI chips",
+        "Corporate governance in AI hardware companies",
+        "AI chip supply chain and China trade restrictions"
+      ],
+      "whyItMatters": "Nvidia remains the backbone of AI infrastructure globally, and legal uncertainty around its leadership and export practices adds risk to the entire AI development ecosystem. The investigations highlight the growing intersection of AI chip geopolitics and corporate accountability that affects every organization building on Nvidia hardware.",
+      "tags": ["nvidia", "sec", "doj", "jensen-huang", "export-controls", "ai-chips", "governance"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What is the central concern in the SEC's probe of Nvidia?",
+          "options": [
+            "Whether Nvidia misled investors about its China and Southeast Asia chip sales disclosures",
+            "Whether Nvidia's AI chips constitute a monopoly in the GPU market",
+            "Whether Nvidia violated data privacy laws in its cloud services",
+            "Whether Nvidia's AI model licenses comply with copyright law"
+          ],
+          "correctIndex": 0,
+          "explanation": "The SEC investigation centers on whether Nvidia's disclosures to investors were misleading, particularly regarding its revenue from Singapore and China-related international sales channels."
+        },
+        {
+          "question": "Which agencies are investigating Nvidia as disclosed in its December 2026 annual filing?",
+          "options": [
+            "FTC and CFPB only",
+            "SEC, DOJ, and Commerce Department",
+            "CISA and NSA",
+            "DOJ and State Department"
+          ],
+          "correctIndex": 1,
+          "explanation": "Nvidia's annual filing disclosed investigations from three agencies: the SEC (civil, investor disclosure focused), the DOJ (criminal, supply chain intermediary), and the Commerce Department (export control compliance)."
+        }
+      ]
+    }
+  ]
+}
