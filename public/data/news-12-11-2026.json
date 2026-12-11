@@ -1,0 +1,223 @@
+{
+  "generatedAt": "2026-12-11T06:00:00.000Z",
+  "weekOf": "2026-12-07",
+  "coverageStart": "2026-12-10",
+  "coverageEnd": "2026-12-10",
+  "items": [
+    {
+      "id": "article-google-gemini-agent-openai-anthropic-models",
+      "type": "article",
+      "title": "Google Brings OpenAI and Anthropic Models to Gemini Agent for Enterprise",
+      "sourceUrl": "https://analyticsindiamag.com/ai-news/google-brings-openai-and-anthropics-models-to-gemini-agent",
+      "verified": false,
+      "publishedAt": "2026-12-10",
+      "topics": ["ai-industry", "ai-engineering"],
+      "summary": "Google is opening its Gemini agent platform to businesses worldwide and adding support for third-party frontier models. Enterprise customers can now use Anthropic's Claude Opus 5.5 and Claude Sonnet 5.5 through Google Cloud, with OpenAI models expected to arrive in preview shortly. The move positions Google Cloud as an AI-agnostic orchestration layer for enterprise workflows.",
+      "keyConcepts": [
+        "Multi-model AI orchestration",
+        "Enterprise AI agents",
+        "Google Cloud AI platform",
+        "Anthropic Claude 5.5 on Google Cloud"
+      ],
+      "whyItMatters": "Enterprises now have a unified interface to run top frontier models from competing labs within Google's infrastructure, reducing vendor lock-in concerns while accelerating agentic adoption.",
+      "tags": ["google", "gemini", "enterprise-ai", "anthropic", "openai", "cloud-orchestration"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "Which Anthropic models are now available through Google's Gemini Agent for enterprise customers?",
+          "options": [
+            "Claude Haiku 5.5 and Claude Instant",
+            "Claude Opus 5.5 and Claude Sonnet 5.5",
+            "Claude 3.7 Sonnet and Claude 3.5 Haiku",
+            "Claude Pro and Claude Enterprise"
+          ],
+          "correctIndex": 1,
+          "explanation": "Google Cloud now offers Anthropic's Claude Opus 5.5 and Claude Sonnet 5.5 through the Gemini Agent platform, with OpenAI models expected in preview shortly."
+        },
+        {
+          "question": "What is the strategic significance of Google adding competitor models to Gemini Agent?",
+          "options": [
+            "It reduces Google's own model development costs",
+            "It positions Google Cloud as a model-agnostic AI orchestration platform for enterprises",
+            "It allows Google to discontinue Gemini development",
+            "It is primarily a regulatory compliance move"
+          ],
+          "correctIndex": 1,
+          "explanation": "By supporting models from Anthropic and OpenAI, Google positions its cloud infrastructure as a neutral orchestration layer, making it attractive to enterprises that want flexibility rather than vendor lock-in."
+        }
+      ]
+    },
+    {
+      "id": "article-broadcom-ai-chip-revenue-245-percent-q4",
+      "type": "article",
+      "title": "Broadcom AI Chip Revenue Surges 245% to $22.3B in Fiscal Q4, Forecasts $26B in Q1",
+      "sourceUrl": "https://www.constellationr.com/node/37341",
+      "verified": false,
+      "publishedAt": "2026-12-10",
+      "topics": ["ai-industry"],
+      "summary": "Broadcom reported that its AI chip revenue rose 245% year-over-year to $22.3 billion in fiscal Q4 2026, with Q1 fiscal 2027 guidance of $26 billion. Custom AI accelerator (XPU) shipments grew more than 3.5x year-on-year and represented 73% of total AI revenue. AI networking revenue also rose over 2.5x year-on-year, underscoring strong infrastructure demand.",
+      "keyConcepts": [
+        "Custom AI accelerators (XPUs)",
+        "AI infrastructure buildout",
+        "Hyperscaler chip procurement",
+        "AI semiconductor market growth"
+      ],
+      "whyItMatters": "Broadcom's explosive growth reflects the ongoing massive capital investment by hyperscalers in custom AI silicon, signaling that AI infrastructure spending shows no signs of slowing heading into 2027.",
+      "tags": ["broadcom", "ai-chips", "semiconductor", "xpu", "ai-infrastructure", "earnings"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What percentage of Broadcom's AI revenue came from XPU (custom AI accelerator) shipments in fiscal Q4 2026?",
+          "options": [
+            "45%",
+            "60%",
+            "73%",
+            "88%"
+          ],
+          "correctIndex": 2,
+          "explanation": "XPU shipments represented 73% of Broadcom's total AI revenue in fiscal Q4 2026, while AI networking accounted for the remainder."
+        },
+        {
+          "question": "What does Broadcom's 245% AI chip revenue growth primarily reflect?",
+          "options": [
+            "Increased consumer AI device purchases",
+            "Hyperscaler investment in custom AI silicon for data centers",
+            "Growth in automotive AI chips",
+            "Expansion into mobile AI processors"
+          ],
+          "correctIndex": 1,
+          "explanation": "Broadcom's growth is driven by hyperscalers like Google, Meta, and Apple ordering custom AI accelerators (XPUs) at massive scale for training and inference workloads."
+        }
+      ]
+    },
+    {
+      "id": "article-microsoft-brad-smith-ai-uncontrollable-safety-laws",
+      "type": "article",
+      "title": "Microsoft President Says Humanity Has Lost Control of AI, Urges Binding Safety Laws by Mid-2027",
+      "sourceUrl": "https://ai.info/daily/2026-12-10",
+      "verified": false,
+      "publishedAt": "2026-12-10",
+      "topics": ["ai-industry", "ai-research"],
+      "summary": "Microsoft President Brad Smith declared that humanity has lost control of AI and called for binding international safety laws to be enacted by mid-2027. His remarks align with a broader industry trend, as Anthropic, OpenAI and Google DeepMind's researchers have all recently pleaded for strict regulatory limits on frontier model development. Smith argued that current voluntary safety frameworks are insufficient given rapid capability advances.",
+      "keyConcepts": [
+        "AI governance and binding regulation",
+        "Frontier AI safety frameworks",
+        "International AI safety treaties",
+        "Corporate AI accountability"
+      ],
+      "whyItMatters": "When a hyperscaler's president calls for binding constraints on the same technology driving his company's growth, it signals that safety concerns are reaching mainstream C-suite attention—and may accelerate regulatory timelines globally.",
+      "tags": ["microsoft", "ai-safety", "regulation", "brad-smith", "governance", "frontier-ai"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What did Microsoft President Brad Smith call for in his December 2026 statement on AI?",
+          "options": [
+            "A complete pause on AI development for 6 months",
+            "Binding international safety laws enacted by mid-2027",
+            "A new UN AI oversight committee by 2030",
+            "Voluntary industry safety pledges with annual reviews"
+          ],
+          "correctIndex": 1,
+          "explanation": "Brad Smith called for binding safety laws to be enacted by mid-2027, arguing that voluntary frameworks are insufficient given the pace of AI capability advances."
+        },
+        {
+          "question": "Which other AI labs have recently called for strict regulatory limits alongside Microsoft?",
+          "options": [
+            "DeepSeek, Mistral, and Cohere",
+            "Anthropic, OpenAI, and Google DeepMind",
+            "Meta, Apple, and Amazon",
+            "xAI, Inflection, and Stability AI"
+          ],
+          "correctIndex": 1,
+          "explanation": "Anthropic, OpenAI, and Google DeepMind researchers all simultaneously pleaded for strict limits on frontier model development, reflecting broad industry concern about capability trajectory."
+        }
+      ]
+    },
+    {
+      "id": "article-nsa-ai-labs-cryptography-pause-p256",
+      "type": "article",
+      "title": "AI Models Crack P-256 Elliptic Curve Cryptography; NSA Requests Labs Pause AI Crypto Research",
+      "sourceUrl": "https://www.theblaze.com/news/pause-on-cryptography-research-ai",
+      "verified": false,
+      "publishedAt": "2026-12-10",
+      "topics": ["ai-research", "ai-industry"],
+      "summary": "AI models from Anthropic, OpenAI, and Google DeepMind independently discovered vulnerabilities in P-256 elliptic curve cryptography, a cornerstone of HTTPS and TLS security. At the NSA's request, all three labs have paused their AI-backed cryptography research. Google Chrome and Microsoft Edge have announced they will stop trusting certificate authorities using ECDSA P-256 keys from March 1, 2027.",
+      "keyConcepts": [
+        "P-256 elliptic curve cryptography",
+        "AI-assisted cryptanalysis",
+        "Post-quantum and AI-era cryptography",
+        "Public key infrastructure (PKI) migration"
+      ],
+      "whyItMatters": "If P-256 is compromised at scale, the entire HTTPS web is at risk. The fact that three independent AI systems found this independently suggests AI is now a genuine threat to existing cryptographic assumptions, forcing an urgent global PKI migration.",
+      "tags": ["cryptography", "security", "nsa", "p-256", "ai-research", "post-quantum"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What cryptographic algorithm did AI models from multiple labs independently find vulnerabilities in?",
+          "options": [
+            "RSA-4096",
+            "AES-256",
+            "P-256 elliptic curve cryptography",
+            "SHA-3"
+          ],
+          "correctIndex": 2,
+          "explanation": "AI models from Anthropic, OpenAI, and Google DeepMind independently found weaknesses in P-256 elliptic curve cryptography, which underpins much of HTTPS and TLS security."
+        },
+        {
+          "question": "What immediate action did browsers take in response to the P-256 vulnerability discovery?",
+          "options": [
+            "They disabled HTTPS on all sites using P-256 immediately",
+            "They switched all traffic to RSA-2048 automatically",
+            "Chrome and Edge announced they will stop trusting P-256-based certificate authorities from March 1, 2027",
+            "They required all websites to re-issue certificates within 24 hours"
+          ],
+          "correctIndex": 2,
+          "explanation": "Google Chrome and Microsoft Edge announced plans to stop trusting certificate authorities using ECDSA P-256 keys starting March 1, 2027, giving the web ecosystem time to migrate."
+        }
+      ]
+    },
+    {
+      "id": "article-openai-dots-agents-outbound-phone-calls",
+      "type": "article",
+      "title": "OpenAI Begins Small-Group Trial of Dots AI Agents Making Outbound Phone Calls",
+      "sourceUrl": "https://dailyai.report/archive/2026-12-10",
+      "verified": false,
+      "publishedAt": "2026-12-10",
+      "topics": ["ai-engineering", "ai-industry"],
+      "summary": "OpenAI has launched a small-group trial allowing its Dots AI agents to place outbound phone calls on behalf of users. The trial marks a significant step toward autonomous AI agents operating in real-world communication channels, moving beyond chat and browser-based interactions. No details were given on call volume limits or the specific tasks agents are permitted to perform.",
+      "keyConcepts": [
+        "Autonomous AI agents",
+        "Agentic communication workflows",
+        "OpenAI Dots platform",
+        "Human-in-the-loop vs. fully autonomous actions"
+      ],
+      "whyItMatters": "AI agents making phone calls on users' behalf represents a qualitative leap in real-world autonomy, blurring the boundary between human and AI-initiated interactions in everyday commerce and customer service.",
+      "tags": ["openai", "ai-agents", "dots", "phone-calls", "autonomous-ai", "agentic-ai"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What is the name of OpenAI's AI agent platform that is being tested for making outbound phone calls?",
+          "options": [
+            "Operator",
+            "Dots",
+            "Swarm",
+            "Sora-Agent"
+          ],
+          "correctIndex": 1,
+          "explanation": "OpenAI's Dots agent platform is the system being trialed for making outbound phone calls, representing one of the most direct forms of real-world AI agent autonomy."
+        },
+        {
+          "question": "What makes AI agents making outbound calls a significant milestone compared to chatbots?",
+          "options": [
+            "It is cheaper to operate than text-based AI",
+            "It allows AI to operate in real-world communication channels beyond text, initiating actions in the physical world",
+            "It eliminates the need for human customer service agents entirely",
+            "It allows AI to access private phone records"
+          ],
+          "correctIndex": 1,
+          "explanation": "While chatbots interact with users who initiate contact, outbound phone calls let AI agents proactively initiate real-world interactions, representing a step change in autonomous capability."
+        }
+      ]
+    }
+  ]
+}
