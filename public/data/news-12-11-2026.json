@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-11T06:00:00.000Z",
+  "generatedAt": "2026-12-11T14:00:00.000Z",
   "weekOf": "2026-12-07",
   "coverageStart": "2026-12-10",
-  "coverageEnd": "2026-12-10",
+  "coverageEnd": "2026-12-11",
   "items": [
     {
       "id": "article-google-gemini-agent-openai-anthropic-models",
@@ -216,6 +216,135 @@
           ],
           "correctIndex": 1,
           "explanation": "While chatbots interact with users who initiate contact, outbound phone calls let AI agents proactively initiate real-world interactions, representing a step change in autonomous capability."
+        }
+      ]
+    },
+    {
+      "id": "article-uk-us-china-ai-safety-accord-nuclear-inspection",
+      "type": "article",
+      "title": "UK Seeks to Broker US-China AI Safety Accord With Nuclear-Style Inspection Access",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-11/britain-seeks-to-broker-new-year-ai-accord-between-us-and-china",
+      "verified": false,
+      "publishedAt": "2026-12-11",
+      "topics": ["ai-industry", "ai-research"],
+      "summary": "Britain's AI minister Kanishka Narayan is engaging US and Chinese officials to broker an AI safety agreement early in the new year, modeled on nuclear weapons inspection regimes. The proposed accord would grant outside parties deep, continuous access to companies at frontier AI labs in both countries. The UK's AI Security Institute has published supporting voluntary standards for auditors to engage labs continuously, drawing on frameworks from nuclear oversight and banking supervision.",
+      "keyConcepts": [
+        "International AI safety governance",
+        "Nuclear-style AI inspection regime",
+        "US-China AI diplomacy",
+        "Continuous frontier AI auditing"
+      ],
+      "whyItMatters": "A binding US-China AI safety accord with real inspection access would be the most significant multilateral AI governance achievement since the Bletchley Declaration—and would set a precedent for how great powers manage AI risk together.",
+      "tags": ["ai-safety", "uk", "us-china", "governance", "nuclear-style", "frontier-ai"],
+      "relatedIds": ["article-microsoft-brad-smith-ai-uncontrollable-safety-laws"],
+      "knowledgeChecks": [
+        {
+          "question": "What model is the UK proposing for international AI oversight?",
+          "options": [
+            "A self-regulatory industry body with annual voluntary reports",
+            "Deep, continuous access to AI labs by independent auditors, modeled on nuclear inspections",
+            "A new UN General Assembly resolution with nonbinding guidelines",
+            "Export controls on AI chips managed by the WTO"
+          ],
+          "correctIndex": 1,
+          "explanation": "The UK is proposing inspection-style access similar to nuclear oversight, where independent auditors would have continuous engagement with frontier AI labs—far stronger than voluntary safety pledges."
+        },
+        {
+          "question": "What previous multilateral AI safety framework does the UK's latest effort build upon?",
+          "options": [
+            "The Paris AI Accords of 2024",
+            "The EU AI Act of 2025",
+            "The Bletchley Declaration, signed roughly 37 months earlier",
+            "The OECD AI Principles of 2019"
+          ],
+          "correctIndex": 2,
+          "explanation": "The UK's new push comes roughly 37 months after the Bletchley Declaration, the first major multilateral AI safety summit outcome, and aims to move from voluntary pledges to binding inspection-style access."
+        }
+      ]
+    },
+    {
+      "id": "article-ai-selloff-global-markets-december-11",
+      "type": "article",
+      "title": "Global AI Stock Selloff Extends Into Friday as Nasdaq Futures Fall, European Markets Hit Three-Week Low",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-11/us-stock-index-futures-drop-as-ai-selloff-extends-into-friday",
+      "verified": false,
+      "publishedAt": "2026-12-11",
+      "topics": ["ai-industry"],
+      "summary": "A broad selloff in AI-linked stocks extended into Friday, December 11, with Nasdaq 100 futures falling 1.2% in pre-market trading after the tech benchmark dropped 3% the day before. European markets followed suit, with the Stoxx Europe 600 falling 1.6%—its worst day in three weeks—as investors weighed doubts about AI ROI timelines and resumed Fed rate-hike concerns. Industry leaders' calls to slow frontier AI development have amplified market uncertainty about whether infrastructure investment will generate adequate returns.",
+      "keyConcepts": [
+        "AI investment valuation concerns",
+        "Nasdaq 100 and AI-linked stocks",
+        "AI ROI and monetization timelines",
+        "Market reaction to AI safety discourse"
+      ],
+      "whyItMatters": "The sustained two-day selloff signals that investors are repricing AI expectations as capability advances outpace clear monetization pathways, and that frontier safety debates now move markets as much as product launches do.",
+      "tags": ["ai-stocks", "nasdaq", "market-selloff", "ai-valuation", "investment", "ai-fears"],
+      "relatedIds": ["article-microsoft-brad-smith-ai-uncontrollable-safety-laws"],
+      "knowledgeChecks": [
+        {
+          "question": "What was the approximate decline in Nasdaq 100 futures on the morning of December 11, 2026?",
+          "options": [
+            "0.3%",
+            "1.2%",
+            "3.5%",
+            "5.0%"
+          ],
+          "correctIndex": 1,
+          "explanation": "Nasdaq 100 futures fell about 1.2% in pre-market trading on December 11, extending the prior day's 3% drop and reflecting ongoing investor uncertainty about AI returns."
+        },
+        {
+          "question": "What is the core investor concern driving the December 2026 AI stock selloff?",
+          "options": [
+            "Regulatory bans on AI products in the EU",
+            "AI capability advances outpacing monetization timelines and ROI concerns",
+            "Competition from Chinese open-source models eroding US lab revenue",
+            "A decline in cloud computing demand"
+          ],
+          "correctIndex": 1,
+          "explanation": "The selloff reflects growing skepticism that enormous AI infrastructure investments will generate adequate returns in the near term, compounded by safety discourse making investors uncertain about frontier AI's commercial trajectory."
+        }
+      ]
+    },
+    {
+      "id": "article-ai-superintelligence-capabilities-revenue-gap",
+      "type": "article",
+      "title": "Opinion: AI Superintelligence Is Beating Humans at Almost Everything—Except Making Money",
+      "sourceUrl": "https://www.bloomberg.com/opinion/articles/2026-12-11/ai-superintelligence-is-way-ahead-of-humans-but-not-on-making-money",
+      "verified": false,
+      "publishedAt": "2026-12-11",
+      "topics": ["ai-research", "ai-industry"],
+      "summary": "A Bloomberg opinion piece by Parmy Olson argues that while frontier AI systems have demonstrably surpassed human performance on a wide range of cognitive benchmarks, revenue growth at leading AI companies is flattening relative to costs. The piece notes that AI executives are themselves now discussing thresholds at which new model development should be paused—a signal that even insiders believe the capability-to-revenue gap is real. It questions whether the current phase of AI development resembles a classic technology S-curve plateau.",
+      "keyConcepts": [
+        "AI capability vs. commercial monetization",
+        "Frontier AI S-curve plateau hypothesis",
+        "AI lab revenue growth vs. compute costs",
+        "Development pause thresholds"
+      ],
+      "whyItMatters": "If AI capabilities are advancing faster than monetization, it reshapes the investment thesis for the entire sector—and suggests that the next major industry shift may be in distribution and application rather than raw model capability.",
+      "tags": ["ai-economics", "monetization", "superintelligence", "ai-industry", "investment-thesis", "s-curve"],
+      "relatedIds": ["article-ai-selloff-global-markets-december-11"],
+      "knowledgeChecks": [
+        {
+          "question": "According to the Bloomberg opinion, what paradox is emerging in frontier AI development?",
+          "options": [
+            "AI is becoming too cheap, hurting lab revenues",
+            "AI capabilities are advancing well ahead of humans, but revenue growth is not keeping pace with costs",
+            "AI labs are profitable but losing technical talent to open-source projects",
+            "AI is generating revenue but failing safety benchmarks"
+          ],
+          "correctIndex": 1,
+          "explanation": "The piece argues that frontier AI has surpassed human performance across many benchmarks, yet the revenue growth needed to justify the enormous compute investments is lagging—a paradox that is shaking investor confidence."
+        },
+        {
+          "question": "What do AI executives discussing 'development pause thresholds' signal to investors?",
+          "options": [
+            "That labs are running out of training data",
+            "That regulatory pressure is forcing labs to slow down",
+            "That even insiders believe unchecked capability scaling may not be commercially or safely sustainable",
+            "That compute costs are declining and less investment is needed"
+          ],
+          "correctIndex": 2,
+          "explanation": "When AI lab executives voluntarily discuss conditions under which they would pause development, it signals internal recognition that the current scaling trajectory has limits—both commercial and safety-related—which is a material signal for investors."
         }
       ]
     }
