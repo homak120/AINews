@@ -1,0 +1,180 @@
+{
+  "generatedAt": "2026-12-12T03:05:00.000Z",
+  "weekOf": "2026-12-07",
+  "coverageStart": "2026-12-11",
+  "coverageEnd": "2026-12-11",
+  "items": [
+    {
+      "id": "article-anthropic-music-publishers-third-amended-complaint",
+      "type": "article",
+      "title": "Music Publishers File Third Amended $3B Complaint Against Anthropic, Allege CEO Approved LibGen Torrenting",
+      "sourceUrl": "https://musicbusinessworldwide.com/umpg-concord-and-abkco-file-third-amended-complaint-in-3b-lawsuit-against-anthropic-and-its-ceo",
+      "verified": false,
+      "publishedAt": "2026-12-11",
+      "topics": ["ai-industry"],
+      "summary": "UMPG, Concord, and ABKCO filed a third amended complaint in their $3 billion copyright lawsuit against Anthropic, now explicitly naming CEO Dario Amodei as a defendant who personally participated in obtaining pirated training data. The updated complaint alleges Amodei approved and participated in the torrenting of approximately five million pirated books from LibGen in 2021 alongside co-founder Benjamin Mann. This follows an earlier court ruling that dismissed the original direct infringement claim against Amodei while allowing publishers to refile with stronger evidence.",
+      "keyConcepts": [
+        "Copyright infringement in AI training data",
+        "CEO personal liability in AI lawsuits",
+        "LibGen and torrenting of training corpora",
+        "DMCA compliance for large language model development"
+      ],
+      "whyItMatters": "Personal CEO liability in a copyright case of this scale is unprecedented and could force AI labs to prove the legitimacy of their training data sources, fundamentally reshaping how frontier models are built and what data they can legally use.",
+      "tags": ["copyright", "anthropic", "dario-amodei", "music-publishers", "libgen", "ai-training-data"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What is the core legal claim in the music publishers' lawsuit against Anthropic?",
+          "options": [
+            "Patent infringement for model architecture design",
+            "Copyright infringement via unlicensed use of lyrics in AI training data",
+            "Trade secret theft of unreleased song recordings",
+            "GDPR violations for processing EU user data"
+          ],
+          "correctIndex": 1,
+          "explanation": "The music publishers allege that Anthropic used torrented copies of their copyrighted song lyrics to train Claude without obtaining licenses, constituting copyright infringement under U.S. law."
+        },
+        {
+          "question": "Approximately how many books were allegedly torrented from LibGen according to the third amended complaint?",
+          "options": [
+            "500,000 books",
+            "1 million books",
+            "5 million books",
+            "20 million books"
+          ],
+          "correctIndex": 2,
+          "explanation": "The complaint alleges that Benjamin Mann personally torrented approximately five million pirated books from LibGen for Anthropic's training data use in 2021, with CEO Dario Amodei's alleged approval and direct participation."
+        }
+      ]
+    },
+    {
+      "id": "article-microsoft-mai-code-21-arena-leaderboard",
+      "type": "article",
+      "title": "Microsoft MAI Code 2.1 Debuts at Arena Coding Leaderboard #13, Matches GPT-6.2 Astra at $0.52 Per Task",
+      "sourceUrl": "https://alphasignal.ai/news/microsoft-s-mai-code-2-1-hits-arena-s-top-13-at-5-of-claude-s-price",
+      "verified": false,
+      "publishedAt": "2026-12-11",
+      "topics": ["ai-engineering", "ai-industry"],
+      "summary": "Microsoft's MAI Code 2.1, a Mixture-of-Experts model activating 77 billion of its 2.8 trillion total parameters, debuted on the Artificial Analysis Coding Agent Index at rank #13 with 1,717 points, matching GPT-6.2 Astra's performance at a significantly lower price point. The model features a 1.05 million token context window and is priced at $0.50 per million input tokens and $2.50 per million output tokens — reportedly around 5% of comparable competitor costs. Critics note the benchmark score was achieved via Arena's automated evaluation rather than human head-to-head votes, so the ranking may shift as more human evaluations are incorporated.",
+      "keyConcepts": [
+        "Mixture-of-Experts (MoE) model architecture",
+        "AI coding benchmark leaderboards",
+        "Cost efficiency in large model deployment",
+        "Microsoft's in-house MAI model family"
+      ],
+      "whyItMatters": "Microsoft building competitive in-house coding models challenges Anthropic and OpenAI in the enterprise coding market, and MAI Code 2.1's pricing at roughly 5% of comparable competitor costs could pressure the entire industry to lower AI coding service prices.",
+      "tags": ["microsoft", "mai-code", "moe-architecture", "coding-models", "ai-benchmarks", "enterprise-ai"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What architecture does Microsoft's MAI Code 2.1 use to achieve high performance at lower compute cost?",
+          "options": [
+            "Dense transformer with all 2.8T parameters active simultaneously",
+            "Mixture-of-Experts (MoE) activating only 77B of 2.8T total parameters per token",
+            "Sparse recurrent network with 50B active parameters",
+            "Retrieval-augmented generation built on a 7B base model"
+          ],
+          "correctIndex": 1,
+          "explanation": "MAI Code 2.1 uses Mixture-of-Experts (MoE) architecture, activating only 77B of its 2.8T total parameters during inference. This allows high capability while keeping compute and inference costs low compared to dense models of similar total size."
+        },
+        {
+          "question": "What is MAI Code 2.1's rank on the Artificial Analysis Coding Agent Index leaderboard?",
+          "options": [
+            "Rank #1 overall",
+            "Rank #5 overall",
+            "Rank #13 overall",
+            "Rank #25 overall"
+          ],
+          "correctIndex": 2,
+          "explanation": "MAI Code 2.1 debuted at rank #13 on the Arena coding leaderboard with 1,717 points, matching GPT-6.2 Astra's performance while costing significantly less per task at approximately $0.52."
+        }
+      ]
+    },
+    {
+      "id": "article-oracle-broadcom-ai-selloff-tech-stocks",
+      "type": "article",
+      "title": "Oracle and Broadcom Guidance Reignites AI Bubble Fears, Nasdaq Falls Over 2% as Investors Question ROI",
+      "sourceUrl": "https://finance.yahoo.com/news/analysis-oracles-stumble-hits-ai-111303165.html",
+      "verified": false,
+      "publishedAt": "2026-12-11",
+      "topics": ["ai-industry", "ai-career"],
+      "summary": "Back-to-back disappointing updates from Oracle and Broadcom reignited AI bubble concerns, triggering a broad tech sell-off that pushed the Nasdaq down over 2% and erased billions in market capitalization. Both companies' forward guidance fell short of expectations tied to AI data center buildout revenue, raising questions about whether heavy capital outlays on AI infrastructure will generate near-term returns. While many analysts maintain long-term optimism about the AI investment thesis, the market volatility reflects growing frustration with the gap between AI spending and monetization timelines.",
+      "keyConcepts": [
+        "AI infrastructure investment vs. revenue timelines",
+        "AI market valuation and bubble risk",
+        "Oracle and Broadcom earnings disappointments",
+        "Nasdaq tech sector volatility"
+      ],
+      "whyItMatters": "Sustained investor skepticism about AI returns could constrain the capital available for AI research and compute buildouts, potentially slowing the pace at which labs can scale next-generation models and products.",
+      "tags": ["ai-stocks", "oracle", "broadcom", "nasdaq", "ai-bubble", "tech-investing"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What primarily drove the December 2026 AI tech stock sell-off according to analysts?",
+          "options": [
+            "New EU AI regulations imposing heavy fines on AI companies",
+            "Disappointing Oracle and Broadcom guidance questioning AI infrastructure spending returns",
+            "An OpenAI security breach compromising millions of user accounts",
+            "China releasing a superior open-source model undercutting US AI companies"
+          ],
+          "correctIndex": 1,
+          "explanation": "Disappointing forward guidance from both Oracle and Broadcom raised investor concerns about whether heavy AI infrastructure spending would generate the expected near-term returns, triggering a broad Nasdaq sell-off on December 11, 2026."
+        },
+        {
+          "question": "What does 'AI ROI' (Return on Investment) measure in the context of corporate AI spending?",
+          "options": [
+            "How quickly an AI model learns new tasks through fine-tuning",
+            "The financial return generated by AI investments relative to their total costs",
+            "The number of AI models a company successfully deploys in production",
+            "An AI system's compliance score under safety regulations"
+          ],
+          "correctIndex": 1,
+          "explanation": "ROI (Return on Investment) measures how much financial return an investment generates relative to its cost. Investors are questioning whether the billions spent on AI infrastructure will generate proportional revenue, given recent disappointments from major AI infrastructure suppliers."
+        }
+      ]
+    },
+    {
+      "id": "article-cisa-f5-bigip-aiguardrails-cve-dec12-deadline",
+      "type": "article",
+      "title": "CISA Sets December 12 Patch Deadline for F5 BIG-IP and AI Guardrails Vulnerabilities Under Active Exploitation",
+      "sourceUrl": "https://pasqualepillitteri.it/en/news/41222/f5-big-ip-apm-cve-2026-145717-exploited",
+      "verified": false,
+      "publishedAt": "2026-12-11",
+      "topics": ["ai-engineering"],
+      "summary": "CISA added two critical vulnerabilities to its Known Exploited Vulnerabilities catalog with a December 12 federal agency patch deadline: CVE-2026-145717 in F5 BIG-IP Access Policy Manager (enabling unauthenticated remote code execution when VDI profiles are configured) and CVE-2026-144435 in F5's AI Guardrails product (a server-side request forgery flaw exploitable via a non-default setting). Both vulnerabilities are confirmed to be under active exploitation in the wild. The AI Guardrails vulnerability is particularly significant as it targets a product designed to monitor and constrain AI model behavior in enterprise environments.",
+      "keyConcepts": [
+        "CISA Known Exploited Vulnerabilities (KEV) catalog",
+        "Server-side request forgery (SSRF) attacks",
+        "AI Guardrails product security",
+        "Zero-day exploitation in enterprise AI infrastructure"
+      ],
+      "whyItMatters": "An actively exploited vulnerability in AI Guardrails software demonstrates that security tooling protecting AI deployments is itself a high-value attack surface, challenging the assumption that AI safety guardrails are inherently trustworthy and secure.",
+      "tags": ["cisa", "f5-big-ip", "ai-guardrails", "ssrf", "enterprise-security", "vulnerability-management"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What type of vulnerability is CVE-2026-144435 affecting F5's AI Guardrails product?",
+          "options": [
+            "SQL injection allowing attacker-controlled database queries",
+            "Buffer overflow enabling arbitrary code execution via memory corruption",
+            "Server-side request forgery (SSRF) exploitable via a non-default configuration",
+            "Cross-site scripting (XSS) targeting the admin dashboard"
+          ],
+          "correctIndex": 2,
+          "explanation": "CVE-2026-144435 is a server-side request forgery (SSRF) vulnerability in F5's AI Guardrails product, exploitable when a non-default setting is enabled. CISA confirmed it is under active exploitation in the wild."
+        },
+        {
+          "question": "What is the primary purpose of CISA's Known Exploited Vulnerabilities (KEV) catalog?",
+          "options": [
+            "To list theoretical AI security risks identified through academic research",
+            "To track vulnerabilities confirmed under active real-world exploitation, requiring federal agencies to patch by CISA's deadline",
+            "To certify AI products as meeting U.S. government security standards",
+            "To maintain a historical archive of all patched software vulnerabilities"
+          ],
+          "correctIndex": 1,
+          "explanation": "CISA's KEV catalog lists vulnerabilities confirmed to be actively exploited in real-world attacks. U.S. federal agencies are required to remediate KEV vulnerabilities by specified deadlines, and the catalog serves as a critical priority guide for all organizations managing enterprise security."
+        }
+      ]
+    }
+  ]
+}
