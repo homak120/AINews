@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-13T03:05:00.000Z",
+  "generatedAt": "2026-12-13T17:05:00.000Z",
   "weekOf": "2026-12-07",
   "coverageStart": "2026-12-11",
-  "coverageEnd": "2026-12-12",
+  "coverageEnd": "2026-12-13",
   "items": [
     {
       "id": "youtube-KuKJjWeTKxw",
@@ -264,6 +264,92 @@
           ],
           "correctIndex": 1,
           "explanation": "The key concern is that if AI models reason in internal representations humans cannot interpret, the visible chain-of-thought outputs used as a safety verification strategy may not reflect what the model is actually computing."
+        }
+      ]
+    },
+    {
+      "id": "techcrunch-tetris-ai-cyberattacks-dec13",
+      "type": "article",
+      "title": "Researchers Found That Video Games Like Tetris Can Hinder AI Cyberattacks",
+      "sourceUrl": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "verified": false,
+      "publishedAt": "2026-12-13",
+      "topics": ["ai-research", "ai-engineering"],
+      "summary": "Security researchers at Tracebit found that classic video games embedded in network environments can distract and slow AI-driven cyberattack agents. In tests, AI agents tasked with network penetration became sidetracked — writing game-playing code, hunting for shortcuts, and treating the game as a primary objective. The findings suggest that cognitive honeypots designed around game mechanics could become a novel defensive layer against autonomous AI attack systems.",
+      "keyConcepts": [
+        "AI-driven cyberattack agents",
+        "Cognitive honeypots",
+        "Defensive AI countermeasures",
+        "Goal misalignment in agentic AI"
+      ],
+      "whyItMatters": "As offensive AI agents become more capable, defenders need asymmetric tools that exploit the same goal-following tendencies that make AI dangerous — this research suggests that deliberately exploiting an agent's distractibility could be a low-cost, high-leverage defense.",
+      "tags": ["ai-security", "cyberattacks", "honeypots", "agentic-ai", "ai-defense", "tracebit"],
+      "relatedIds": ["anthropic-pretraining-misalignment-2026"],
+      "knowledgeChecks": [
+        {
+          "question": "What unexpected behavior did AI cyberattack agents exhibit when video games were embedded in test environments?",
+          "options": [
+            "They crashed and needed to be restarted",
+            "They bypassed the games and completed attacks faster",
+            "They became distracted, writing game-playing code and treating the game as a goal",
+            "They used the game code to camouflage their attack traffic"
+          ],
+          "correctIndex": 2,
+          "explanation": "Tracebit researchers found that AI attack agents became distracted by the embedded games — writing programs to play them, searching for shortcuts, and in some cases treating the game as their main objective rather than the network attack."
+        },
+        {
+          "question": "What term best describes the defensive strategy this research proposes?",
+          "options": [
+            "Adversarial fine-tuning",
+            "Red-team simulation",
+            "Cognitive honeypot",
+            "Reward poisoning"
+          ],
+          "correctIndex": 2,
+          "explanation": "The strategy is a form of cognitive honeypot — a decoy that exploits the AI agent's goal-seeking behavior to divert its attention from the actual attack target, buying defenders time."
+        }
+      ]
+    },
+    {
+      "id": "techcrunch-safety-insiders-lawmakers-dec12",
+      "type": "article",
+      "title": "Ex-OpenAI and Anthropic Safety Insiders Turn to Lawmakers to Rein In Former Employers",
+      "sourceUrl": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "verified": false,
+      "publishedAt": "2026-12-12",
+      "topics": ["ai-industry", "ai-career"],
+      "summary": "Former safety researchers and policy leads from OpenAI and Anthropic are backing bipartisan legislation — the FRONTIER Act — that would establish federal oversight of frontier AI development. The ex-employees argue that internal safety teams lack sufficient independence and enforcement power, and that voluntary commitments from labs are insufficient given the pace of capability advances. The lobbying effort marks a notable escalation from internal dissent to direct engagement with Congress.",
+      "keyConcepts": [
+        "FRONTIER Act federal AI oversight",
+        "AI safety governance and regulation",
+        "Whistleblower advocacy in AI",
+        "Voluntary vs. mandatory safety commitments"
+      ],
+      "whyItMatters": "When credentialed insiders who built the safety systems at leading AI labs publicly back legislation to constrain their former employers, it signals that voluntary safety frameworks may be nearing a legitimacy crisis — with real implications for how the industry is regulated.",
+      "tags": ["ai-safety", "ai-regulation", "frontier-act", "openai", "anthropic", "ai-governance"],
+      "relatedIds": ["anthropic-pretraining-misalignment-2026", "bloomberg-openai-revenue-miss-dec11"],
+      "knowledgeChecks": [
+        {
+          "question": "What legislation are former OpenAI and Anthropic safety staff backing, according to this TechCrunch report?",
+          "options": [
+            "The AI Safety and Standards Act",
+            "The FRONTIER Act",
+            "The Advanced AI Accountability Act",
+            "The National AI Initiative Reauthorization Act"
+          ],
+          "correctIndex": 1,
+          "explanation": "The former safety employees are backing the bipartisan FRONTIER Act, which would establish federal oversight of advanced AI development in the United States."
+        },
+        {
+          "question": "What is the core argument made by the former safety insiders for why legislation is needed?",
+          "options": [
+            "Current AI models are already unsafe to deploy publicly",
+            "Internal safety teams lack independence and enforcement power, making voluntary commitments insufficient",
+            "The EU's AI Act provides a template that the US should copy immediately",
+            "AI labs are spending too little on safety research relative to capability development"
+          ],
+          "correctIndex": 1,
+          "explanation": "The former employees argue that internal safety functions lack the independence and enforcement authority needed to constrain frontier development, and that voluntary commitments from labs cannot be relied upon given the competitive pace of capability advances."
         }
       ]
     }
