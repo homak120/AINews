@@ -1,0 +1,180 @@
+{
+  "generatedAt": "2026-12-16T03:08:00.000Z",
+  "weekOf": "2026-12-14",
+  "coverageStart": "2026-12-14",
+  "coverageEnd": "2026-12-15",
+  "items": [
+    {
+      "id": "article-openai-skydive-dec14",
+      "type": "article",
+      "title": "OpenAI Launches Skydive: Real-Time Voice-Controlled Computer Use for ChatGPT",
+      "sourceUrl": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "verified": false,
+      "publishedAt": "2026-12-14",
+      "topics": ["ai-engineering", "ai-industry"],
+      "summary": "OpenAI launched Skydive on December 14, a new feature in the ChatGPT desktop app for macOS that lets users control their computer through voice or text commands in real time. The system can see the screen, click, type, and navigate across desktop applications—running more than 10 times faster than OpenAI's previous computer-use capability. Rolling out to ChatGPT Pro and Business Premium subscribers outside the EU, UK, and Switzerland, Skydive also includes privacy protections: OpenAI says no screenshots, video, or microphone audio are stored.",
+      "keyConcepts": [
+        "Computer-use agents",
+        "Voice-controlled AI automation",
+        "ChatGPT desktop features",
+        "Agentic AI on consumer devices"
+      ],
+      "whyItMatters": "Skydive moves AI from chat assistant to real-time agentic controller of the entire desktop, at a speed that makes everyday task automation practical—not just a demo. This is a direct challenge to OS-level assistants like Siri and Copilot.",
+      "tags": ["openai", "computer-use", "chatgpt", "voice-control", "desktop-automation", "ai-agents"],
+      "relatedIds": ["article-anthropic-singularity-dec15"],
+      "knowledgeChecks": [
+        {
+          "question": "What is the primary capability introduced by OpenAI's Skydive feature?",
+          "options": [
+            "A new ChatGPT mobile app for voice-only text generation",
+            "A feature that lets ChatGPT control your computer screen via voice or text commands in real time",
+            "An AI model for analyzing screenshots and generating image captions",
+            "A voice assistant that only reads web pages aloud"
+          ],
+          "correctIndex": 1,
+          "explanation": "Skydive enables ChatGPT to see your screen, click, type, and navigate desktop applications through voice or text commands—turning it into an active computer-use agent rather than a passive chat assistant."
+        },
+        {
+          "question": "According to TechCrunch's December 14 coverage, how much faster is Skydive compared to OpenAI's previous computer-use system?",
+          "options": [
+            "About the same speed, but with higher accuracy",
+            "3 times faster",
+            "More than 10 times faster",
+            "100 times faster"
+          ],
+          "correctIndex": 2,
+          "explanation": "OpenAI claimed Skydive is more than 10 times faster than its prior computer-use system, making it practical for real-time interactions rather than slow, stepwise automation."
+        }
+      ]
+    },
+    {
+      "id": "article-openai-math-breakthrough-dec15",
+      "type": "article",
+      "title": "OpenAI AI Model Claims Proof of Major Unsolved Topology Problem",
+      "sourceUrl": "https://techstartups.com/2026/12/15/ai-news-today-openai-claims-math-breakthrough-anthropic-says-the-singularity-has-begun-google-launches-lyria-4/",
+      "verified": false,
+      "publishedAt": "2026-12-15",
+      "topics": ["ai-research"],
+      "summary": "OpenAI announced on December 15 that one of its AI models reportedly disproved the smooth four-dimensional Poincaré conjecture, a topology problem that has been open for decades. The model produced a formal proof that mathematicians are now reviewing. This follows a pattern of AI systems making novel contributions to formal mathematics, building on earlier work from DeepMind and OpenAI's own reasoning models.",
+      "keyConcepts": [
+        "AI formal theorem proving",
+        "Poincaré conjecture",
+        "Automated mathematical reasoning",
+        "AI in scientific discovery"
+      ],
+      "whyItMatters": "AI solving long-standing mathematical problems signals a qualitative shift in AI's ability to perform rigorous formal reasoning—with downstream implications for cryptography, physics, and the theoretical foundations of computer science. Human expert verification remains the critical next step.",
+      "tags": ["openai", "theorem-proving", "formal-reasoning", "poincare-conjecture", "math-ai", "ai-research"],
+      "relatedIds": ["article-anthropic-singularity-dec15"],
+      "knowledgeChecks": [
+        {
+          "question": "What type of mathematical problem did OpenAI's AI model claim to have resolved in December 2026?",
+          "options": [
+            "A problem in graph theory about network connectivity",
+            "A topology problem called the smooth four-dimensional Poincaré conjecture",
+            "The Riemann hypothesis in number theory",
+            "A combinatorics problem about prime number distributions"
+          ],
+          "correctIndex": 1,
+          "explanation": "OpenAI claimed its AI disproved the smooth four-dimensional Poincaré conjecture, a long-open problem in topology—the branch of mathematics that studies properties of spaces preserved under continuous deformations."
+        },
+        {
+          "question": "What critical step must follow before the AI's mathematical proof is accepted by the mathematical community?",
+          "options": [
+            "OpenAI must file a patent on the discovery",
+            "The proof must be presented at an international mathematics conference first",
+            "Independent mathematicians must review and formally verify the proof",
+            "The result must be independently reproduced by a different AI model"
+          ],
+          "correctIndex": 2,
+          "explanation": "Mathematical proofs—even those produced by AI—require rigorous peer review and formal verification by independent mathematicians before the mathematical community accepts them as valid."
+        }
+      ]
+    },
+    {
+      "id": "article-anthropic-singularity-dec15",
+      "type": "article",
+      "title": "Anthropic Says 'The Singularity Has Begun' as AI Agents Vastly Outnumber Human Staff",
+      "sourceUrl": "https://techstartups.com/2026/12/15/ai-news-today-openai-claims-math-breakthrough-anthropic-says-the-singularity-has-begun-google-launches-lyria-4/",
+      "verified": false,
+      "publishedAt": "2026-12-15",
+      "topics": ["ai-research", "ai-industry"],
+      "summary": "Anthropic made a striking claim on December 15, stating 'the singularity has begun' as the company reported approximately 43,000 Claude AI agents running concurrently—compared to around 5,300 human employees. This ratio of AI agents to humans at an AI lab is a first. Additionally, an internal Claude research model reportedly produced a proof of a counterexample to the invariant subspace problem in Hilbert spaces, a long-open problem in functional analysis. Separately, Anthropic ruled out full recursive self-improvement while renaming its RSI research team.",
+      "keyConcepts": [
+        "AI singularity",
+        "AI agents outnumbering humans",
+        "Recursive self-improvement (RSI)",
+        "Invariant subspace problem"
+      ],
+      "whyItMatters": "When AI agents vastly outnumber human workers at an AI company, and the same AI is generating formally verifiable mathematical proofs, the feedback loop of AI accelerating AI's own capabilities moves from theory to measurable reality. Anthropic's simultaneous caution about full RSI shows labs are navigating this territory carefully.",
+      "tags": ["anthropic", "singularity", "claude", "ai-agents", "rsi", "math-proof", "ai-safety"],
+      "relatedIds": ["article-openai-math-breakthrough-dec15", "article-openai-skydive-dec14"],
+      "knowledgeChecks": [
+        {
+          "question": "What statistic did Anthropic cite to support its claim that 'the singularity has begun' in December 2026?",
+          "options": [
+            "Revenue growth exceeding 500% year-over-year",
+            "Claude achieving human-level scores on all standardized benchmarks",
+            "Running approximately 43,000 AI agents concurrently versus about 5,300 human employees",
+            "Having more AI-generated code in production than human-written code"
+          ],
+          "correctIndex": 2,
+          "explanation": "Anthropic reported roughly 43,000 Claude AI agents running at the same time, dwarfing its ~5,300 human employees—a ratio that the company cited as evidence that AI-driven work now vastly exceeds human-driven work at the lab."
+        },
+        {
+          "question": "What is 'recursive self-improvement' (RSI) in the context of AI safety discussions?",
+          "options": [
+            "An AI that autonomously improves its own capabilities by modifying its own weights or training process",
+            "A training technique that uses human feedback on every iteration",
+            "A method of compressing large AI models to run on smaller hardware",
+            "AI systems that learn by playing games against themselves"
+          ],
+          "correctIndex": 0,
+          "explanation": "RSI refers to the theoretical (and increasingly practical) scenario where an AI system can enhance its own intelligence, capabilities, or training process without meaningful human intervention—a key inflection point in AI safety research."
+        }
+      ]
+    },
+    {
+      "id": "article-google-lyria-4-dec15",
+      "type": "article",
+      "title": "Google Launches Lyria 4, Its Most Advanced AI Music Generation Model",
+      "sourceUrl": "https://techstartups.com/2026/12/15/ai-news-today-openai-claims-math-breakthrough-anthropic-says-the-singularity-has-begun-google-launches-lyria-4/",
+      "verified": false,
+      "publishedAt": "2026-12-15",
+      "topics": ["ai-industry"],
+      "summary": "Google released Lyria 4 on December 15, 2026, the latest iteration of its AI music generation model available through the Gemini app and API. Lyria 4 addresses a key flaw in earlier versions: when a problem occurred in one section of a track, previous models had to regenerate the entire piece. The new version enables targeted repairs, along with improvements to musicality, emotional nuance in vocals, and overall creative control for music producers.",
+      "keyConcepts": [
+        "AI music generation",
+        "Lyria 4",
+        "Generative audio models",
+        "Gemini creative AI tools"
+      ],
+      "whyItMatters": "Lyria 4's ability to surgically edit specific sections of a generated track—rather than regenerating everything—makes AI-assisted music production significantly more practical and cost-effective for real creative workflows.",
+      "tags": ["google", "lyria", "ai-music", "generative-audio", "gemini", "creative-ai"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What key limitation of earlier Lyria models did Lyria 4 address?",
+          "options": [
+            "Earlier models only supported English-language lyrics",
+            "Earlier models could only generate 10-second audio clips",
+            "A flaw in one section forced complete track regeneration; Lyria 4 enables targeted section edits",
+            "Earlier models required expensive on-premise GPU hardware unavailable to consumers"
+          ],
+          "correctIndex": 2,
+          "explanation": "Previous Lyria versions had to regenerate an entire track if any section had a flaw. Lyria 4 introduces targeted repair capabilities, dramatically reducing wasted computation and enabling a more iterative creative process."
+        },
+        {
+          "question": "Through which Google product is Lyria 4 primarily accessible to developers and consumers?",
+          "options": [
+            "Google Search AI Overview",
+            "Google Drive AI integrations",
+            "YouTube Studio AI",
+            "The Gemini app and Gemini API"
+          ],
+          "correctIndex": 3,
+          "explanation": "Lyria 4 is available through the Gemini app and the Gemini API, continuing Google's pattern of bundling its media-generation AI models into the Gemini platform for both consumer and developer access."
+        }
+      ]
+    }
+  ]
+}
