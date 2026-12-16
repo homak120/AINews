@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-16T03:08:00.000Z",
+  "generatedAt": "2026-12-16T17:05:00.000Z",
   "weekOf": "2026-12-14",
   "coverageStart": "2026-12-14",
-  "coverageEnd": "2026-12-15",
+  "coverageEnd": "2026-12-16",
   "items": [
     {
       "id": "article-openai-skydive-dec14",
@@ -173,6 +173,182 @@
           ],
           "correctIndex": 3,
           "explanation": "Lyria 4 is available through the Gemini app and the Gemini API, continuing Google's pattern of bundling its media-generation AI models into the Gemini platform for both consumer and developer access."
+        }
+      ]
+    },
+    {
+      "id": "youtube-ocOWc6jrcPg",
+      "type": "video",
+      "title": "AI News Today: 15 December 2026",
+      "youtubeId": "ocOWc6jrcPg",
+      "sourceUrl": "https://www.youtube.com/watch?v=ocOWc6jrcPg",
+      "verified": false,
+      "publishedAt": "2026-12-15",
+      "topics": ["ai-research", "ai-industry"],
+      "summary": "A daily AI news roundup covering the biggest stories of December 15, 2026. The episode covers OpenAI's claim of a formal proof disproving the smooth four-dimensional Poincaré conjecture, Anthropic's disclosure that 43,000 AI agents are now running concurrently at the company—outnumbering employees by 8-to-1—and Google's release of Lyria 4, its most advanced AI music generation model.",
+      "keyConcepts": [
+        "AI daily news roundup",
+        "OpenAI formal theorem proving",
+        "Anthropic agent milestone",
+        "Google Lyria 4 music generation"
+      ],
+      "whyItMatters": "December 15 saw simultaneous breakthroughs across math, agentic AI, and creative media—making it one of the most news-dense days of late 2026. This roundup video provides efficient context for each development.",
+      "tags": ["ai-news", "openai", "anthropic", "google", "daily-roundup", "theorem-proving"],
+      "relatedIds": ["article-openai-math-breakthrough-dec15", "article-anthropic-singularity-dec15", "article-google-lyria-4-dec15"],
+      "knowledgeChecks": [
+        {
+          "question": "Which of the following was NOT among the major AI stories of December 15, 2026?",
+          "options": [
+            "OpenAI's AI model claiming a proof of an unsolved topology problem",
+            "Anthropic reporting 43,000 AI agents running simultaneously",
+            "Google releasing Lyria 4 for AI music generation",
+            "Meta releasing a new open-source multimodal foundation model"
+          ],
+          "correctIndex": 3,
+          "explanation": "The major December 15 stories were OpenAI's math claim, Anthropic's agent milestone, and Google's Lyria 4 launch. A Meta open-source release was not part of that day's key AI news cycle."
+        },
+        {
+          "question": "In Anthropic's December 15 disclosure, approximately how many human employees does the company have compared to its concurrent AI agents?",
+          "options": [
+            "About 1,000 employees vs. 1,000 agents (1:1 ratio)",
+            "About 5,300 employees vs. 43,000 agents (roughly 8:1 agent-to-human ratio)",
+            "About 10,000 employees vs. 100,000 agents (10:1 ratio)",
+            "About 500 employees vs. 43,000 agents (86:1 ratio)"
+          ],
+          "correctIndex": 1,
+          "explanation": "Anthropic disclosed approximately 5,300 human employees against roughly 43,000 concurrently running Claude agents—an 8-to-1 agent-to-human ratio that the company cited as a marker of AI-driven work overtaking human-driven work."
+        }
+      ]
+    },
+    {
+      "id": "youtube-reelagRKq2A",
+      "type": "video",
+      "title": "AI News: Gemini Agent Rolls Out, Siri Expands, and OpenAI Brings Skydive to Mac",
+      "youtubeId": "reelagRKq2A",
+      "sourceUrl": "https://www.youtube.com/watch?v=reelagRKq2A",
+      "verified": false,
+      "publishedAt": "2026-12-15",
+      "dateEstimated": true,
+      "topics": ["ai-industry", "ai-engineering"],
+      "summary": "A news roundup covering three major AI platform developments in mid-December 2026. Google rolled out its redesigned Gemini Agent—a proactive AI that can shop, call businesses, and manage schedules—in the US, Canada, Australia, and South Korea. Apple expanded Siri's AI capabilities through its deepening partnership with Google Gemini. OpenAI brought its Skydive voice-controlled computer use feature to Mac users, completing its rollout beyond the initial ChatGPT Pro tier.",
+      "keyConcepts": [
+        "Google Gemini Agent proactive capabilities",
+        "Siri and Gemini AI integration",
+        "OpenAI Skydive Mac rollout",
+        "Consumer AI platform convergence"
+      ],
+      "whyItMatters": "Three of the world's biggest AI platforms—Google, Apple, and OpenAI—each shipped major consumer AI upgrades within the same week, accelerating the shift from chatbots to persistent agentic assistants embedded across phones, desktops, and apps.",
+      "tags": ["google", "gemini-agent", "siri", "apple", "openai", "skydive", "ai-assistants"],
+      "relatedIds": ["article-openai-skydive-dec14"],
+      "knowledgeChecks": [
+        {
+          "question": "In which initial markets did Google launch the redesigned Gemini Agent with proactive capabilities?",
+          "options": [
+            "US and UK only",
+            "US, Canada, Australia, and South Korea",
+            "US, EU, and Japan",
+            "Global launch across all regions simultaneously"
+          ],
+          "correctIndex": 1,
+          "explanation": "Google launched the redesigned Gemini Agent in the US, Canada, Australia, and South Korea, with wider availability planned for early 2027."
+        },
+        {
+          "question": "What distinguishes a 'proactive' AI agent like the redesigned Gemini Agent from a standard chatbot?",
+          "options": [
+            "It only works inside a web browser",
+            "It requires explicit voice commands to activate",
+            "It monitors your calendar and context to reach out and handle tasks before you ask",
+            "It generates text faster than traditional chatbots"
+          ],
+          "correctIndex": 2,
+          "explanation": "A proactive agent tracks your context—schedule, preferences, ongoing tasks—and initiates actions or notifications on your behalf without waiting for explicit prompts, moving beyond the reactive question-answer pattern of traditional chatbots."
+        }
+      ]
+    },
+    {
+      "id": "youtube-YJRg0mnzS8k",
+      "type": "video",
+      "title": "AI Keeps Getting Better At Hacking. Amazon May Have Found A Fix.",
+      "youtubeId": "YJRg0mnzS8k",
+      "sourceUrl": "https://www.youtube.com/watch?v=YJRg0mnzS8k",
+      "verified": false,
+      "publishedAt": "2026-12-16",
+      "topics": ["ai-engineering", "ai-research"],
+      "summary": "AI models are demonstrating increasingly sophisticated abilities to find and exploit software vulnerabilities, raising alarms in the cybersecurity community. The video covers a recent case where an AI pentest agent exploited a freshly patched Citrix NetScaler flaw and spent six hours undetected inside the appliance. Amazon Web Services is developing multi-agent AI security defenses—including automated penetration testing via AWS Security Agent—as a potential counter to AI-powered offensive tools.",
+      "keyConcepts": [
+        "AI-powered vulnerability discovery",
+        "Offensive AI in cybersecurity",
+        "AWS Security Agent multi-agent defense",
+        "AI pentesting automation"
+      ],
+      "whyItMatters": "The gap between when a vulnerability is disclosed and when it is weaponized by AI is shrinking rapidly. Organizations now face AI-speed attacks that may outpace human-speed patching—making automated AI defenses like AWS Security Agent not just useful, but potentially necessary.",
+      "tags": ["cybersecurity", "ai-hacking", "amazon", "aws", "vulnerability-discovery", "ai-pentesting"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What security incident was highlighted to illustrate AI's growing offensive capabilities in this video?",
+          "options": [
+            "An AI that bypassed two-factor authentication on major email providers",
+            "An AI pentest agent that exploited a patched Citrix NetScaler flaw and remained undetected for six hours",
+            "A malicious AI that rewrote its own source code to evade antivirus detection",
+            "An AI that cracked RSA encryption keys in under a minute"
+          ],
+          "correctIndex": 1,
+          "explanation": "The video highlighted a case where an AI-powered penetration testing agent exploited a recently patched Citrix NetScaler vulnerability and operated inside the target system for six hours without triggering detection—demonstrating that AI can move at machine speed through defensive gaps."
+        },
+        {
+          "question": "What is AWS Security Agent, and how does it fit into the AI cybersecurity arms race?",
+          "options": [
+            "A human-staffed security team that reviews AI-generated code at AWS data centers",
+            "An Amazon AI model trained exclusively to generate phishing emails for red-team exercises",
+            "A multi-agent system that proactively scans and pen-tests applications to find vulnerabilities before attackers do",
+            "A firewall product that blocks all AI-generated network traffic"
+          ],
+          "correctIndex": 2,
+          "explanation": "AWS Security Agent is an automated multi-agent system that simulates attacker behavior to discover and validate security vulnerabilities in applications before real attackers find them—using AI offensively in service of defense."
+        }
+      ]
+    },
+    {
+      "id": "article-anthropic-scaling-agents-dec15",
+      "type": "article",
+      "title": "Anthropic Study: 100 AI Agents Finish Research 10x Faster Than 10 Agents, Using Just 14% More Compute",
+      "sourceUrl": "https://www.anthropic.com/institute/scaling-agents",
+      "verified": true,
+      "publishedAt": "2026-12-15",
+      "topics": ["ai-research", "ai-engineering"],
+      "summary": "Anthropic published empirical research on December 15 showing that larger teams of Claude agents accelerate AI R&D and scientific tasks in a predictable, measurable way. In one test, 100 agents reached 95% of their final performance score about 10 times faster than a 10-agent team—while using only 1.14 times the compute. By October 2026, Claude agents ran about 26% of Anthropic's internal AI R&D and 43,000 agents were running simultaneously. The research also showed agents improving drug-design and physical lab experiments, though oversight bottlenecks remain a key challenge.",
+      "keyConcepts": [
+        "Agent team scaling factor",
+        "Compute-time tradeoff in multi-agent systems",
+        "AI-accelerated scientific research",
+        "Agent oversight bottlenecks"
+      ],
+      "whyItMatters": "The finding that adding agents yields near-linear research speedups—with modest compute overhead—means AI research timelines could compress dramatically as organizations learn to orchestrate large agent teams. Anthropic now has empirical data showing this effect across AI R&D, drug design, and physical science.",
+      "tags": ["anthropic", "claude", "multi-agent", "research-acceleration", "scaling", "agentic-ai"],
+      "relatedIds": ["article-anthropic-singularity-dec15"],
+      "knowledgeChecks": [
+        {
+          "question": "According to Anthropic's December 2026 scaling research, how much faster did a 100-agent team complete a research task compared to a 10-agent team?",
+          "options": [
+            "About 2 times faster",
+            "About 5 times faster",
+            "About 10 times faster",
+            "About 50 times faster"
+          ],
+          "correctIndex": 2,
+          "explanation": "Anthropic found that 100 agents reached 95% of their final performance score approximately 10 times faster than a 10-agent team—while consuming only 1.14 times as much compute, making larger teams a highly efficient way to trade a small amount of extra compute for a large reduction in wall-clock time."
+        },
+        {
+          "question": "What was identified as a key bottleneck limiting the effectiveness of large Anthropic agent teams?",
+          "options": [
+            "Network bandwidth between GPU clusters",
+            "Human oversight: reading a week of agent output would take an engineer over 10 workweeks",
+            "Token context length limits preventing agents from sharing long documents",
+            "Legal and compliance reviews required before agents can ship code"
+          ],
+          "correctIndex": 1,
+          "explanation": "Anthropic found that human oversight does not scale with agent output—reading one week of agent output would take a human engineer more than 10 workweeks. As a result, agents now check each other's work, consuming roughly one-third of total output tokens."
         }
       ]
     }
