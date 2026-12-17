@@ -1,9 +1,183 @@
 {
-  "generatedAt": "2026-12-17T03:05:00Z",
+  "generatedAt": "2026-12-17T17:05:00Z",
   "weekOf": "2026-12-14",
   "coverageStart": "2026-12-15",
-  "coverageEnd": "2026-12-16",
+  "coverageEnd": "2026-12-17",
   "items": [
+    {
+      "id": "youtube-N5IF_eai8fA",
+      "type": "video",
+      "title": "Google's New AI Is Too Dangerous to Release Publicly",
+      "youtubeId": "N5IF_eai8fA",
+      "sourceUrl": "https://www.youtube.com/watch?v=N5IF_eai8fA",
+      "verified": false,
+      "publishedAt": "2026-12-17",
+      "topics": ["ai-research", "ai-industry"],
+      "summary": "TheAIGRID covers Google's decision to restrict public access to a newly developed AI model it has deemed too dangerous to release openly. On the same day, Google released Gemini Live Duplex 1, a real-time voice model capable of simultaneous listening and speaking. The video examines what criteria Google uses to gate powerful models and what this signals for the future of AI access control.",
+      "keyConcepts": [
+        "Restricted model release and gated access policies",
+        "Gemini Live Duplex 1 — full-duplex real-time voice AI",
+        "Frontier model risk assessment thresholds",
+        "AI access control and responsible disclosure"
+      ],
+      "whyItMatters": "Google withholding a capable model from public release is a rare instance of a major AI lab proactively restricting its own technology—raising important questions about how the industry will handle increasingly powerful models as capabilities continue to advance.",
+      "tags": ["google", "gemini", "restricted-ai", "voice-ai", "ai-safety", "frontier-model"],
+      "relatedIds": ["article-google-gemini-duplex-lyria4-dec17"],
+      "knowledgeChecks": [
+        {
+          "question": "What is the key characteristic of Gemini Live Duplex 1 that distinguishes it from earlier voice AI systems?",
+          "options": [
+            "It can generate speech in over 100 languages simultaneously",
+            "It can listen and speak at the same time in real-time full-duplex mode",
+            "It runs entirely on-device without cloud connectivity",
+            "It synthesizes personalized voice clones from a 10-second sample"
+          ],
+          "correctIndex": 1,
+          "explanation": "Gemini Live Duplex 1 is a full-duplex voice model that can listen and talk simultaneously, removing the latency and awkwardness of turn-taking in earlier voice AI systems."
+        },
+        {
+          "question": "What is the primary concern when an AI lab decides NOT to release a model publicly?",
+          "options": [
+            "The model may be too expensive to serve at scale",
+            "The lab risks losing competitive advantage to open-source alternatives",
+            "Withholding access prevents independent safety evaluation and accountability",
+            "The model may contain proprietary training data that creates IP risks"
+          ],
+          "correctIndex": 2,
+          "explanation": "When labs restrict access entirely, independent researchers and safety evaluators cannot assess the model, making it harder to verify that the lab's internal risk assessment is accurate or sufficient."
+        }
+      ]
+    },
+    {
+      "id": "youtube-vSTaD4kTBMQ",
+      "type": "video",
+      "title": "OpenAI Asks Washington to Create a Regulator With Power to Stop OpenAI",
+      "youtubeId": "vSTaD4kTBMQ",
+      "sourceUrl": "https://www.youtube.com/watch?v=vSTaD4kTBMQ",
+      "verified": false,
+      "publishedAt": "2026-12-16",
+      "topics": ["ai-industry", "ai-research"],
+      "summary": "The AI Daily Brief covers OpenAI's unusual call for Washington to establish a formal AI regulatory body explicitly empowered to block or restrict OpenAI's own models. Host Nathaniel Whittemore examines the political and strategic context, asking whether a self-proposed regulator can be meaningful or whether it is primarily a liability shield. The episode also covers related December 15–16 AI policy developments.",
+      "keyConcepts": [
+        "OpenAI's self-proposed federal AI regulator",
+        "Strategic signaling vs. genuine safety governance",
+        "AI policy frameworks and Congressional dynamics",
+        "Voluntary vs. binding AI oversight mechanisms"
+      ],
+      "whyItMatters": "OpenAI requesting a regulator empowered to constrain its own operations is a significant shift in how AI labs engage with Washington—suggesting that voluntary safety frameworks are giving way to demands for binding external oversight as model capabilities reach new thresholds.",
+      "tags": ["openai", "regulation", "ai-policy", "washington", "governance", "ai-safety"],
+      "relatedIds": ["article-states-sue-ai-companies-dec17"],
+      "knowledgeChecks": [
+        {
+          "question": "Why might an AI company strategically SUPPORT regulation of itself?",
+          "options": [
+            "Regulation always increases public trust and therefore revenues",
+            "It can help shape rules that incumbents find manageable while raising barriers for competitors",
+            "Regulated companies are exempt from product liability lawsuits",
+            "Government certification guarantees safety, reducing internal testing costs"
+          ],
+          "correctIndex": 1,
+          "explanation": "Incumbents often support regulation they help design because they can influence the rules to suit their existing practices and resources, while the compliance costs disadvantage smaller competitors and new entrants."
+        },
+        {
+          "question": "What distinguishes a voluntary AI safety accord from binding regulatory oversight?",
+          "options": [
+            "Voluntary accords are audited by third parties; binding rules are self-reported",
+            "Binding oversight carries legal penalties for non-compliance; voluntary pledges do not",
+            "Only binding regulation requires companies to publish safety benchmarks",
+            "Voluntary accords apply only to consumer products, not enterprise AI"
+          ],
+          "correctIndex": 1,
+          "explanation": "The core distinction is enforceability: voluntary accords rely on reputational incentives, while binding regulation includes legal penalties, mandatory audits, and government authority to restrict or halt products."
+        }
+      ]
+    },
+    {
+      "id": "article-google-gemini-duplex-lyria4-dec17",
+      "type": "article",
+      "title": "Google Launches Gemini Live Duplex 1, Decision 2, and Lyria 4 in Major December Release",
+      "sourceUrl": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/",
+      "verified": false,
+      "publishedAt": "2026-12-17",
+      "topics": ["ai-engineering", "ai-research"],
+      "summary": "Google released three AI models on December 17: Gemini Live Duplex 1 (a full-duplex real-time voice model that can listen and speak simultaneously), Gemini Decision 2 (a reasoning model claiming a first-place tie at $0.10 per million input tokens), and Lyria 4 (a music generation model with new editing features). Google also restricted access to a separate model it assessed as too dangerous for public release. These releases signal Google's intent to compete aggressively across voice, reasoning, and creative AI categories.",
+      "keyConcepts": [
+        "Full-duplex voice AI — simultaneous listening and speaking",
+        "Gemini Decision 2 competitive pricing at $0.10/M tokens",
+        "Lyria 4 music generation with integrated editing tools",
+        "Google's restricted model access policy"
+      ],
+      "whyItMatters": "Full-duplex voice AI removes the artificial turn-taking constraint of earlier systems, enabling more natural conversation interfaces for accessibility, customer service, and AI companions—while Decision 2's pricing puts direct pressure on competitors in the reasoning model market.",
+      "tags": ["google", "gemini", "voice-ai", "music-generation", "multimodal", "reasoning-model"],
+      "relatedIds": ["youtube-N5IF_eai8fA"],
+      "knowledgeChecks": [
+        {
+          "question": "What is the main technical advantage of full-duplex voice AI over previous turn-based voice systems?",
+          "options": [
+            "It uses less compute because only one party needs to process audio at a time",
+            "It eliminates the latency of waiting for one party to stop before the other can respond",
+            "It supports longer conversations without memory loss",
+            "It runs locally on device without requiring a network connection"
+          ],
+          "correctIndex": 1,
+          "explanation": "Full-duplex voice AI allows simultaneous listening and speaking, eliminating the awkward silence and latency of turn-based systems where the AI must wait for the user to stop talking before it can begin responding."
+        },
+        {
+          "question": "In the context of AI model pricing, what does '$0.10 per million input tokens' compete most directly against?",
+          "options": [
+            "Per-seat enterprise licensing deals for productivity software",
+            "Inference cost benchmarks from other frontier reasoning models",
+            "Data storage pricing from cloud providers like AWS S3",
+            "Fine-tuning costs for open-source base models"
+          ],
+          "correctIndex": 1,
+          "explanation": "Per-token pricing on reasoning models is a direct competitive benchmark — lower per-token costs make a model more attractive for high-volume inference workloads, putting pricing pressure on rivals with similar capabilities."
+        }
+      ]
+    },
+    {
+      "id": "article-states-sue-ai-companies-dec17",
+      "type": "article",
+      "title": "Four State AGs File Federal Suit to Halt High-Risk AI Model Releases",
+      "sourceUrl": "https://aibriefs.news/briefing/2026-12-17",
+      "verified": false,
+      "publishedAt": "2026-12-17",
+      "topics": ["ai-industry", "ai-research"],
+      "summary": "The attorneys general of Rhode Island, Kentucky, New Mexico, and New Hampshire filed a federal lawsuit against OpenAI, Anthropic, Google, Meta, SpaceX, and several Chinese AI developers including DeepSeek and Alibaba. The suit asks a federal judge to issue an injunction halting the training and release of new high-risk AI models until their safety is independently established. It is the most direct state-level legal challenge yet to frontier AI development practices in the US.",
+      "keyConcepts": [
+        "State-level legal authority to challenge federal AI development",
+        "Judicial injunction as a mechanism to pause AI releases",
+        "Legal definition and threshold of 'high-risk AI'",
+        "Multi-jurisdiction enforcement across US and Chinese developers"
+      ],
+      "whyItMatters": "If a federal court grants an injunction, it would be the first court-ordered pause on frontier AI development in the US—establishing a legal precedent that safety concerns can be used to stop, not just regulate, model releases while litigation proceeds.",
+      "tags": ["ai-safety", "regulation", "lawsuit", "states", "openai", "anthropic", "policy"],
+      "relatedIds": ["youtube-vSTaD4kTBMQ"],
+      "knowledgeChecks": [
+        {
+          "question": "What legal tool are the state attorneys general seeking to pause AI model releases?",
+          "options": [
+            "A consent decree requiring companies to adopt specific safety practices",
+            "A federal injunction halting training and release until safety is established",
+            "Emergency rulemaking authority granted to the FTC",
+            "A congressional subpoena requiring testimony from AI lab executives"
+          ],
+          "correctIndex": 1,
+          "explanation": "The suit asks a federal judge to issue an injunction—a court order that would legally prohibit the named companies from training or releasing new high-risk AI models while the case proceeds."
+        },
+        {
+          "question": "Why is it legally significant that state AGs—rather than federal agencies—filed this suit?",
+          "options": [
+            "States have broader legal authority over AI than federal agencies do",
+            "It signals that states are willing to act on AI safety in the absence of federal legislation",
+            "Federal courts cannot hear cases filed by federal agencies",
+            "State suits automatically trigger mandatory FTC investigations"
+          ],
+          "correctIndex": 1,
+          "explanation": "State attorneys general filing a federal suit on AI safety indicates that states are stepping into a governance gap—acting on AI safety concerns when Congress has not yet passed comprehensive federal AI legislation."
+        }
+      ]
+    },
     {
       "id": "article-anthropic-independent-evaluators-dec15",
       "type": "article",
