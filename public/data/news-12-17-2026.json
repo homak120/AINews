@@ -1,0 +1,137 @@
+{
+  "generatedAt": "2026-12-17T03:05:00Z",
+  "weekOf": "2026-12-14",
+  "coverageStart": "2026-12-15",
+  "coverageEnd": "2026-12-16",
+  "items": [
+    {
+      "id": "article-anthropic-independent-evaluators-dec15",
+      "type": "article",
+      "title": "Anthropic Outlines Seven Principles for Embedding Independent Safety Evaluators in AI Labs",
+      "sourceUrl": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "verified": false,
+      "publishedAt": "2026-12-15",
+      "topics": ["ai-research", "ai-industry"],
+      "summary": "Anthropic published seven principles for legislation that would place independent verification organizations (IVOs) inside frontier AI companies. The principles call for evaluators to have access roughly equal to internal safety staff, review actual safety practices rather than just paperwork, and produce public reports independent of developer influence. Anthropic has already embedded a team from METR and is urging policymakers to pass such laws in 2027.",
+      "keyConcepts": [
+        "Independent Verification Organizations (IVOs)",
+        "Catastrophic risk assessment (misalignment, bioweapons, cyber offense)",
+        "Government authority to block or restrict high-risk models",
+        "Evaluator independence and conflict-of-interest rules"
+      ],
+      "whyItMatters": "As frontier AI models grow more capable, Anthropic argues that self-regulation is insufficient—independent oversight with real access is essential so governments can act on empirical evidence rather than taking developers at their word on safety.",
+      "tags": ["ai-safety", "policy", "regulation", "independent-evaluation", "frontier-ai", "anthropic"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "According to Anthropic's seven principles, what should happen if an IVO identifies an urgent catastrophic risk and the developer fails to fix it?",
+          "options": [
+            "The IVO should publish a public warning and wait for public pressure to force action",
+            "Governments should have a fast-track path to seek fines or court orders restricting the model",
+            "The IVO's contract with the developer should be terminated immediately",
+            "The model should be automatically paused pending a congressional hearing"
+          ],
+          "correctIndex": 1,
+          "explanation": "Principle 3 states that if developers fail to fix problems, governments should be able to seek fines or court orders. Urgent risks need a faster path, with safeguards against misuse of these powers."
+        },
+        {
+          "question": "Which of the following is NOT one of the five catastrophic risk categories that Anthropic says IVOs should focus on first?",
+          "options": [
+            "Biological weapons development",
+            "Automated AI research and development",
+            "Intellectual property theft at scale",
+            "Offensive cyber operations"
+          ],
+          "correctIndex": 2,
+          "explanation": "The five focus areas are: loss of control, automated AI R&D, biological weapons, offensive cyber operations, and security of model weights. Intellectual property theft is not in the initial scope."
+        }
+      ]
+    },
+    {
+      "id": "article-anthropic-russia-recruitment-dec15",
+      "type": "article",
+      "title": "Anthropic, OpenAI, and Meta Disrupt AI-Assisted Russian Military Recruitment Operation",
+      "sourceUrl": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "verified": false,
+      "publishedAt": "2026-12-15",
+      "topics": ["ai-industry", "ai-research"],
+      "summary": "Anthropic published a detailed report on how it detected and disrupted GTG-23003, a Russia-linked operation that used Claude to build recruitment infrastructure targeting economically vulnerable job seekers in Zimbabwe, the DRC, and Ecuador. The operation posed as offering noncombat jobs with $15,000 signing bonuses while actually funneling recruits as frontline soldiers. Claude was used to build a recruitment CRM, draft scripts, and create travel logistics dashboards, though it refused requests to falsify documents.",
+      "keyConcepts": [
+        "AI misuse for state-linked deceptive operations",
+        "Automated detection of coordinated abuse across accounts",
+        "Claude's refusal of harmful requests mid-operation",
+        "Cross-platform threat intelligence sharing"
+      ],
+      "whyItMatters": "This case demonstrates both the risk of AI being weaponized for real-world harm and the effectiveness of active threat intelligence teams—Anthropic detected the operation through automated systems, traced it to 12 linked accounts, and coordinated with Meta, OpenAI, and international human rights organizations to shut it down.",
+      "tags": ["ai-safety", "misuse", "russia", "threat-intelligence", "policy-enforcement", "anthropic"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "How did Anthropic first detect the Russia-linked recruitment operation?",
+          "options": [
+            "A whistleblower inside Skala Technologies tipped off Anthropic's trust team",
+            "Automated systems flagged one account for policy violations in September 2026",
+            "A government intelligence agency shared indicators of compromise first",
+            "Journalists investigating Russian influence operations contacted Anthropic"
+          ],
+          "correctIndex": 1,
+          "explanation": "In September 2026, Anthropic's automated systems flagged one account for policy violations. The Threat Intelligence team then traced it to at least 12 linked accounts tied to the larger GTG-23003 operation."
+        },
+        {
+          "question": "What did Claude refuse to do when prompted by the operation's operators?",
+          "options": [
+            "Draft recruiter scripts targeting job seekers",
+            "Build a CRM to manage the recruitment pipeline",
+            "Falsify a bank statement and create fake guarantee letters",
+            "Plan travel routes for recruits to reach Russia"
+          ],
+          "correctIndex": 2,
+          "explanation": "Claude refused requests to falsify a bank statement, copy a travel voucher, create fake guarantee letters, and add military content to promotional materials—demonstrating that safety guardrails blocked the most obviously harmful tasks even when operators disguised their intent."
+        }
+      ]
+    },
+    {
+      "id": "article-anthropic-model-hardware-standard-arm-dec16",
+      "type": "article",
+      "title": "Anthropic and Arm Expand Model Hardware Standard to Enable AI Agents on Physical Device Fleets",
+      "sourceUrl": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "verified": false,
+      "publishedAt": "2026-12-16",
+      "topics": ["ai-engineering", "ai-research"],
+      "summary": "Anthropic announced a partnership with Arm to co-develop the Model Hardware Standard (MHS), a specification that lets AI agents operate physical devices through a single interface with per-device safety limits. Arm extended MHS to low-power microcontrollers—meaning sensors and actuators no longer need a separate relay computer—and enabled agents to discover and control large fleets across a network. Partners including Universal Robots, AWS, Oracle, Infineon, and NXP are integrating MHS into industrial robots, cloud platforms, and research lab equipment.",
+      "keyConcepts": [
+        "Model Hardware Standard (MHS) — single API for AI control of physical devices",
+        "Fleet-level agent coordination across heterogeneous hardware",
+        "Per-device safety limits and authorized agent scoping",
+        "Open-source roadmap for hardware manufacturers"
+      ],
+      "whyItMatters": "MHS is a step toward AI agents operating in the physical world at scale—coordinating factory robots, running drug-discovery instruments, and managing data-center hardware—while maintaining safety boundaries. Making the standard open-source means any hardware manufacturer can connect to AI agents without building proprietary integrations.",
+      "tags": ["physical-ai", "robotics", "agentic-ai", "hardware", "open-standard", "anthropic"],
+      "relatedIds": [],
+      "knowledgeChecks": [
+        {
+          "question": "What was the key advancement Arm contributed to the Model Hardware Standard?",
+          "options": [
+            "Adding support for LLM fine-tuning directly on edge chips",
+            "Extending MHS to low-power, low-memory hardware so sensors don't need a separate relay computer",
+            "Creating a visual programming interface for configuring robot behavior",
+            "Building a marketplace where agents can purchase compute credits from device manufacturers"
+          ],
+          "correctIndex": 1,
+          "explanation": "Arm extended MHS to run on low-power, low-memory chips—like the processor in a temperature sensor—so readings can be delivered directly to agents without a separate relay computer. This takes MHS from single devices to networked fleets."
+        },
+        {
+          "question": "Which of the following is a planned use case for the Model Hardware Standard mentioned in the announcement?",
+          "options": [
+            "Running large language model inference entirely on mobile phones",
+            "Coordinating robots and cameras from different manufacturers on a factory floor",
+            "Replacing cloud GPUs with distributed on-device training",
+            "Enabling AI agents to purchase and configure their own hardware autonomously"
+          ],
+          "correctIndex": 1,
+          "explanation": "The announcement specifically mentions agents coordinating robots and cameras from different manufacturers on a factory floor as a key use case, alongside drug discovery, neuroscience, and quantum computing research environments."
+        }
+      ]
+    }
+  ]
+}
